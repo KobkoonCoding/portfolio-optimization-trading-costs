@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "evidence"
+version = "1.0.0"
+description = "A stock portfolio that plans for the cost of every trade, tested on 20 years of data"
+readme = "README.md"
+license = "MIT"
+authors = [{ name = "Kobkoon Janngam" }]
+requires-python = ">=3.12"
+dependencies = ["numpy>=2.6", "scipy>=1.18", "pandas>=3.1", "pyarrow>=27", "scikit-learn>=1.10", "lightgbm>=4.7", "matplotlib>=3.11", "pillow>=13", "requests>=2.34"]
+
+[project.optional-dependencies]
+notebook = ["nbformat", "nbclient", "ipykernel"]
+
+[project.urls]
+Repository = "https://github.com/KobkoonCoding/portfolio-optimization-trading-costs"
+Author = "https://kobkoon.optimizecoe.com"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src", "scripts", "docs/draw"]
+testpaths = ["tests"]

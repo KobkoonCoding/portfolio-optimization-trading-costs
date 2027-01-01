@@ -1,0 +1,9 @@
+data/raw/
+data/cache/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+docs/review/
+*.egg-info/
+build/

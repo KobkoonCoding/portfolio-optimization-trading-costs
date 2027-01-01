@@ -1,0 +1,22 @@
+<!doctype html><meta charset="utf-8"><title>card</title><link rel="stylesheet" href="card.css">
+<div class="top"><b>Project 02</b><span>Portfolio optimization · Python</span></div>
+<h1>Trade only<br>what pays</h1>
+<div class="sub">after trading costs</div>
+<p class="lead"><b>The task:</b> divide money among signals (published rules for picking stocks) so that a profit is left after costs.</p>
+<p class="lead">On paper, the standard method turns $1 into $[[page/dollars/paper:.2f]] in&nbsp;20&nbsp;years. After trading costs:</p>
+<div class="pictures">
+<div class="wrong"><img src="[usual]"><b>ignores costs</b><span class="n">$[[page/dollars/usual:.2f]]</span>standard method</div>
+<div class="ours"><img src="[usual_aware]"><b>plans for costs</b><span class="n">$[[page/dollars/usual_aware:.2f]]</span>standard method</div>
+<div class="ours"><img src="[ours]"><b>plans for costs</b><span class="n">$[[page/dollars/ours:.2f]]</span>this work</div>
+</div>
+<p class="lead">Lead over $[[page/dollars/usual_aware:.2f]]: [[page/lead_over_usual_aware/gap:.1f]] points a year (95%: [[page/lead_over_usual_aware/low:.1f]] to [[page/lead_over_usual_aware/high:.1f]]).</p>
+<div class="eqbox"><h2>Put the cost inside the decision</h2>
+<div class="eq"><div class="term"><tex>m^\top w</tex><span>expected gain</span></div><span>−</span><div class="term"><tex>\text{½} \, w^\top R \, w</tex><span>risk</span></div><span>−</span><div class="term ours"><tex>\sum_k h_k \, |a_k^\top w|</tex><span><b>cost of trading</b></span></div></div>
+<p><tex>w</tex>: money on each signal. The usual way leaves out the blue part, so it trades too much. That part is a known idea (DeMiguel et al. 2020); how we learn <tex>m</tex> is ours.</p></div>
+<div class="numbers"><div class="ours"><span class="n">[[page/planning/gained]] of [[page/planning/tried]]</span>methods gained by planning</div><div><span class="n">[[page/evidence/signals_most]]</span>signals at most, real US stock data</div><div class="ours"><span class="n">[[page/gain/priced, cost-aware/net:.1f]]%</span>a year at 10% risk, 95% range [[page/gain/priced, cost-aware/low:.1f]] to [[page/gain/priced, cost-aware/high:.1f]]</div></div>
+<pre>w = solve(R, m)          # the usual way
+for step in range(200):
+    size = sqrt((A @ w)**2 + tiny)
+    <span class="ours">cost = A.T * (h / size) @ A</span>
+    w = solve(R + <span class="ours">cost</span>, m)</pre>
+<footer><span>Tested on US stocks, 2006 to 2025</span><b>Kobkoon Janngam</b></footer>

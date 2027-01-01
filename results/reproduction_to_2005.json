@@ -1,0 +1,42 @@
+[
+ {
+  "source": "Chen and Welch (2026): predictors that pass their screen",
+  "published": 204,
+  "ours": 204
+ },
+ {
+  "source": "Chen and Welch (2026): median return through 2005, all stocks, basis points a month",
+  "published": 48,
+  "ours": 47.79058669658256
+ },
+ {
+  "source": "Chen and Velikov (2023), Table 2, Panel A, in sample; ours 1986-2005: average spread paid, basis points",
+  "published": 206,
+  "ours": 228.49986484821048
+ },
+ {
+  "source": "Chen and Velikov (2023), Table 2, Panel A, in sample; ours 1986-2005: turnover of both legs, percent a month",
+  "published": 39,
+  "ours": 34.286827087402344
+ },
+ {
+  "source": "Chen and Velikov (2023), Table 2, Panel A, in sample; ours 1986-2005: cost, basis points a month",
+  "published": 74,
+  "ours": 74.87367099320615
+ },
+ {
+  "source": "Chen and Velikov (2023), Table 2, Panel A, after 2005: average spread paid, basis points",
+  "published": 68,
+  "ours": 76.10274487771062
+ },
+ {
+  "source": "Chen and Velikov (2023), Table 2, Panel A, after 2005: turnover of both legs, percent a month",
+  "published": 41,
+  "ours": 37.98646926879883
+ },
+ {
+  "source": "Chen and Velikov (2023), Table 2, Panel A, after 2005: cost, basis points a month",
+  "published": 24,
+  "ours": 27.94745315153496
+ }
+]

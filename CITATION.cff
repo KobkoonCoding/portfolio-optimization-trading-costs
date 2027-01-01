@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: If you use this work, please cite it as below.
+type: software
+title: "Trade only what pays: after trading costs"
+abstract: >-
+  Combines up to 206 published stock signals into one portfolio with the trading cost of every single stock inside the
+  decision, and tests it on 20 years of US data.
+authors:
+  - given-names: Kobkoon
+    family-names: Janngam
+    website: https://kobkoon.optimizecoe.com
+repository-code: "https://github.com/KobkoonCoding/portfolio-optimization-trading-costs"
+version: 1.0.0
+date-released: 2026-12-31
+license: MIT
+keywords:
+  - portfolio optimization
+  - quantitative finance
+  - transaction costs
+  - asset pricing
+  - convex optimization
+  - backtesting

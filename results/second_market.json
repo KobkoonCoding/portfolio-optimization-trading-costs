@@ -1,0 +1,370 @@
+{
+ "United States": {
+  "first_month": "1950-01",
+  "fit": {
+   "predictors": 142,
+   "live_months": 35292,
+   "backtest_months": 89442,
+   "b": 0.875,
+   "tau": 0.0,
+   "c": 0.375,
+   "tau_new": 0.0,
+   "kappa": 0.48,
+   "nu": 0.0,
+   "lr_publication": 1.1346669776785347,
+   "lr_calendar": 50.534413011471315,
+   "lr_both": 70.79839953822125,
+   "lr_unequal": 0.0,
+   "worth": 9.28798185941043,
+   "worth_publication": 1.306122448979592
+  },
+  "cells": {
+   "published by 2005: before publication": {
+    "bp": 21.61322784707611,
+    "low": 17.06635286170656,
+    "high": 26.700299513371434
+   },
+   "published by 2005: after publication, to 2005": {
+    "bp": 21.570483412863457,
+    "low": 2.9026045480873113,
+    "high": 42.51405557430112
+   },
+   "published by 2005: 2006 on": {
+    "bp": 6.35157930370399,
+    "low": -5.2536625585713255,
+    "high": 18.57878307859509
+   },
+   "published 2008 or later: to 2005": {
+    "bp": 28.677645217498604,
+    "low": 21.712316480851538,
+    "high": 36.306321443250944
+   },
+   "published 2008 or later: 2006 to publication": {
+    "bp": 21.640149009871276,
+    "low": -0.21645648687565186,
+    "high": 44.377800170986006
+   },
+   "published 2008 or later: after publication": {
+    "bp": 9.142440457741131,
+    "low": -7.859819449144418,
+    "high": 26.639204684711334
+   },
+   "sample ends 2008 or later: to 2005": {
+    "bp": 33.78241606272524,
+    "low": 25.42780091487646,
+    "high": 42.734808897628135
+   },
+   "sample ends 2008 or later: 2006 on, inside the authors' own sample": {
+    "bp": 16.24450669306286,
+    "low": -8.792155144022034,
+    "high": 45.4843864486234
+   },
+   "published by 2005: share left after publication, to 2005": {
+    "predictors": 70,
+    "share": 0.9980223021514837,
+    "low": 0.13623380111766073,
+    "high": 1.9364269194763015
+   },
+   "published by 2005: share left from 2006": {
+    "predictors": 70,
+    "share": 0.29387462847495255,
+    "low": -0.25321183034952527,
+    "high": 0.8697856668215346
+   },
+   "published 2008 or later: share left from 2006, still unpublished": {
+    "predictors": 55,
+    "share": 0.7545999277746428,
+    "low": -0.009022754232091378,
+    "high": 1.6584195402840043
+   },
+   "published 2008 or later: share left after publication": {
+    "predictors": 55,
+    "share": 0.31880024975560306,
+    "low": -0.29027665619212273,
+    "high": 0.9480150886323695
+   },
+   "sample ends 2008 or later: share left from 2006, inside the sample": {
+    "predictors": 29,
+    "share": 0.4808568653852643,
+    "low": -0.2747538724659602,
+    "high": 1.4109939337420196
+   }
+  }
+ },
+ "Japan": {
+  "first_month": "1986-01",
+  "fit": {
+   "predictors": 118,
+   "live_months": 26172,
+   "backtest_months": 24527,
+   "b": 0.875,
+   "tau": 0.0,
+   "c": 0.625,
+   "tau_new": 0.0,
+   "kappa": 0.24,
+   "nu": 0.03,
+   "lr_publication": 0.17750402374235819,
+   "lr_calendar": 3.5816569304827226,
+   "lr_both": 6.039066256238357,
+   "lr_unequal": 0.0,
+   "worth": 3.343673469387755,
+   "worth_publication": 1.306122448979592
+  },
+  "cells": {
+   "published by 2005: before publication": {
+    "bp": 3.2308644890066414,
+    "low": -6.371594696381898,
+    "high": 11.996896043474589
+   },
+   "published by 2005: after publication, to 2005": {
+    "bp": 4.642450404850762,
+    "low": -7.66545160501864,
+    "high": 19.68634566749771
+   },
+   "published by 2005: 2006 on": {
+    "bp": 6.813779892333056,
+    "low": 1.2487033449285123,
+    "high": 12.192610172200586
+   },
+   "published 2008 or later: to 2005": {
+    "bp": 10.104618151953678,
+    "low": -2.6497363071252207,
+    "high": 23.717744087506027
+   },
+   "published 2008 or later: 2006 to publication": {
+    "bp": 19.949002106432623,
+    "low": 8.80180913314168,
+    "high": 31.24068485128869
+   },
+   "published 2008 or later: after publication": {
+    "bp": -2.3145874808816154,
+    "low": -11.014778808157185,
+    "high": 7.126994709003987
+   },
+   "sample ends 2008 or later: to 2005": {
+    "bp": 13.682738436121792,
+    "low": -4.586477721342748,
+    "high": 31.866275140090437
+   },
+   "sample ends 2008 or later: 2006 on, inside the authors' own sample": {
+    "bp": 21.791375429208035,
+    "low": 5.455700190810743,
+    "high": 38.143642837447125
+   },
+   "published by 2005: share left after publication, to 2005": {
+    "predictors": 52,
+    "share": 1.4369065680864026,
+    "low": -19.77052469278451,
+    "high": 18.67176893810099
+   },
+   "published by 2005: share left from 2006": {
+    "predictors": 52,
+    "share": 2.108964927349217,
+    "low": -17.994904591479738,
+    "high": 20.05825556930439
+   },
+   "published 2008 or later: share left from 2006, still unpublished": {
+    "predictors": 52,
+    "share": 1.9742460136977646,
+    "low": -15.032103679977668,
+    "high": 25.380858986382485
+   },
+   "published 2008 or later: share left after publication": {
+    "predictors": 52,
+    "share": -0.22906234021659702,
+    "low": -5.02595516171281,
+    "high": 3.656994772723078
+   },
+   "sample ends 2008 or later: share left from 2006, inside the sample": {
+    "predictors": 29,
+    "share": 1.5926179931701259,
+    "low": -10.19941359161817,
+    "high": 12.465590653187196
+   }
+  }
+ },
+ "Asia and Oceania without Japan": {
+  "first_month": "1986-01",
+  "fit": {
+   "predictors": 113,
+   "live_months": 24156,
+   "backtest_months": 22098,
+   "b": 1.0,
+   "tau": 0.08,
+   "c": 0.625,
+   "tau_new": 0.0,
+   "kappa": 0.48,
+   "nu": 0.1,
+   "lr_publication": 2.3390731523718387,
+   "lr_calendar": 9.769977255263711,
+   "lr_both": 18.308607752196394,
+   "lr_unequal": 0.7088983022586035,
+   "worth": 0.29074187087482944,
+   "worth_publication": 0.254671296101114
+  },
+  "cells": {
+   "published by 2005: before publication": {
+    "bp": 7.455244770777537,
+    "low": 0.27277359253872097,
+    "high": 14.39974911072979
+   },
+   "published by 2005: after publication, to 2005": {
+    "bp": 14.295213575798007,
+    "low": 10.411651415709143,
+    "high": 23.16955684256611
+   },
+   "published by 2005: 2006 on": {
+    "bp": 10.000559462595382,
+    "low": 5.122360677404676,
+    "high": 15.113632743388159
+   },
+   "published 2008 or later: to 2005": {
+    "bp": 19.540201505026893,
+    "low": 9.515437239313611,
+    "high": 29.312026191700088
+   },
+   "published 2008 or later: 2006 to publication": {
+    "bp": 17.066671424237335,
+    "low": 3.7139352452168723,
+    "high": 33.40508472698415
+   },
+   "published 2008 or later: after publication": {
+    "bp": 12.767868722987341,
+    "low": 8.433534605104047,
+    "high": 17.44086053729298
+   },
+   "sample ends 2008 or later: to 2005": {
+    "bp": 22.41164225749115,
+    "low": 10.14618782600482,
+    "high": 33.79565018605784
+   },
+   "sample ends 2008 or later: 2006 on, inside the authors' own sample": {
+    "bp": 15.577000485540143,
+    "low": -1.344917820485238,
+    "high": 34.06985707615107
+   },
+   "published by 2005: share left after publication, to 2005": {
+    "predictors": 45,
+    "share": 1.917470722333789,
+    "low": 0.8054780566394716,
+    "high": 11.174727205127613
+   },
+   "published by 2005: share left from 2006": {
+    "predictors": 45,
+    "share": 1.3414126256182441,
+    "low": 0.3547734766729191,
+    "high": 6.875789934576302
+   },
+   "published 2008 or later: share left from 2006, still unpublished": {
+    "predictors": 52,
+    "share": 0.8734132767180922,
+    "low": 0.18624657166988726,
+    "high": 2.343812061762682
+   },
+   "published 2008 or later: share left after publication": {
+    "predictors": 52,
+    "share": 0.6534154071902837,
+    "low": 0.3715891796385376,
+    "high": 1.4101333717662172
+   },
+   "sample ends 2008 or later: share left from 2006, inside the sample": {
+    "predictors": 29,
+    "share": 0.6950405644786468,
+    "low": -0.06005334728902667,
+    "high": 2.2623992617919524
+   }
+  }
+ },
+ "Thailand": {
+  "first_month": "1988-07",
+  "fit": {
+   "predictors": 92,
+   "live_months": 18005,
+   "backtest_months": 16296,
+   "b": 0.5,
+   "tau": 0.0,
+   "c": 0.125,
+   "tau_new": 0.0,
+   "kappa": 0.24,
+   "nu": 0.06,
+   "lr_publication": 4.010135853994257,
+   "lr_calendar": 12.02031248227263,
+   "lr_both": 22.70385430686224,
+   "lr_unequal": 0.0,
+   "worth": 256.0,
+   "worth_publication": 4.0
+  },
+  "cells": {
+   "published by 2005: before publication": {
+    "bp": 25.097696959982763,
+    "low": -28.499070508664534,
+    "high": 71.24072716009182
+   },
+   "published by 2005: after publication, to 2005": {
+    "bp": 46.59663107368502,
+    "low": 7.634683812991701,
+    "high": 95.17066734436226
+   },
+   "published by 2005: 2006 on": {
+    "bp": 7.090601342709586,
+    "low": -6.446222394522779,
+    "high": 20.667315020225875
+   },
+   "published 2008 or later: to 2005": {
+    "bp": 6.148256865472438,
+    "low": -48.36650873946647,
+    "high": 55.97048728768377
+   },
+   "published 2008 or later: 2006 to publication": {
+    "bp": 29.522419506871064,
+    "low": 1.3733217523413146,
+    "high": 60.090819554169705
+   },
+   "published 2008 or later: after publication": {
+    "bp": 13.841318095518254,
+    "low": 0.41649832446359136,
+    "high": 29.764067386456418
+   },
+   "sample ends 2008 or later: to 2005": {
+    "bp": 3.726834276135882,
+    "low": -69.962309553304,
+    "high": 69.98288484164883
+   },
+   "sample ends 2008 or later: 2006 on, inside the authors' own sample": {
+    "bp": 35.25675945670775,
+    "low": -14.195738913429262,
+    "high": 79.17447226130298
+   },
+   "published by 2005: share left after publication, to 2005": {
+    "predictors": 31,
+    "share": 1.8566098374676137,
+    "low": -15.816839233442883,
+    "high": 17.778320793691666
+   },
+   "published by 2005: share left from 2006": {
+    "predictors": 31,
+    "share": 0.2825199999033878,
+    "low": -2.285562452878071,
+    "high": 2.905799886424699
+   },
+   "published 2008 or later: share left from 2006, still unpublished": {
+    "predictors": 46,
+    "share": 4.801754408255768,
+    "low": -21.037101026445693,
+    "high": 14.578519439545182
+   },
+   "published 2008 or later: share left after publication": {
+    "predictors": 46,
+    "share": 2.2512589175069664,
+    "low": -8.019882582541419,
+    "high": 7.2353046625716875
+   },
+   "sample ends 2008 or later: share left from 2006, inside the sample": {
+    "predictors": 26,
+    "share": 9.460243424954019,
+    "low": -12.799284699274693,
+    "high": 12.907821640862604
+   }
+  }
+ }
+}

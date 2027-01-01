@@ -1,0 +1,956 @@
+{
+ "op": {
+  "cells": {
+   "published by 2005: before publication": {
+    "bp": 55.1275069007655,
+    "low": 47.1282700914855,
+    "high": 63.3368316046865
+   },
+   "published by 2005: after publication, to 2005": {
+    "bp": 49.49059480840702,
+    "low": 24.090804202530933,
+    "high": 81.88825145795037
+   },
+   "published by 2005: 2006 on": {
+    "bp": 25.686995389106595,
+    "low": 13.116703425592318,
+    "high": 39.43340937744797
+   },
+   "published 2008 or later: to 2005": {
+    "bp": 67.90071754749522,
+    "low": 56.83785930413741,
+    "high": 80.36349624288049
+   },
+   "published 2008 or later: 2006 to publication": {
+    "bp": 35.2181347565964,
+    "low": 23.61295187395984,
+    "high": 49.73948198671178
+   },
+   "published 2008 or later: after publication": {
+    "bp": 26.636929557046336,
+    "low": 16.348939657839335,
+    "high": 38.62922983515322
+   },
+   "sample ends 2008 or later: to 2005": {
+    "bp": 63.11708880689867,
+    "low": 52.18408890190052,
+    "high": 73.94793649763785
+   },
+   "sample ends 2008 or later: 2006 on, inside the authors' own sample": {
+    "bp": 35.220776116967116,
+    "low": 19.04059879066761,
+    "high": 52.06175421181546
+   },
+   "published by 2005: share left after publication, to 2005": {
+    "predictors": 102,
+    "share": 0.8977477413860664,
+    "low": 0.45262422295766486,
+    "high": 1.4752203629772702
+   },
+   "published by 2005: share left from 2006": {
+    "predictors": 102,
+    "share": 0.4659560504948194,
+    "low": 0.2313894071086885,
+    "high": 0.7457216580695373
+   },
+   "published 2008 or later: share left from 2006, still unpublished": {
+    "predictors": 73,
+    "share": 0.5186710248232944,
+    "low": 0.3344582790020329,
+    "high": 0.7594445848196066
+   },
+   "published 2008 or later: share left after publication": {
+    "predictors": 73,
+    "share": 0.3922923132353399,
+    "low": 0.23390723296524066,
+    "high": 0.5880018253300734
+   },
+   "sample ends 2008 or later: share left from 2006, inside the sample": {
+    "predictors": 33,
+    "share": 0.5580228236559209,
+    "low": 0.29151655570350127,
+    "high": 0.8556999073795787
+   }
+  },
+  "free": {
+   "kappa": 0.48,
+   "nu": 0.4,
+   "b": 1.25,
+   "tau": 0.12,
+   "sigma": 0.0,
+   "half_life": 12.0,
+   "c": 0.625,
+   "tau_new": 0.04,
+   "extra": 0.75
+  },
+  "cost_of_closing": {
+   "publication explains nothing": 5.406476121705509,
+   "calendar explains nothing": 19.84362077272499,
+   "publication works only after 2006, calendar nothing": 8.723003699637957
+  },
+  "profile": {
+   "1994": {
+    "log_likelihood": 554.5735207393665,
+    "b": 0.75,
+    "c": 1.125,
+    "lr_publication": 18.942826666096153,
+    "gain_over_par": 23.488016618166057
+   },
+   "1995": {
+    "log_likelihood": 557.3265735290202,
+    "b": 0.75,
+    "c": 1.125,
+    "lr_publication": 15.662459316980403,
+    "gain_over_par": 22.25915823255309
+   },
+   "1996": {
+    "log_likelihood": 558.0063259903701,
+    "b": 0.75,
+    "c": 1.125,
+    "lr_publication": 14.209344683674317,
+    "gain_over_par": 22.534863833449435
+   },
+   "1997": {
+    "log_likelihood": 550.7791126136827,
+    "b": 0.75,
+    "c": 1.125,
+    "lr_publication": 11.62653950460799,
+    "gain_over_par": 24.618463691735087
+   },
+   "1998": {
+    "log_likelihood": 543.029707312691,
+    "b": 0.75,
+    "c": 1.0,
+    "lr_publication": 8.053397740158289,
+    "gain_over_par": 26.979350423638152
+   },
+   "1999": {
+    "log_likelihood": 535.122337751414,
+    "b": 0.875,
+    "c": 0.875,
+    "lr_publication": 6.062489942754382,
+    "gain_over_par": 31.082254785951136
+   },
+   "2000": {
+    "log_likelihood": 530.2011592678738,
+    "b": 0.875,
+    "c": 0.875,
+    "lr_publication": 2.796190504120659,
+    "gain_over_par": 38.74606216664915
+   },
+   "2001": {
+    "log_likelihood": 532.2368458939369,
+    "b": 1.0,
+    "c": 0.75,
+    "lr_publication": 4.648584709055285,
+    "gain_over_par": 50.43814147528974
+   },
+   "2002": {
+    "log_likelihood": 543.0270712991623,
+    "b": 1.125,
+    "c": 0.625,
+    "lr_publication": -0.6089515820440283,
+    "gain_over_par": 74.63931475877644
+   },
+   "2003": {
+    "log_likelihood": 539.0219210124101,
+    "b": 1.125,
+    "c": 0.625,
+    "lr_publication": 4.495364046932991,
+    "gain_over_par": 93.52747422293805
+   },
+   "2004": {
+    "log_likelihood": 542.6090915983823,
+    "b": 1.125,
+    "c": 0.625,
+    "lr_publication": 8.512411969631103,
+    "gain_over_par": 92.0615742738687
+   },
+   "2005": {
+    "log_likelihood": 535.8960491163937,
+    "b": 1.125,
+    "c": 0.625,
+    "lr_publication": 8.862431168251987,
+    "gain_over_par": 83.76483887603945
+   },
+   "2006": {
+    "log_likelihood": 515.1439776472862,
+    "b": 1.125,
+    "c": 0.625,
+    "lr_publication": 8.18835857996919,
+    "gain_over_par": 74.59133843943664
+   },
+   "2007": {
+    "log_likelihood": 500.078150848106,
+    "b": 1.125,
+    "c": 0.625,
+    "lr_publication": 3.91332652872552,
+    "gain_over_par": 64.6587231513547
+   },
+   "2008": {
+    "log_likelihood": 502.70802436496183,
+    "b": 1.125,
+    "c": 0.625,
+    "lr_publication": 3.172365234423978,
+    "gain_over_par": 65.81266207392082
+   },
+   "2009": {
+    "log_likelihood": 530.026453862678,
+    "b": 1.125,
+    "c": 0.625,
+    "lr_publication": 6.1054748977908275,
+    "gain_over_par": 73.35599860160619
+   },
+   "2010": {
+    "log_likelihood": 533.1527465948473,
+    "b": 1.125,
+    "c": 0.625,
+    "lr_publication": 9.630880014634386,
+    "gain_over_par": 79.66251663441199
+   },
+   "2011": {
+    "log_likelihood": 557.31810191993,
+    "b": 1.125,
+    "c": 0.625,
+    "lr_publication": 10.06618230222557,
+    "gain_over_par": 78.18404760587919
+   },
+   "2012": {
+    "log_likelihood": 560.2224183287977,
+    "b": 1.125,
+    "c": 0.625,
+    "lr_publication": 5.338032168893278,
+    "gain_over_par": 72.14840802513072
+   },
+   "2013": {
+    "log_likelihood": 566.5308274413026,
+    "b": 1.0,
+    "c": 0.625,
+    "lr_publication": 5.617916746963601,
+    "gain_over_par": 65.70121834590554
+   }
+  },
+  "panel": {
+   "predictor effects": {
+    "after sample end": {
+     "bp": -14.160113655719877,
+     "se": 6.459706990408327
+    },
+    "after publication": {
+     "bp": -26.589079712755673,
+     "se": 7.176808322322194
+    },
+    "in-sample mean": 56.81616978375756,
+    "predictor_months": 159339
+   },
+   "predictor effects and a 2006 step": {
+    "after sample end": {
+     "bp": -4.380820954136419,
+     "se": 8.832058888159567
+    },
+    "after publication": {
+     "bp": 1.1244483351884476,
+     "se": 10.095343649074504
+    },
+    "from 2006": {
+     "bp": -32.05988977939372,
+     "se": 11.140004012879324
+    },
+    "in-sample mean": 56.81616978375756,
+    "predictor_months": 159339
+   },
+   "predictor and month effects": {
+    "after sample end": {
+     "bp": -19.926225019280484,
+     "se": 5.250615631452369
+    },
+    "after publication": {
+     "bp": -18.056100769632863,
+     "se": 9.43789019300356
+    },
+    "in-sample mean": 56.81616978375756,
+    "predictor_months": 159339
+   },
+   "predictor and month effects, to 2005": {
+    "after sample end": {
+     "bp": -24.803278907279683,
+     "se": 6.3513246263101815
+    },
+    "after publication": {
+     "bp": -21.991615270435254,
+     "se": 11.822609752052085
+    },
+    "in-sample mean": 56.81616978375756,
+    "predictor_months": 109754
+   },
+   "predictor and month effects, from 2006": {
+    "after sample end": {
+     "bp": -8.26710037019387,
+     "se": 6.699576713904636
+    },
+    "after publication": {
+     "bp": -17.755763080713265,
+     "se": 12.25054731110709
+    },
+    "in-sample mean": 56.81616978375756,
+    "predictor_months": 49585
+   }
+  },
+  "interval": {
+   "backtest": {
+    "b": 1.15,
+    "low": 1.05,
+    "high": 1.3,
+    "lr_at_one": 5.876069777821613
+   },
+   "live": {
+    "b": 1.15,
+    "low": 1.05,
+    "high": 1.25,
+    "lr_at_one": 7.628220080089704
+   },
+   "dropped": {
+    "b": 1.15,
+    "low": 0.95,
+    "high": 1.35,
+    "lr_at_one": 0.8809696971402445
+   }
+  }
+ },
+ "vwforce": {
+  "cells": {
+   "published by 2005: before publication": {
+    "bp": 34.89597743435173,
+    "low": 27.096577007861967,
+    "high": 42.70327435106454
+   },
+   "published by 2005: after publication, to 2005": {
+    "bp": 25.77272843367665,
+    "low": -0.536443426121927,
+    "high": 60.13689738506353
+   },
+   "published by 2005: 2006 on": {
+    "bp": 5.548613363335488,
+    "low": -6.6349822143962385,
+    "high": 17.469768617988713
+   },
+   "published 2008 or later: to 2005": {
+    "bp": 49.45157697926528,
+    "low": 36.43874633220824,
+    "high": 64.84821687049175
+   },
+   "published 2008 or later: 2006 to publication": {
+    "bp": 31.549396102656875,
+    "low": 16.416721070877657,
+    "high": 52.57382474586439
+   },
+   "published 2008 or later: after publication": {
+    "bp": 15.923849399469775,
+    "low": 3.673140606611927,
+    "high": 28.12023770649994
+   },
+   "sample ends 2008 or later: to 2005": {
+    "bp": 44.002432052735635,
+    "low": 33.50011521395414,
+    "high": 55.871573593915734
+   },
+   "sample ends 2008 or later: 2006 on, inside the authors' own sample": {
+    "bp": 39.55322626198963,
+    "low": 8.413090376893223,
+    "high": 80.05128383177207
+   },
+   "published by 2005: share left after publication, to 2005": {
+    "predictors": 102,
+    "share": 0.7385587201895047,
+    "low": -0.016919940540778954,
+    "high": 1.7648947073756782
+   },
+   "published by 2005: share left from 2006": {
+    "predictors": 102,
+    "share": 0.15900438306317258,
+    "low": -0.18705385012273365,
+    "high": 0.5230931669343482
+   },
+   "published 2008 or later: share left from 2006, still unpublished": {
+    "predictors": 73,
+    "share": 0.6379856423160242,
+    "low": 0.31797777582320813,
+    "high": 1.158656829326121
+   },
+   "published 2008 or later: share left after publication": {
+    "predictors": 73,
+    "share": 0.3220089301933999,
+    "low": 0.06846720057732816,
+    "high": 0.6112441339282859
+   },
+   "sample ends 2008 or later: share left from 2006, inside the sample": {
+    "predictors": 33,
+    "share": 0.8988872754711884,
+    "low": 0.19095834993265523,
+    "high": 1.8770193474696457
+   }
+  },
+  "free": {
+   "kappa": 0.24,
+   "nu": 0.2,
+   "b": 0.875,
+   "tau": 0.0,
+   "sigma": 0.0,
+   "half_life": 12.0,
+   "c": 0.625,
+   "tau_new": 0.04,
+   "extra": 0.625
+  },
+  "cost_of_closing": {
+   "publication explains nothing": 5.968610160480239,
+   "calendar explains nothing": 4.521159264197195,
+   "publication works only after 2006, calendar nothing": 5.556982351657098
+  },
+  "profile": {
+   "1994": {
+    "log_likelihood": 712.5184748026046,
+    "b": 0.5,
+    "c": 1.125,
+    "lr_publication": 41.13462470374361,
+    "gain_over_par": 5.867908512910617
+   },
+   "1995": {
+    "log_likelihood": 711.1699894653968,
+    "b": 0.5,
+    "c": 1.125,
+    "lr_publication": 40.94121870283834,
+    "gain_over_par": 6.605718741984219
+   },
+   "1996": {
+    "log_likelihood": 701.8151857000827,
+    "b": 0.5,
+    "c": 1.125,
+    "lr_publication": 39.76294719616271,
+    "gain_over_par": 7.616466832468632
+   },
+   "1997": {
+    "log_likelihood": 692.3483447573072,
+    "b": 0.5,
+    "c": 1.125,
+    "lr_publication": 40.134760406429905,
+    "gain_over_par": 7.670929837741824
+   },
+   "1998": {
+    "log_likelihood": 677.1776924482313,
+    "b": 0.5,
+    "c": 1.125,
+    "lr_publication": 36.73180916156343,
+    "gain_over_par": 10.509208399600539
+   },
+   "1999": {
+    "log_likelihood": 682.6445657412222,
+    "b": 0.5,
+    "c": 1.0,
+    "lr_publication": 29.050002807469355,
+    "gain_over_par": 15.97041569074463
+   },
+   "2000": {
+    "log_likelihood": 660.9291571464702,
+    "b": 0.5,
+    "c": 1.0,
+    "lr_publication": 23.313112225576333,
+    "gain_over_par": 23.08590031924723
+   },
+   "2001": {
+    "log_likelihood": 659.9716645829845,
+    "b": 0.625,
+    "c": 0.75,
+    "lr_publication": 8.19448231818069,
+    "gain_over_par": 35.03131312936512
+   },
+   "2002": {
+    "log_likelihood": 666.0464292614076,
+    "b": 0.75,
+    "c": 0.625,
+    "lr_publication": 3.701500813032908,
+    "gain_over_par": 43.4747971114557
+   },
+   "2003": {
+    "log_likelihood": 652.0922601443824,
+    "b": 0.875,
+    "c": 0.5,
+    "lr_publication": 0.9872481927745866,
+    "gain_over_par": 54.13725278789525
+   },
+   "2004": {
+    "log_likelihood": 652.0023775279824,
+    "b": 0.875,
+    "c": 0.5,
+    "lr_publication": 1.2850772889637483,
+    "gain_over_par": 51.1676173339697
+   },
+   "2005": {
+    "log_likelihood": 647.41652006136,
+    "b": 0.75,
+    "c": 0.5,
+    "lr_publication": 2.6320716942782383,
+    "gain_over_par": 46.08376813044924
+   },
+   "2006": {
+    "log_likelihood": 634.781273314768,
+    "b": 0.75,
+    "c": 0.625,
+    "lr_publication": 3.651497300173105,
+    "gain_over_par": 43.412458187090124
+   },
+   "2007": {
+    "log_likelihood": 615.9822447819989,
+    "b": 0.75,
+    "c": 0.625,
+    "lr_publication": 5.423823693176928,
+    "gain_over_par": 38.89007099946048
+   },
+   "2008": {
+    "log_likelihood": 628.5521007982366,
+    "b": 0.75,
+    "c": 0.625,
+    "lr_publication": 6.669239341052162,
+    "gain_over_par": 35.257621694903264
+   },
+   "2009": {
+    "log_likelihood": 653.0548305580262,
+    "b": 0.75,
+    "c": 0.5,
+    "lr_publication": 5.239846091250001,
+    "gain_over_par": 38.50368852249903
+   },
+   "2010": {
+    "log_likelihood": 655.6681948760345,
+    "b": 0.75,
+    "c": 0.5,
+    "lr_publication": 7.035246356655989,
+    "gain_over_par": 37.36339999012489
+   },
+   "2011": {
+    "log_likelihood": 668.2090241754032,
+    "b": 0.625,
+    "c": 0.625,
+    "lr_publication": 10.5996653242928,
+    "gain_over_par": 35.258836774333304
+   },
+   "2012": {
+    "log_likelihood": 679.8516724607865,
+    "b": 0.625,
+    "c": 0.5,
+    "lr_publication": 12.066397543243966,
+    "gain_over_par": 34.20120136229798
+   },
+   "2013": {
+    "log_likelihood": 688.8792323571424,
+    "b": 0.625,
+    "c": 0.625,
+    "lr_publication": 17.936730927464396,
+    "gain_over_par": 31.552590700075143
+   }
+  },
+  "panel": {
+   "predictor effects": {
+    "after sample end": {
+     "bp": -15.61867855808758,
+     "se": 6.092410613029247
+    },
+    "after publication": {
+     "bp": -27.26134502586355,
+     "se": 7.159071196526175
+    },
+    "in-sample mean": 40.363251640223595,
+    "predictor_months": 159339
+   },
+   "predictor effects and a 2006 step": {
+    "after sample end": {
+     "bp": -10.636043040234833,
+     "se": 8.909841646166418
+    },
+    "after publication": {
+     "bp": -13.141059092062209,
+     "se": 10.97317607381471
+    },
+    "from 2006": {
+     "bp": -16.334795407789187,
+     "se": 13.002535976524179
+    },
+    "in-sample mean": 40.363251640223595,
+    "predictor_months": 159339
+   },
+   "predictor and month effects": {
+    "after sample end": {
+     "bp": -16.49130040855634,
+     "se": 5.416364948719729
+    },
+    "after publication": {
+     "bp": -19.002600876378658,
+     "se": 8.92611698050282
+    },
+    "in-sample mean": 40.363251640223595,
+    "predictor_months": 159339
+   },
+   "predictor and month effects, to 2005": {
+    "after sample end": {
+     "bp": -18.058394647422077,
+     "se": 6.324484694225998
+    },
+    "after publication": {
+     "bp": -18.004158887495194,
+     "se": 11.58859272266132
+    },
+    "in-sample mean": 40.363251640223595,
+    "predictor_months": 109754
+   },
+   "predictor and month effects, from 2006": {
+    "after sample end": {
+     "bp": -10.325032208657639,
+     "se": 10.244876431535463
+    },
+    "after publication": {
+     "bp": -14.066416830055244,
+     "se": 12.698032368137513
+    },
+    "in-sample mean": 40.363251640223595,
+    "predictor_months": 49585
+   }
+  },
+  "interval": {
+   "backtest": {
+    "b": 0.7,
+    "low": 0.55,
+    "high": 0.95,
+    "lr_at_one": 4.0968146173413515
+   },
+   "live": {
+    "b": 0.8,
+    "low": 0.6,
+    "high": 0.95,
+    "lr_at_one": 4.514190739258538
+   },
+   "dropped": {
+    "b": 0.7,
+    "low": 0.5,
+    "high": 1.0,
+    "lr_at_one": 3.5201135206261824
+   }
+  }
+ },
+ "me20": {
+  "cells": {
+   "published by 2005: before publication": {
+    "bp": 39.804524824339275,
+    "low": 31.170488997470194,
+    "high": 48.59754479610971
+   },
+   "published by 2005: after publication, to 2005": {
+    "bp": 34.6918748098091,
+    "low": 2.9013083880802886,
+    "high": 75.2863407238311
+   },
+   "published by 2005: 2006 on": {
+    "bp": 12.839348743471552,
+    "low": 0.4634092306156879,
+    "high": 26.565040059620898
+   },
+   "published 2008 or later: to 2005": {
+    "bp": 50.19322008944239,
+    "low": 41.18782241763836,
+    "high": 59.800390147442755
+   },
+   "published 2008 or later: 2006 to publication": {
+    "bp": 18.825034058768644,
+    "low": 7.114344021968798,
+    "high": 33.78975501610768
+   },
+   "published 2008 or later: after publication": {
+    "bp": 22.2167699324706,
+    "low": 8.226015910037422,
+    "high": 35.53126377523677
+   },
+   "sample ends 2008 or later: to 2005": {
+    "bp": 49.6053064254651,
+    "low": 39.434369337436486,
+    "high": 59.93316772172705
+   },
+   "sample ends 2008 or later: 2006 on, inside the authors' own sample": {
+    "bp": 20.31409760747469,
+    "low": 5.620314565721369,
+    "high": 43.69188266055205
+   },
+   "published by 2005: share left after publication, to 2005": {
+    "predictors": 101,
+    "share": 0.8715560595913975,
+    "low": 0.08211159269271234,
+    "high": 1.8363385989206762
+   },
+   "published by 2005: share left from 2006": {
+    "predictors": 101,
+    "share": 0.3225600305526239,
+    "low": 0.011479275164094565,
+    "high": 0.6968265356494787
+   },
+   "published 2008 or later: share left from 2006, still unpublished": {
+    "predictors": 71,
+    "share": 0.3750513321365546,
+    "low": 0.14641475423947162,
+    "high": 0.6889069578515984
+   },
+   "published 2008 or later: share left after publication": {
+    "predictors": 71,
+    "share": 0.44262491812402494,
+    "low": 0.16207693151008754,
+    "high": 0.7348197426693801
+   },
+   "sample ends 2008 or later: share left from 2006, inside the sample": {
+    "predictors": 33,
+    "share": 0.4095146078373252,
+    "low": 0.11113928570756507,
+    "high": 0.9032330687868881
+   }
+  },
+  "free": {
+   "kappa": 0.48,
+   "nu": 0.2,
+   "b": 1.0,
+   "tau": 0.0,
+   "sigma": 0.0,
+   "half_life": 12.0,
+   "c": 0.375,
+   "tau_new": 0.0,
+   "extra": 1.125
+  },
+  "cost_of_closing": {
+   "publication explains nothing": 0.1896245869620543,
+   "calendar explains nothing": 29.365122934137617,
+   "publication works only after 2006, calendar nothing": 29.137087839738342
+  },
+  "profile": {
+   "1994": {
+    "log_likelihood": 695.9767610194207,
+    "b": 0.625,
+    "c": 1.0,
+    "lr_publication": 19.40642131678851,
+    "gain_over_par": 27.414018058842885
+   },
+   "1995": {
+    "log_likelihood": 698.4555686258858,
+    "b": 0.625,
+    "c": 0.875,
+    "lr_publication": 17.736070853149613,
+    "gain_over_par": 28.43483796430337
+   },
+   "1996": {
+    "log_likelihood": 693.0611717163803,
+    "b": 0.625,
+    "c": 0.875,
+    "lr_publication": 16.056064758197408,
+    "gain_over_par": 31.032493758370947
+   },
+   "1997": {
+    "log_likelihood": 682.5584468542274,
+    "b": 0.75,
+    "c": 0.875,
+    "lr_publication": 13.808482101812842,
+    "gain_over_par": 31.98130935677591
+   },
+   "1998": {
+    "log_likelihood": 674.5498039559342,
+    "b": 0.75,
+    "c": 0.75,
+    "lr_publication": 10.35228593166812,
+    "gain_over_par": 37.2748255927695
+   },
+   "1999": {
+    "log_likelihood": 675.8156876972803,
+    "b": 0.75,
+    "c": 0.75,
+    "lr_publication": 6.182374086339223,
+    "gain_over_par": 46.036450102711115
+   },
+   "2000": {
+    "log_likelihood": 655.7512156901314,
+    "b": 0.875,
+    "c": 0.625,
+    "lr_publication": 3.52038969553314,
+    "gain_over_par": 53.33433827215731
+   },
+   "2001": {
+    "log_likelihood": 669.3154892689129,
+    "b": 1.0,
+    "c": 0.5,
+    "lr_publication": 0.0,
+    "gain_over_par": 65.37891069176703
+   },
+   "2002": {
+    "log_likelihood": 671.5330725775093,
+    "b": 1.0,
+    "c": 0.5,
+    "lr_publication": 0.0,
+    "gain_over_par": 75.76115573166999
+   },
+   "2003": {
+    "log_likelihood": 658.4385210201945,
+    "b": 1.125,
+    "c": 0.375,
+    "lr_publication": 1.7582175939855915,
+    "gain_over_par": 92.6144181365753
+   },
+   "2004": {
+    "log_likelihood": 664.9086344287215,
+    "b": 1.125,
+    "c": 0.375,
+    "lr_publication": 1.4753093568269833,
+    "gain_over_par": 91.82063859845357
+   },
+   "2005": {
+    "log_likelihood": 660.1012312210819,
+    "b": 1.125,
+    "c": 0.375,
+    "lr_publication": 0.360487551152346,
+    "gain_over_par": 87.05776903135848
+   },
+   "2006": {
+    "log_likelihood": 648.3693336153898,
+    "b": 1.0,
+    "c": 0.375,
+    "lr_publication": 0.0,
+    "gain_over_par": 83.89556535133079
+   },
+   "2007": {
+    "log_likelihood": 633.6542667916387,
+    "b": 1.0,
+    "c": 0.375,
+    "lr_publication": 0.0,
+    "gain_over_par": 75.05260305472984
+   },
+   "2008": {
+    "log_likelihood": 642.2047156019051,
+    "b": 1.0,
+    "c": 0.375,
+    "lr_publication": 0.0,
+    "gain_over_par": 71.21910875748517
+   },
+   "2009": {
+    "log_likelihood": 660.6971978614451,
+    "b": 1.0,
+    "c": 0.375,
+    "lr_publication": 0.0,
+    "gain_over_par": 74.35543222945398
+   },
+   "2010": {
+    "log_likelihood": 664.9447314278818,
+    "b": 0.875,
+    "c": 0.5,
+    "lr_publication": 0.1599502833346378,
+    "gain_over_par": 71.07332009850552
+   },
+   "2011": {
+    "log_likelihood": 687.5246392557021,
+    "b": 0.875,
+    "c": 0.5,
+    "lr_publication": 2.570300271127053,
+    "gain_over_par": 63.58450900568505
+   },
+   "2012": {
+    "log_likelihood": 693.6273116044775,
+    "b": 0.875,
+    "c": 0.5,
+    "lr_publication": 3.915164544228901,
+    "gain_over_par": 58.16119951602832
+   },
+   "2013": {
+    "log_likelihood": 697.9636954906382,
+    "b": 0.875,
+    "c": 0.5,
+    "lr_publication": 5.7447425587797625,
+    "gain_over_par": 52.27607862423429
+   }
+  },
+  "panel": {
+   "predictor effects": {
+    "after sample end": {
+     "bp": -15.316028951780021,
+     "se": 5.942356805848269
+    },
+    "after publication": {
+     "bp": -23.675338685925343,
+     "se": 7.52581500864641
+    },
+    "in-sample mean": 42.0540039635906,
+    "predictor_months": 157650
+   },
+   "predictor effects and a 2006 step": {
+    "after sample end": {
+     "bp": -7.717443794716548,
+     "se": 8.973869914788507
+    },
+    "after publication": {
+     "bp": -2.0477062146499305,
+     "se": 11.187372513682948
+    },
+    "from 2006": {
+     "bp": -25.030533021175913,
+     "se": 13.300178591932488
+    },
+    "in-sample mean": 42.0540039635906,
+    "predictor_months": 157650
+   },
+   "predictor and month effects": {
+    "after sample end": {
+     "bp": -18.418720523107577,
+     "se": 5.188050803955096
+    },
+    "after publication": {
+     "bp": -16.32851187657372,
+     "se": 7.407394552089818
+    },
+    "in-sample mean": 42.0540039635906,
+    "predictor_months": 157650
+   },
+   "predictor and month effects, to 2005": {
+    "after sample end": {
+     "bp": -21.7226243980881,
+     "se": 6.1660765550873835
+    },
+    "after publication": {
+     "bp": -18.787328657775628,
+     "se": 9.812919637266615
+    },
+    "in-sample mean": 42.0540039635906,
+    "predictor_months": 108542
+   },
+   "predictor and month effects, from 2006": {
+    "after sample end": {
+     "bp": -1.366237191972841,
+     "se": 10.155008753587575
+    },
+    "after publication": {
+     "bp": -1.311277249984974,
+     "se": 13.357300807319568
+    },
+    "in-sample mean": 42.0540039635906,
+    "predictor_months": 49108
+   }
+  },
+  "interval": {
+   "backtest": {
+    "b": 1.05,
+    "low": 0.9,
+    "high": 1.2,
+    "lr_at_one": 0.44534860408612076
+   },
+   "live": {
+    "b": 1.0,
+    "low": 0.85,
+    "high": 1.15,
+    "lr_at_one": 0.0
+   },
+   "dropped": {
+    "b": 1.1,
+    "low": 0.95,
+    "high": 1.25,
+    "lr_at_one": 1.177048391012704
+   }
+  }
+ }
+}

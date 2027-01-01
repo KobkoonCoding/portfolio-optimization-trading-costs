@@ -1,0 +1,412 @@
+{
+ "months": "1986-01 to 2005-12",
+ "record": "own record 240",
+ "op": {
+  "priced over par, Sharpe": {
+   "gap": -0.024359854878750475,
+   "se": 0.02448431136763093,
+   "low": -0.07616058667031486,
+   "high": 0.019627435734390224,
+   "p_greater": 0.8442,
+   "p_two_sided": 0.3073
+  },
+  "priced over KNS, Sharpe": {
+   "gap": 0.2137755212798802,
+   "se": 0.0960640033250571,
+   "low": 0.041449171422704725,
+   "high": 0.4153535213484596,
+   "p_greater": 0.0196,
+   "p_two_sided": 0.0254
+  },
+  "priced over par, utility": {
+   "gap": -0.04162424785722876,
+   "se": 0.014317905277341786,
+   "low": -0.07128505731725455,
+   "high": -0.015246201542658658,
+   "p_greater": 0.9954,
+   "p_two_sided": 0.0057
+  },
+  "par own record over par, utility": {
+   "gap": 0.2462606141228752,
+   "se": 0.0653918891707122,
+   "low": 0.12621758097665134,
+   "high": 0.38033243075609174,
+   "p_greater": 0.0001,
+   "p_two_sided": 0.0001
+  },
+  "par own record over priced, utility": {
+   "gap": 0.287884861980104,
+   "se": 0.061469739717574357,
+   "low": 0.17545329229786324,
+   "high": 0.4136671415859721,
+   "p_greater": 0.0001,
+   "p_two_sided": 0.0001
+  },
+  "cost-aware par over cost-blind par, net Sharpe (main)": {
+   "gap": 2.3170407141839715,
+   "se": 0.4314916214561594,
+   "low": 1.5784356589985573,
+   "high": 3.2736845083372663,
+   "p_greater": 0.0001,
+   "p_two_sided": 0.0001
+  },
+  "cost-aware priced over cost-aware par, net Sharpe (main)": {
+   "gap": -0.04900940585758118,
+   "se": 0.036576283672295394,
+   "low": -0.12552267871116923,
+   "high": 0.017860823435128688,
+   "p_greater": 0.905,
+   "p_two_sided": 0.1741
+  },
+  "cost-aware priced over cost-aware KNS, net Sharpe (main)": {
+   "gap": -0.03711459945207085,
+   "se": 0.12638030912484347,
+   "low": -0.2797296275206821,
+   "high": 0.21445369881542709,
+   "p_greater": 0.6311,
+   "p_two_sided": 0.7703
+  },
+  "cost-aware par over cost-blind par, net Sharpe (middle)": {
+   "gap": 2.3699861349672195,
+   "se": 0.42859563905869463,
+   "low": 1.639576459162937,
+   "high": 3.3232439032999816,
+   "p_greater": 0.0001,
+   "p_two_sided": 0.0001
+  },
+  "cost-aware priced over cost-aware par, net Sharpe (middle)": {
+   "gap": -0.048921084252842584,
+   "se": 0.03660195792576377,
+   "low": -0.125508407969051,
+   "high": 0.017948346547033426,
+   "p_greater": 0.9045,
+   "p_two_sided": 0.1751
+  },
+  "cost-aware priced over cost-aware KNS, net Sharpe (middle)": {
+   "gap": -0.03380507991355164,
+   "se": 0.12639953936327947,
+   "low": -0.27622766595863424,
+   "high": 0.21752738712841724,
+   "p_greater": 0.6208,
+   "p_two_sided": 0.7919
+  },
+  "cost-aware par over cost-blind par, net Sharpe (raw)": {
+   "gap": 2.5585130138979317,
+   "se": 0.4248532909789209,
+   "low": 1.8224203943629989,
+   "high": 3.489502989776281,
+   "p_greater": 0.0001,
+   "p_two_sided": 0.0001
+  },
+  "cost-aware priced over cost-aware par, net Sharpe (raw)": {
+   "gap": -0.048638139489772025,
+   "se": 0.03663798853552748,
+   "low": -0.12536446725508976,
+   "high": 0.01810219552711584,
+   "p_greater": 0.9034,
+   "p_two_sided": 0.1765
+  },
+  "cost-aware priced over cost-aware KNS, net Sharpe (raw)": {
+   "gap": -0.021743052939780405,
+   "se": 0.12650577720550366,
+   "low": -0.26576921333972925,
+   "high": 0.22878314295883326,
+   "p_greater": 0.5857,
+   "p_two_sided": 0.8638
+  },
+  "retention believed in January": {
+   "1986": 1.5,
+   "1987": 1.25,
+   "1988": 1.25,
+   "1989": 1.125,
+   "1990": 1.125,
+   "1991": 1.0,
+   "1992": 1.0,
+   "1993": 1.0,
+   "1994": 1.25,
+   "1995": 1.25,
+   "1996": 1.125,
+   "1997": 1.0,
+   "1998": 1.0,
+   "1999": 1.0,
+   "2000": 0.875,
+   "2001": 1.0,
+   "2002": 1.0,
+   "2003": 1.0,
+   "2004": 1.125,
+   "2005": 1.0
+  }
+ },
+ "vwforce": {
+  "priced over par, Sharpe": {
+   "gap": -0.013577778381805627,
+   "se": 0.02600058850738932,
+   "low": -0.07560585721130803,
+   "high": 0.02521694467949807,
+   "p_greater": 0.7179,
+   "p_two_sided": 0.5938
+  },
+  "priced over KNS, Sharpe": {
+   "gap": -0.10286745652807827,
+   "se": 0.08863603849302602,
+   "low": -0.3033982696330279,
+   "high": 0.042370812666309356,
+   "p_greater": 0.8647,
+   "p_two_sided": 0.2255
+  },
+  "priced over par, utility": {
+   "gap": 0.003449557300839068,
+   "se": 0.007825251957568564,
+   "low": -0.011698513608629956,
+   "high": 0.01925917743495171,
+   "p_greater": 0.3232,
+   "p_two_sided": 0.655
+  },
+  "par own record over par, utility": {
+   "gap": 0.013687486035037066,
+   "se": 0.012199277816238096,
+   "low": -0.009065416100051769,
+   "high": 0.03873500814619898,
+   "p_greater": 0.1343,
+   "p_two_sided": 0.262
+  },
+  "par own record over priced, utility": {
+   "gap": 0.010237928734197998,
+   "se": 0.008327626450870033,
+   "low": -0.005202438739222725,
+   "high": 0.027291058554106767,
+   "p_greater": 0.1144,
+   "p_two_sided": 0.2181
+  },
+  "cost-aware par over cost-blind par, net Sharpe (main)": {
+   "gap": 1.007312186004322,
+   "se": 0.2334994959117286,
+   "low": 0.6204220416896654,
+   "high": 1.5404753050995665,
+   "p_greater": 0.0004,
+   "p_two_sided": 0.0004
+  },
+  "cost-aware priced over cost-aware par, net Sharpe (main)": {
+   "gap": -0.07199011952894285,
+   "se": 0.05931329718025531,
+   "low": -0.21358139385538416,
+   "high": 0.017585998011037062,
+   "p_greater": 0.874,
+   "p_two_sided": 0.1961
+  },
+  "cost-aware priced over cost-aware KNS, net Sharpe (main)": {
+   "gap": -0.13073771279754648,
+   "se": 0.1088008387088921,
+   "low": -0.37362340718492276,
+   "high": 0.052486378842691646,
+   "p_greater": 0.8775,
+   "p_two_sided": 0.218
+  },
+  "cost-aware par over cost-blind par, net Sharpe (middle)": {
+   "gap": 1.0207261553166411,
+   "se": 0.23354840721173162,
+   "low": 0.6350887540918221,
+   "high": 1.5544082375298214,
+   "p_greater": 0.0004,
+   "p_two_sided": 0.0004
+  },
+  "cost-aware priced over cost-aware par, net Sharpe (middle)": {
+   "gap": -0.07219609905433311,
+   "se": 0.059332505738802235,
+   "low": -0.21377321920185896,
+   "high": 0.01745485938618258,
+   "p_greater": 0.8745,
+   "p_two_sided": 0.1946
+  },
+  "cost-aware priced over cost-aware KNS, net Sharpe (middle)": {
+   "gap": -0.12890915879027542,
+   "se": 0.108807168575467,
+   "low": -0.37131842141386623,
+   "high": 0.05483350301636477,
+   "p_greater": 0.8751,
+   "p_two_sided": 0.2247
+  },
+  "cost-aware par over cost-blind par, net Sharpe (raw)": {
+   "gap": 1.0722024778423047,
+   "se": 0.23567736556823782,
+   "low": 0.6932039069993184,
+   "high": 1.6183556510090509,
+   "p_greater": 0.0002,
+   "p_two_sided": 0.0002
+  },
+  "cost-aware priced over cost-aware par, net Sharpe (raw)": {
+   "gap": -0.07291745908444475,
+   "se": 0.05939645987159737,
+   "low": -0.21423496568426983,
+   "high": 0.016963711710879372,
+   "p_greater": 0.8764,
+   "p_two_sided": 0.1903
+  },
+  "cost-aware priced over cost-aware KNS, net Sharpe (raw)": {
+   "gap": -0.12199831791961852,
+   "se": 0.10894008947428334,
+   "low": -0.36324639699104944,
+   "high": 0.06291529144178752,
+   "p_greater": 0.8654,
+   "p_two_sided": 0.2514
+  },
+  "retention believed in January": {
+   "1986": 1.5,
+   "1987": 1.125,
+   "1988": 1.0,
+   "1989": 1.0,
+   "1990": 1.25,
+   "1991": 0.625,
+   "1992": 0.625,
+   "1993": 0.875,
+   "1994": 0.75,
+   "1995": 0.75,
+   "1996": 0.5,
+   "1997": 0.625,
+   "1998": 0.625,
+   "1999": 0.875,
+   "2000": 0.75,
+   "2001": 0.875,
+   "2002": 1.0,
+   "2003": 1.25,
+   "2004": 1.25,
+   "2005": 1.0
+  }
+ },
+ "me20": {
+  "priced over par, Sharpe": {
+   "gap": -0.004760256653506545,
+   "se": 0.012731850618265006,
+   "low": -0.03356896145402686,
+   "high": 0.017136003194203407,
+   "p_greater": 0.613,
+   "p_two_sided": 0.693
+  },
+  "priced over KNS, Sharpe": {
+   "gap": 0.05131324336818732,
+   "se": 0.11476487744452984,
+   "low": -0.15855700469648368,
+   "high": 0.28602072493506403,
+   "p_greater": 0.3408,
+   "p_two_sided": 0.669
+  },
+  "priced over par, utility": {
+   "gap": 0.00812451589892245,
+   "se": 0.011312513373490292,
+   "low": -0.011785755930629065,
+   "high": 0.03225264283177941,
+   "p_greater": 0.2292,
+   "p_two_sided": 0.4719
+  },
+  "par own record over par, utility": {
+   "gap": 0.02148378039364672,
+   "se": 0.01822596560946992,
+   "low": -0.008943828407152375,
+   "high": 0.06154873849735161,
+   "p_greater": 0.1241,
+   "p_two_sided": 0.2323
+  },
+  "par own record over priced, utility": {
+   "gap": 0.013359264494724271,
+   "se": 0.009504356831046478,
+   "low": -0.004226497334664546,
+   "high": 0.0330661978307437,
+   "p_greater": 0.0836,
+   "p_two_sided": 0.1621
+  },
+  "cost-aware par over cost-blind par, net Sharpe (main)": {
+   "gap": 0.8886405755345557,
+   "se": 0.22952093781241426,
+   "low": 0.4542893174730339,
+   "high": 1.3618966235358965,
+   "p_greater": 0.0002,
+   "p_two_sided": 0.0003
+  },
+  "cost-aware priced over cost-aware par, net Sharpe (main)": {
+   "gap": -0.00797161513678235,
+   "se": 0.01646247821618655,
+   "low": -0.04696517069792739,
+   "high": 0.01803295284287939,
+   "p_greater": 0.6734,
+   "p_two_sided": 0.6061
+  },
+  "cost-aware priced over cost-aware KNS, net Sharpe (main)": {
+   "gap": 0.0632466831295942,
+   "se": 0.07066568529559183,
+   "low": -0.07685831615987446,
+   "high": 0.20389601419458928,
+   "p_greater": 0.1778,
+   "p_two_sided": 0.3578
+  },
+  "cost-aware par over cost-blind par, net Sharpe (middle)": {
+   "gap": 0.9260907566424319,
+   "se": 0.2271754292136203,
+   "low": 0.4948860628110044,
+   "high": 1.399438425627289,
+   "p_greater": 0.0001,
+   "p_two_sided": 0.0001
+  },
+  "cost-aware priced over cost-aware par, net Sharpe (middle)": {
+   "gap": -0.007851850738526678,
+   "se": 0.016412790939810476,
+   "low": -0.04660379680253597,
+   "high": 0.01811505296494494,
+   "p_greater": 0.6709,
+   "p_two_sided": 0.6111
+  },
+  "cost-aware priced over cost-aware KNS, net Sharpe (middle)": {
+   "gap": 0.06773792734476575,
+   "se": 0.0707092199581073,
+   "low": -0.07312760769731144,
+   "high": 0.20900528689248887,
+   "p_greater": 0.1607,
+   "p_two_sided": 0.3259
+  },
+  "cost-aware par over cost-blind par, net Sharpe (raw)": {
+   "gap": 1.065393726066109,
+   "se": 0.23115503865904213,
+   "low": 0.6310090898691891,
+   "high": 1.5543893099777997,
+   "p_greater": 0.0001,
+   "p_two_sided": 0.0001
+  },
+  "cost-aware priced over cost-aware par, net Sharpe (raw)": {
+   "gap": -0.007385925256374437,
+   "se": 0.016220779363951728,
+   "low": -0.04524746852850319,
+   "high": 0.018791992958895075,
+   "p_greater": 0.6646,
+   "p_two_sided": 0.6301
+  },
+  "cost-aware priced over cost-aware KNS, net Sharpe (raw)": {
+   "gap": 0.08446200867144876,
+   "se": 0.07168104368254266,
+   "low": -0.05627747418342353,
+   "high": 0.23041992813340012,
+   "p_greater": 0.1157,
+   "p_two_sided": 0.229
+  },
+  "retention believed in January": {
+   "1986": 1.125,
+   "1987": 1.125,
+   "1988": 1.0,
+   "1989": 1.0,
+   "1990": 1.125,
+   "1991": 1.0,
+   "1992": 1.0,
+   "1993": 1.125,
+   "1994": 1.25,
+   "1995": 1.125,
+   "1996": 1.125,
+   "1997": 0.875,
+   "1998": 0.875,
+   "1999": 1.0,
+   "2000": 0.875,
+   "2001": 0.875,
+   "2002": 0.875,
+   "2003": 1.0,
+   "2004": 1.0,
+   "2005": 1.0
+  }
+ }
+}

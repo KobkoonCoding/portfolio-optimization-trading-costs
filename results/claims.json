@@ -1,0 +1,910 @@
+{
+ "months": "2006-01 to 2025-12",
+ "record": "own record 240",
+ "op": {
+  "priced over par, Sharpe": {
+   "gap": 0.019431070344949397,
+   "se": 0.032601859095304365,
+   "low": -0.04246002158069766,
+   "high": 0.0848081506214552,
+   "p_greater": 0.2606,
+   "p_two_sided": 0.5525
+  },
+  "priced over KNS, Sharpe": {
+   "gap": 0.41850857911848705,
+   "se": 0.16817378443148628,
+   "low": 0.10313192693172338,
+   "high": 0.7694921369450095,
+   "p_greater": 0.0109,
+   "p_two_sided": 0.0156
+  },
+  "priced over par, utility": {
+   "gap": 0.2024548037068518,
+   "se": 0.04688566537890178,
+   "low": 0.11674141911957393,
+   "high": 0.3013118567665293,
+   "p_greater": 0.0001,
+   "p_two_sided": 0.0001
+  },
+  "par own record over par, utility": {
+   "gap": 0.5604580652497835,
+   "se": 0.1036616493956801,
+   "low": 0.3712664773087891,
+   "high": 0.7733490777664159,
+   "p_greater": 0.0001,
+   "p_two_sided": 0.0001
+  },
+  "par own record over priced, utility": {
+   "gap": 0.3580032615429317,
+   "se": 0.08375521038277857,
+   "low": 0.21853123392526008,
+   "high": 0.5436642164792705,
+   "p_greater": 0.0005,
+   "p_two_sided": 0.0005
+  },
+  "cost-aware par over cost-blind par, net Sharpe (main)": {
+   "gap": 0.8883477256318933,
+   "se": 0.12070810565323926,
+   "low": 0.6477589193072922,
+   "high": 1.1177148743635112,
+   "p_greater": 0.0001,
+   "p_two_sided": 0.0001
+  },
+  "cost-aware priced over cost-aware par, net Sharpe (main)": {
+   "gap": 0.025913232554622523,
+   "se": 0.039610731626001004,
+   "low": -0.048083472339845765,
+   "high": 0.10764648225982713,
+   "p_greater": 0.2443,
+   "p_two_sided": 0.5073
+  },
+  "cost-aware priced over cost-aware KNS, net Sharpe (main)": {
+   "gap": 0.21515830050975526,
+   "se": 0.1389791788140249,
+   "low": -0.055145721282952725,
+   "high": 0.4949978038648838,
+   "p_greater": 0.0644,
+   "p_two_sided": 0.1228
+  },
+  "cost-aware priced over equal weights, net Sharpe (main)": {
+   "gap": 0.8324640656867165,
+   "se": 0.2531855370669319,
+   "low": 0.3751754946674555,
+   "high": 1.3651028582343712,
+   "p_greater": 0.0013,
+   "p_two_sided": 0.0015
+  },
+  "cost-aware par over equal weights, net Sharpe (main)": {
+   "gap": 0.806550833132094,
+   "se": 0.23855452592711174,
+   "low": 0.37953961633956346,
+   "high": 1.3019016792382108,
+   "p_greater": 0.0006,
+   "p_two_sided": 0.0007
+  },
+  "cost-aware par over cost-blind par, net Sharpe (middle)": {
+   "gap": 1.0711217052669986,
+   "se": 0.11496210548073484,
+   "low": 0.8445971284966532,
+   "high": 1.2958298281199145,
+   "p_greater": 0.0001,
+   "p_two_sided": 0.0001
+  },
+  "cost-aware priced over cost-aware par, net Sharpe (middle)": {
+   "gap": 0.026933250302551892,
+   "se": 0.03913376652700554,
+   "low": -0.04568776402427694,
+   "high": 0.10860486894672039,
+   "p_greater": 0.2347,
+   "p_two_sided": 0.4844
+  },
+  "cost-aware priced over cost-aware KNS, net Sharpe (middle)": {
+   "gap": 0.21839608440090452,
+   "se": 0.13762489506606987,
+   "low": -0.04955559558573578,
+   "high": 0.4933520423165832,
+   "p_greater": 0.0601,
+   "p_two_sided": 0.114
+  },
+  "cost-aware priced over equal weights, net Sharpe (middle)": {
+   "gap": 0.7961433188634404,
+   "se": 0.254030068721037,
+   "low": 0.33696927960310596,
+   "high": 1.330571756845759,
+   "p_greater": 0.0025,
+   "p_two_sided": 0.0028
+  },
+  "cost-aware par over equal weights, net Sharpe (middle)": {
+   "gap": 0.7692100685608885,
+   "se": 0.23868663473435828,
+   "low": 0.3398227645364489,
+   "high": 1.2663827867682769,
+   "p_greater": 0.0014,
+   "p_two_sided": 0.0016
+  },
+  "cost-aware par over cost-blind par, net Sharpe (raw)": {
+   "gap": 1.718854617818553,
+   "se": 0.11130712149925573,
+   "low": 1.5204071522504345,
+   "high": 1.9580874467066374,
+   "p_greater": 0.0001,
+   "p_two_sided": 0.0001
+  },
+  "cost-aware priced over cost-aware par, net Sharpe (raw)": {
+   "gap": 0.03355629587232878,
+   "se": 0.038034685878446134,
+   "low": -0.035362661359707136,
+   "high": 0.11369862011133383,
+   "p_greater": 0.1878,
+   "p_two_sided": 0.3725
+  },
+  "cost-aware priced over cost-aware KNS, net Sharpe (raw)": {
+   "gap": 0.23043968422159877,
+   "se": 0.13600646591063745,
+   "low": -0.029526181563718813,
+   "high": 0.5014767995822106,
+   "p_greater": 0.0498,
+   "p_two_sided": 0.091
+  },
+  "cost-aware priced over equal weights, net Sharpe (raw)": {
+   "gap": 0.6716158655140059,
+   "se": 0.25790940328141365,
+   "low": 0.2068762570952072,
+   "high": 1.2081039804797897,
+   "p_greater": 0.0081,
+   "p_two_sided": 0.0106
+  },
+  "cost-aware par over equal weights, net Sharpe (raw)": {
+   "gap": 0.6380595696416771,
+   "se": 0.24057617818929458,
+   "low": 0.20645834708345986,
+   "high": 1.1394870387921479,
+   "p_greater": 0.0081,
+   "p_two_sided": 0.0102
+  },
+  "retention believed in January": {
+   "1986": 1.5,
+   "1987": 1.25,
+   "1988": 1.25,
+   "1989": 1.125,
+   "1990": 1.125,
+   "1991": 1.0,
+   "1992": 1.0,
+   "1993": 1.0,
+   "1994": 1.25,
+   "1995": 1.25,
+   "1996": 1.125,
+   "1997": 1.0,
+   "1998": 1.0,
+   "1999": 1.0,
+   "2000": 0.875,
+   "2001": 1.0,
+   "2002": 1.0,
+   "2003": 1.0,
+   "2004": 1.125,
+   "2005": 1.0,
+   "2006": 1.0,
+   "2007": 1.0,
+   "2008": 1.0,
+   "2009": 1.0,
+   "2010": 1.0,
+   "2011": 1.125,
+   "2012": 0.875,
+   "2013": 0.875,
+   "2014": 0.75,
+   "2015": 0.75,
+   "2016": 0.875,
+   "2017": 0.75,
+   "2018": 0.75,
+   "2019": 0.75,
+   "2020": 0.75,
+   "2021": 0.75,
+   "2022": 0.75,
+   "2023": 0.75,
+   "2024": 0.875,
+   "2025": 0.75
+  }
+ },
+ "vwforce": {
+  "priced over par, Sharpe": {
+   "gap": -0.09678935726207094,
+   "se": 0.05834084882741168,
+   "low": -0.20977554224272799,
+   "high": 0.018061095584507386,
+   "p_greater": 0.9522,
+   "p_two_sided": 0.0956
+  },
+  "priced over KNS, Sharpe": {
+   "gap": -0.2648892513704584,
+   "se": 0.09799435443873328,
+   "low": -0.45673823665493546,
+   "high": -0.06924812715861173,
+   "p_greater": 0.9973,
+   "p_two_sided": 0.0054
+  },
+  "priced over par, utility": {
+   "gap": 0.06933127104816883,
+   "se": 0.021190121402190974,
+   "low": 0.02937766469411514,
+   "high": 0.1125466715710534,
+   "p_greater": 0.0006,
+   "p_two_sided": 0.0007
+  },
+  "par own record over par, utility": {
+   "gap": 0.08589014332703555,
+   "se": 0.023654308057015575,
+   "low": 0.041850327370658136,
+   "high": 0.13379705214372653,
+   "p_greater": 0.0003,
+   "p_two_sided": 0.0003
+  },
+  "par own record over priced, utility": {
+   "gap": 0.016558872278866717,
+   "se": 0.007384194620050983,
+   "low": 0.002791766390049131,
+   "high": 0.03165082699131033,
+   "p_greater": 0.0153,
+   "p_two_sided": 0.024
+  },
+  "cost-aware par over cost-blind par, net Sharpe (main)": {
+   "gap": 0.5642910236412818,
+   "se": 0.12346932397982498,
+   "low": 0.3349873867271492,
+   "high": 0.8170209114233523,
+   "p_greater": 0.0001,
+   "p_two_sided": 0.0001
+  },
+  "cost-aware priced over cost-aware par, net Sharpe (main)": {
+   "gap": 0.0820048325513017,
+   "se": 0.09293891293156258,
+   "low": -0.10369530804443167,
+   "high": 0.2617445082542879,
+   "p_greater": 0.182,
+   "p_two_sided": 0.376
+  },
+  "cost-aware priced over cost-aware KNS, net Sharpe (main)": {
+   "gap": -0.02423886308823342,
+   "se": 0.132779885783691,
+   "low": -0.2951497366660718,
+   "high": 0.2255141984902207,
+   "p_greater": 0.5761,
+   "p_two_sided": 0.8468
+  },
+  "cost-aware priced over equal weights, net Sharpe (main)": {
+   "gap": 0.37134323246324663,
+   "se": 0.2574931228272255,
+   "low": -0.12914873511214428,
+   "high": 0.8955144782960963,
+   "p_greater": 0.0762,
+   "p_two_sided": 0.1452
+  },
+  "cost-aware par over equal weights, net Sharpe (main)": {
+   "gap": 0.28933839991194493,
+   "se": 0.2562693437498452,
+   "low": -0.2100461433369414,
+   "high": 0.8085098960450665,
+   "p_greater": 0.1334,
+   "p_two_sided": 0.2567
+  },
+  "cost-aware par over cost-blind par, net Sharpe (middle)": {
+   "gap": 0.6824253586902795,
+   "se": 0.12573362330900922,
+   "low": 0.4504423025038556,
+   "high": 0.9401078091978712,
+   "p_greater": 0.0001,
+   "p_two_sided": 0.0001
+  },
+  "cost-aware priced over cost-aware par, net Sharpe (middle)": {
+   "gap": 0.13076921897378935,
+   "se": 0.09374698181142481,
+   "low": -0.05571229164131482,
+   "high": 0.31103129018424747,
+   "p_greater": 0.0837,
+   "p_two_sided": 0.1658
+  },
+  "cost-aware priced over cost-aware KNS, net Sharpe (middle)": {
+   "gap": 0.04150543201377088,
+   "se": 0.1336732143890303,
+   "low": -0.2286416096775474,
+   "high": 0.2918631837265346,
+   "p_greater": 0.3746,
+   "p_two_sided": 0.7511
+  },
+  "cost-aware priced over equal weights, net Sharpe (middle)": {
+   "gap": 0.3748805096937794,
+   "se": 0.26000047463717985,
+   "low": -0.12791259329383903,
+   "high": 0.9035618636501654,
+   "p_greater": 0.0762,
+   "p_two_sided": 0.145
+  },
+  "cost-aware par over equal weights, net Sharpe (middle)": {
+   "gap": 0.24411129071999002,
+   "se": 0.2577582033846241,
+   "low": -0.25813608877975436,
+   "high": 0.7658559661359826,
+   "p_greater": 0.1756,
+   "p_two_sided": 0.3426
+  },
+  "cost-aware par over cost-blind par, net Sharpe (raw)": {
+   "gap": 1.1350181097671892,
+   "se": 0.13908128670462871,
+   "low": 0.88266929003377,
+   "high": 1.4214887591373655,
+   "p_greater": 0.0001,
+   "p_two_sided": 0.0001
+  },
+  "cost-aware priced over cost-aware par, net Sharpe (raw)": {
+   "gap": 0.32371401576625114,
+   "se": 0.09860858051567643,
+   "low": 0.12979322209241315,
+   "high": 0.5158563146230936,
+   "p_greater": 0.0003,
+   "p_two_sided": 0.0012
+  },
+  "cost-aware priced over cost-aware KNS, net Sharpe (raw)": {
+   "gap": 0.3005439867014064,
+   "se": 0.14041606120717195,
+   "low": 0.01691221649104144,
+   "high": 0.5622650341475456,
+   "p_greater": 0.0109,
+   "p_two_sided": 0.0294
+  },
+  "cost-aware priced over equal weights, net Sharpe (raw)": {
+   "gap": 0.3990449774386998,
+   "se": 0.2709331930212707,
+   "low": -0.12426071485946982,
+   "high": 0.9495849680999473,
+   "p_greater": 0.0741,
+   "p_two_sided": 0.1387
+  },
+  "cost-aware par over equal weights, net Sharpe (raw)": {
+   "gap": 0.07533096167244868,
+   "se": 0.26440937236933754,
+   "low": -0.4316727362853721,
+   "high": 0.6171834190661396,
+   "p_greater": 0.4001,
+   "p_two_sided": 0.7777
+  },
+  "retention believed in January": {
+   "1986": 1.5,
+   "1987": 1.125,
+   "1988": 1.0,
+   "1989": 1.0,
+   "1990": 1.25,
+   "1991": 0.625,
+   "1992": 0.625,
+   "1993": 0.875,
+   "1994": 0.75,
+   "1995": 0.75,
+   "1996": 0.5,
+   "1997": 0.625,
+   "1998": 0.625,
+   "1999": 0.875,
+   "2000": 0.75,
+   "2001": 0.875,
+   "2002": 1.0,
+   "2003": 1.25,
+   "2004": 1.25,
+   "2005": 1.0,
+   "2006": 1.0,
+   "2007": 0.875,
+   "2008": 0.75,
+   "2009": 0.875,
+   "2010": 0.75,
+   "2011": 0.75,
+   "2012": 0.5,
+   "2013": 0.375,
+   "2014": 0.375,
+   "2015": 0.375,
+   "2016": 0.375,
+   "2017": 0.375,
+   "2018": 0.375,
+   "2019": 0.375,
+   "2020": 0.375,
+   "2021": 0.375,
+   "2022": 0.375,
+   "2023": 0.375,
+   "2024": 0.375,
+   "2025": 0.375
+  }
+ },
+ "me20": {
+  "priced over par, Sharpe": {
+   "gap": -0.13874981903531092,
+   "se": 0.07307877184422083,
+   "low": -0.28290055260898994,
+   "high": -0.008339445999977085,
+   "p_greater": 0.9703,
+   "p_two_sided": 0.0445
+  },
+  "priced over KNS, Sharpe": {
+   "gap": 0.30396255962591945,
+   "se": 0.14722596996443887,
+   "low": 0.034554740104049554,
+   "high": 0.6127937611472563,
+   "p_greater": 0.0271,
+   "p_two_sided": 0.0401
+  },
+  "priced over par, utility": {
+   "gap": 0.00939558001733981,
+   "se": 0.09510934759671545,
+   "low": -0.1935165369033238,
+   "high": 0.17298172671101283,
+   "p_greater": 0.4949,
+   "p_two_sided": 0.9251
+  },
+  "par own record over par, utility": {
+   "gap": 0.2450334911990335,
+   "se": 0.06659636561765096,
+   "low": 0.12156240835571336,
+   "high": 0.3815361873648997,
+   "p_greater": 0.0003,
+   "p_two_sided": 0.0003
+  },
+  "par own record over priced, utility": {
+   "gap": 0.2356379111816937,
+   "se": 0.10680380759778664,
+   "low": 0.0734406776793906,
+   "high": 0.4726952040636989,
+   "p_greater": 0.0262,
+   "p_two_sided": 0.0262
+  },
+  "cost-aware par over cost-blind par, net Sharpe (main)": {
+   "gap": 0.5609039116995276,
+   "se": 0.0970268668039792,
+   "low": 0.365733721804822,
+   "high": 0.7512503436834187,
+   "p_greater": 0.0001,
+   "p_two_sided": 0.0001
+  },
+  "cost-aware priced over cost-aware par, net Sharpe (main)": {
+   "gap": -0.04354380604059316,
+   "se": 0.06975298633773411,
+   "low": -0.18251998544538645,
+   "high": 0.08969412415621036,
+   "p_greater": 0.746,
+   "p_two_sided": 0.54
+  },
+  "cost-aware priced over cost-aware KNS, net Sharpe (main)": {
+   "gap": 0.1723573524853269,
+   "se": 0.13480883750448847,
+   "low": -0.08506720526156741,
+   "high": 0.4456303387683167,
+   "p_greater": 0.1067,
+   "p_two_sided": 0.2019
+  },
+  "cost-aware priced over equal weights, net Sharpe (main)": {
+   "gap": 0.4208305072474812,
+   "se": 0.24362876472905495,
+   "low": -0.03327912105536648,
+   "high": 0.9294037873008486,
+   "p_greater": 0.053,
+   "p_two_sided": 0.0866
+  },
+  "cost-aware par over equal weights, net Sharpe (main)": {
+   "gap": 0.4643743132880744,
+   "se": 0.21006661677899396,
+   "low": 0.08113772369987515,
+   "high": 0.9073198019706137,
+   "p_greater": 0.0202,
+   "p_two_sided": 0.0287
+  },
+  "cost-aware par over cost-blind par, net Sharpe (middle)": {
+   "gap": 0.7269696819385404,
+   "se": 0.09995124522920364,
+   "low": 0.5286806155376881,
+   "high": 0.9238900768763927,
+   "p_greater": 0.0001,
+   "p_two_sided": 0.0001
+  },
+  "cost-aware priced over cost-aware par, net Sharpe (middle)": {
+   "gap": -0.02641780495339141,
+   "se": 0.06644188618292195,
+   "low": -0.1603840045897521,
+   "high": 0.10057533390537798,
+   "p_greater": 0.6732,
+   "p_two_sided": 0.6995
+  },
+  "cost-aware priced over cost-aware KNS, net Sharpe (middle)": {
+   "gap": 0.166451562266828,
+   "se": 0.13411097580121906,
+   "low": -0.08791100079727625,
+   "high": 0.4399831515521742,
+   "p_greater": 0.1153,
+   "p_two_sided": 0.2161
+  },
+  "cost-aware priced over equal weights, net Sharpe (middle)": {
+   "gap": 0.35659236985596626,
+   "se": 0.24095978671917598,
+   "low": -0.09332425984818066,
+   "high": 0.8594985236076097,
+   "p_greater": 0.0814,
+   "p_two_sided": 0.1385
+  },
+  "cost-aware par over equal weights, net Sharpe (middle)": {
+   "gap": 0.3830101748093577,
+   "se": 0.2089593305878657,
+   "low": -0.0013031209654219156,
+   "high": 0.8202829864839929,
+   "p_greater": 0.0457,
+   "p_two_sided": 0.0712
+  },
+  "cost-aware par over cost-blind par, net Sharpe (raw)": {
+   "gap": 1.3572972443386058,
+   "se": 0.13281657256867574,
+   "low": 1.1155846898112474,
+   "high": 1.6380910705609957,
+   "p_greater": 0.0001,
+   "p_two_sided": 0.0001
+  },
+  "cost-aware priced over cost-aware par, net Sharpe (raw)": {
+   "gap": 0.03970975791326076,
+   "se": 0.06491721834031593,
+   "low": -0.09058903364589858,
+   "high": 0.1644451940789422,
+   "p_greater": 0.2876,
+   "p_two_sided": 0.5429
+  },
+  "cost-aware priced over cost-aware KNS, net Sharpe (raw)": {
+   "gap": 0.14603730009170793,
+   "se": 0.13998945872116259,
+   "low": -0.11410214426861304,
+   "high": 0.4318092713127631,
+   "p_greater": 0.1576,
+   "p_two_sided": 0.2963
+  },
+  "cost-aware priced over equal weights, net Sharpe (raw)": {
+   "gap": 0.11633860155317911,
+   "se": 0.23302481058718424,
+   "low": -0.3187653849833631,
+   "high": 0.6038736790516376,
+   "p_greater": 0.3187,
+   "p_two_sided": 0.6127
+  },
+  "cost-aware par over equal weights, net Sharpe (raw)": {
+   "gap": 0.07662884363991836,
+   "se": 0.20662132730136268,
+   "low": -0.307770294265232,
+   "high": 0.5115379937223409,
+   "p_greater": 0.3624,
+   "p_two_sided": 0.7018
+  },
+  "retention believed in January": {
+   "1986": 1.125,
+   "1987": 1.125,
+   "1988": 1.0,
+   "1989": 1.0,
+   "1990": 1.125,
+   "1991": 1.0,
+   "1992": 1.0,
+   "1993": 1.125,
+   "1994": 1.25,
+   "1995": 1.125,
+   "1996": 1.125,
+   "1997": 0.875,
+   "1998": 0.875,
+   "1999": 1.0,
+   "2000": 0.875,
+   "2001": 0.875,
+   "2002": 0.875,
+   "2003": 1.0,
+   "2004": 1.0,
+   "2005": 1.0,
+   "2006": 1.0,
+   "2007": 1.0,
+   "2008": 0.875,
+   "2009": 0.875,
+   "2010": 1.0,
+   "2011": 1.0,
+   "2012": 0.75,
+   "2013": 0.75,
+   "2014": 0.75,
+   "2015": 0.75,
+   "2016": 0.75,
+   "2017": 0.75,
+   "2018": 0.75,
+   "2019": 0.625,
+   "2020": 0.625,
+   "2021": 0.625,
+   "2022": 0.625,
+   "2023": 0.625,
+   "2024": 0.625,
+   "2025": 0.625
+  }
+ },
+ "ledger": {
+  "cells": {
+   "honest": 0.09825317599685451,
+   "no costs": 1.322800066774808,
+   "tuning afterwards": 0.21247710596296587,
+   "tuning afterwards + no costs": 1.670943271042597,
+   "original construction with small stocks": 0.40753486690570784,
+   "original construction with small stocks + no costs": 2.3812237815641075,
+   "original construction with small stocks + tuning afterwards": 0.8394884270160538,
+   "original construction with small stocks + tuning afterwards + no costs": 2.9025260287150685,
+   "unpublished predictors": 0.2921775245804193,
+   "unpublished predictors + no costs": 1.3941940731908882,
+   "unpublished predictors + tuning afterwards": 0.4758457552375956,
+   "unpublished predictors + tuning afterwards + no costs": 1.697993657615884,
+   "unpublished predictors + original construction with small stocks": 0.6406349016327593,
+   "unpublished predictors + original construction with small stocks + no costs": 2.4684901527842333,
+   "unpublished predictors + original construction with small stocks + tuning afterwards": 1.0184109998440236,
+   "unpublished predictors + original construction with small stocks + tuning afterwards + no costs": 2.9931805067378963
+  },
+  "usual": 2.9931805067378963,
+  "honest": 0.09825317599685451,
+  "share_gone": 0.967174323173735,
+  "share_interval": [
+   0.7821260562712494,
+   1.1771543483393128
+  ],
+  "p_share_at_most_half": 0.0005,
+  "shapley": {
+   "unpublished predictors": 0.14290320840486012,
+   "original construction with small stocks": 0.8079785095716306,
+   "tuning afterwards": 0.34028214804848794,
+   "no costs": 1.603763464716063
+  },
+  "hindsight_only": 0.3775925792407411,
+  "shapley_of_hindsight": 0.48318535645334804,
+  "shapley_of_frictions": 2.4117419742876938
+ },
+ "replay": {
+  "op": {
+   "equal": {
+    "archived": 1.6809413011335594,
+    "latest": 1.7194286445259988,
+    "latest, all its predictors": 1.690237810416839,
+    "paid by next": 1.6500940936080368,
+    "next_gap_gap": 0.06933455091796192,
+    "next_gap_se": 0.058072177824419154,
+    "next_gap_low": -0.05498390292781913,
+    "next_gap_high": 0.1731433542758655,
+    "next_gap_p_greater": 0.0945,
+    "next_gap_p_two_sided": 0.219,
+    "correlation": 0.998290754293511,
+    "gap_gap": 0.03848734339243931,
+    "gap_se": 0.03299224046169609,
+    "gap_low": -0.028478242064629587,
+    "gap_high": 0.09982162166745262,
+    "gap_p_greater": 0.117,
+    "gap_p_two_sided": 0.2385
+   },
+   "KNS": {
+    "archived": 2.491003254812705,
+    "latest": 2.6256369825858705,
+    "latest, all its predictors": 2.543374751880313,
+    "paid by next": 2.465001287429149,
+    "next_gap_gap": 0.1606356951567216,
+    "next_gap_se": 0.1276863540606163,
+    "next_gap_low": -0.0809552065736971,
+    "next_gap_high": 0.4109521323976967,
+    "next_gap_p_greater": 0.1025,
+    "next_gap_p_two_sided": 0.211,
+    "correlation": 0.9911891653314314,
+    "gap_gap": 0.13463372777316573,
+    "gap_se": 0.09024921483936225,
+    "gap_low": -0.028558229323641448,
+    "gap_high": 0.3133072928772606,
+    "gap_p_greater": 0.0685,
+    "gap_p_two_sided": 0.1325
+   },
+   "par": {
+    "archived": 2.813067034968493,
+    "latest": 3.076283729674847,
+    "latest, all its predictors": 3.053518732537603,
+    "paid by next": 2.7899544087757224,
+    "next_gap_gap": 0.28632932089912444,
+    "next_gap_se": 0.14956957542037166,
+    "next_gap_low": 0.022813355409059047,
+    "next_gap_high": 0.6018823113857232,
+    "next_gap_p_greater": 0.0355,
+    "next_gap_p_two_sided": 0.051,
+    "correlation": 0.9803846771808578,
+    "gap_gap": 0.26321669470635367,
+    "gap_se": 0.13169412948997347,
+    "gap_low": 0.02680912209447468,
+    "gap_high": 0.5528893275426162,
+    "gap_p_greater": 0.034,
+    "gap_p_two_sided": 0.0475
+   },
+   "priced": {
+    "archived": 2.7979466838172224,
+    "latest": 3.1344309058289914,
+    "latest, all its predictors": 3.1166256998199486,
+    "paid by next": 2.7623215706929223,
+    "next_gap_gap": 0.37210933513606914,
+    "next_gap_se": 0.14965204455635578,
+    "next_gap_low": 0.11095186239918112,
+    "next_gap_high": 0.6880052350548844,
+    "next_gap_p_greater": 0.0125,
+    "next_gap_p_two_sided": 0.015,
+    "correlation": 0.9742714085232325,
+    "gap_gap": 0.336484222011769,
+    "gap_se": 0.142622217269777,
+    "gap_low": 0.08189980179309327,
+    "gap_high": 0.6426924896800058,
+    "gap_p_greater": 0.016,
+    "gap_p_two_sided": 0.02
+   }
+  },
+  "vwforce": {
+   "equal": {
+    "archived": 0.663326349612006,
+    "latest": 0.6990643944811443,
+    "latest, all its predictors": 0.6893460081740883,
+    "paid by next": 0.6140801253302516,
+    "next_gap_gap": 0.08498426915089274,
+    "next_gap_se": 0.07059461651285205,
+    "next_gap_low": -0.0815437050482695,
+    "next_gap_high": 0.19676552595658833,
+    "next_gap_p_greater": 0.086,
+    "next_gap_p_two_sided": 0.2085,
+    "correlation": 0.9979806680943107,
+    "gap_gap": 0.03573804486913834,
+    "gap_se": 0.03426977510480462,
+    "gap_low": -0.03900500271135113,
+    "gap_high": 0.09956722796687055,
+    "gap_p_greater": 0.1355,
+    "gap_p_two_sided": 0.2865
+   },
+   "KNS": {
+    "archived": 1.1951416762381082,
+    "latest": 1.5138670321115528,
+    "latest, all its predictors": 1.4556154471893366,
+    "paid by next": 0.9713408973268804,
+    "next_gap_gap": 0.5425261347846724,
+    "next_gap_se": 0.1423288901373032,
+    "next_gap_low": 0.265887339900021,
+    "next_gap_high": 0.8189568852012008,
+    "next_gap_p_greater": 0.001,
+    "next_gap_p_two_sided": 0.001,
+    "correlation": 0.9679772772842401,
+    "gap_gap": 0.31872535587344464,
+    "gap_se": 0.10588433232457872,
+    "gap_low": 0.10041269892587226,
+    "gap_high": 0.5086567000104398,
+    "gap_p_greater": 0.002,
+    "gap_p_two_sided": 0.004
+   },
+   "par": {
+    "archived": 0.7543116247812567,
+    "latest": 1.1738287349898657,
+    "latest, all its predictors": 1.0913819988717122,
+    "paid by next": 0.46702009941036626,
+    "next_gap_gap": 0.7068086355794995,
+    "next_gap_se": 0.22279307504914053,
+    "next_gap_low": 0.3374747789724131,
+    "next_gap_high": 1.2046751248931424,
+    "next_gap_p_greater": 0.0035,
+    "next_gap_p_two_sided": 0.0035,
+    "correlation": 0.9370567773097835,
+    "gap_gap": 0.41951711020860905,
+    "gap_se": 0.1615645887730843,
+    "gap_low": 0.1428841198943382,
+    "gap_high": 0.775520412294086,
+    "gap_p_greater": 0.012,
+    "gap_p_two_sided": 0.013
+   },
+   "priced": {
+    "archived": 0.7079679195712191,
+    "latest": 1.0838041012988762,
+    "latest, all its predictors": 1.0172815619084252,
+    "paid by next": 0.4745047463098505,
+    "next_gap_gap": 0.6092993549890257,
+    "next_gap_se": 0.2074342284704162,
+    "next_gap_low": 0.24567619535260576,
+    "next_gap_high": 1.0580876475857692,
+    "next_gap_p_greater": 0.004,
+    "next_gap_p_two_sided": 0.004,
+    "correlation": 0.9563159421899402,
+    "gap_gap": 0.3758361817276571,
+    "gap_se": 0.137055952691882,
+    "gap_low": 0.13845794412204943,
+    "gap_high": 0.6741921954184348,
+    "gap_p_greater": 0.0085,
+    "gap_p_two_sided": 0.009
+   }
+  },
+  "me20": {
+   "equal": {
+    "archived": 1.1876715955417794,
+    "latest": 1.2014508251400948,
+    "latest, all its predictors": 1.186794809563741,
+    "paid by next": 1.1388929570835973,
+    "next_gap_gap": 0.06255786805649755,
+    "next_gap_se": 0.04593762626255035,
+    "next_gap_low": -0.031722362323853025,
+    "next_gap_high": 0.15204316910120752,
+    "next_gap_p_greater": 0.081,
+    "next_gap_p_two_sided": 0.179,
+    "correlation": 0.9987570251150893,
+    "gap_gap": 0.013779229598315457,
+    "gap_se": 0.02675818636442244,
+    "gap_low": -0.04270033417353943,
+    "gap_high": 0.06184536764628071,
+    "gap_p_greater": 0.2995,
+    "gap_p_two_sided": 0.6065
+   },
+   "KNS": {
+    "archived": 1.5538057588542122,
+    "latest": 1.5883694822849337,
+    "latest, all its predictors": 1.5910442905214166,
+    "paid by next": 1.4900171741482897,
+    "next_gap_gap": 0.09835230813664397,
+    "next_gap_se": 0.0871808553606483,
+    "next_gap_low": -0.06507198105324002,
+    "next_gap_high": 0.27114661919426397,
+    "next_gap_p_greater": 0.1245,
+    "next_gap_p_two_sided": 0.2675,
+    "correlation": 0.9909577904440926,
+    "gap_gap": 0.03456372343072145,
+    "gap_se": 0.08451782001379414,
+    "gap_low": -0.13193615305948833,
+    "gap_high": 0.19517205017556996,
+    "gap_p_greater": 0.325,
+    "gap_p_two_sided": 0.6845
+   },
+   "par": {
+    "archived": 1.626332930769486,
+    "latest": 1.791554846098302,
+    "latest, all its predictors": 1.8016344635741592,
+    "paid by next": 1.652402279653633,
+    "next_gap_gap": 0.1391525664446689,
+    "next_gap_se": 0.15035890293472617,
+    "next_gap_low": -0.14083390414886798,
+    "next_gap_high": 0.4452858126904747,
+    "next_gap_p_greater": 0.189,
+    "next_gap_p_two_sided": 0.36,
+    "correlation": 0.9794287755093768,
+    "gap_gap": 0.16522191532881592,
+    "gap_se": 0.1175356291638586,
+    "gap_low": -0.07625100410882285,
+    "gap_high": 0.3785845294097965,
+    "gap_p_greater": 0.078,
+    "gap_p_two_sided": 0.166
+   },
+   "priced": {
+    "archived": 1.5034961838821501,
+    "latest": 1.6655047525629496,
+    "latest, all its predictors": 1.691757090051916,
+    "paid by next": 1.5039462598657773,
+    "next_gap_gap": 0.16155849269717226,
+    "next_gap_se": 0.13377175508074063,
+    "next_gap_low": -0.08465441820642731,
+    "next_gap_high": 0.4357374297278509,
+    "next_gap_p_greater": 0.1275,
+    "next_gap_p_two_sided": 0.2285,
+    "correlation": 0.9799686729891067,
+    "gap_gap": 0.1620085686807995,
+    "gap_se": 0.11261525948470757,
+    "gap_low": -0.07176073960066864,
+    "gap_high": 0.3670904382988547,
+    "gap_p_greater": 0.063,
+    "gap_p_two_sided": 0.145
+   }
+  }
+ },
+ "p": {
+  "2a direction": 0.9703,
+  "2b own record": 0.0262,
+  "4 survival": 0.0009,
+  "5a cost-aware": 0.0001,
+  "5b priced with costs": 0.746
+ },
+ "p_holm": {
+  "5a cost-aware": 0.0005,
+  "4 survival": 0.0036,
+  "2b own record": 0.0786,
+  "5b priced with costs": 1.0,
+  "2a direction": 1.0
+ },
+ "claim_4": {
+  "sharpe_net_main": 0.786738,
+  "sharpe_net_middle": 0.625275,
+  "sharpe_net_raw": 0.0173436,
+  "p_net_above_zero": 0.0009,
+  "deflated_sharpe": 0.891397
+ }
+}

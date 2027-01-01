@@ -1,0 +1,4129 @@
+year,model,signal,p,up
+1986,par,AnalystRevision,0.98915,1
+1986,par,BM,0.81618,1
+1986,par,Beta,0.56305,0
+1986,par,DivYieldST,0.82679,1
+1986,par,EP,0.72766,1
+1986,par,EarningsSurprise,0.9554,1
+1986,par,FirmAge,0.44907,0
+1986,par,LRreversal,0.6455,0
+1986,par,MRreversal,0.62212,1
+1986,par,Price,0.64055,0
+1986,par,Size,0.6656,0
+1986,priced,AnalystRevision,0.99,1
+1986,priced,BM,0.90702,1
+1986,priced,Beta,0.57564,0
+1986,priced,DivYieldST,0.91221,1
+1986,priced,EP,0.79331,1
+1986,priced,EarningsSurprise,0.99,1
+1986,priced,FirmAge,0.42565,0
+1986,priced,LRreversal,0.71232,0
+1986,priced,MRreversal,0.67809,1
+1986,priced,Price,0.69152,0
+1986,priced,Size,0.72076,0
+1986,half,AnalystRevision,0.88642,1
+1986,half,BM,0.66629,1
+1986,half,Beta,0.53759,0
+1986,half,DivYieldST,0.67925,1
+1986,half,EP,0.62521,1
+1986,half,EarningsSurprise,0.80968,1
+1986,half,FirmAge,0.47529,0
+1986,half,LRreversal,0.56943,0
+1986,half,MRreversal,0.55863,1
+1986,half,Price,0.57055,0
+1986,half,Size,0.5899,0
+1986,live only,AnalystRevision,0.86562,1
+1986,live only,BM,0.92799,1
+1986,live only,Beta,0.49852,0
+1986,live only,DivYieldST,0.88608,1
+1986,live only,EP,0.74054,1
+1986,live only,EarningsSurprise,0.83507,1
+1986,live only,FirmAge,0.40309,0
+1986,live only,LRreversal,0.60082,0
+1986,live only,MRreversal,0.43622,1
+1986,live only,Price,0.61309,0
+1986,live only,Size,0.63238,0
+1986,drift,AnalystRevision,0.98915,1
+1986,drift,BM,0.81618,1
+1986,drift,Beta,0.56305,0
+1986,drift,DivYieldST,0.82679,1
+1986,drift,EP,0.72766,1
+1986,drift,EarningsSurprise,0.9554,1
+1986,drift,FirmAge,0.44907,0
+1986,drift,LRreversal,0.6455,0
+1986,drift,MRreversal,0.62212,1
+1986,drift,Price,0.64055,0
+1986,drift,Size,0.6656,0
+1986,both,AnalystRevision,0.99,1
+1986,both,BM,0.90702,1
+1986,both,Beta,0.57564,0
+1986,both,DivYieldST,0.91221,1
+1986,both,EP,0.79331,1
+1986,both,EarningsSurprise,0.99,1
+1986,both,FirmAge,0.42565,0
+1986,both,LRreversal,0.71232,0
+1986,both,MRreversal,0.67809,1
+1986,both,Price,0.69152,0
+1986,both,Size,0.72076,0
+1987,par,AnalystRevision,0.99,1
+1987,par,BM,0.81704,1
+1987,par,Beta,0.55991,0
+1987,par,BidAskSpread,0.61851,0
+1987,par,DivYieldST,0.83177,1
+1987,par,EP,0.73518,0
+1987,par,EarningsSurprise,0.95343,1
+1987,par,FirmAge,0.4368,0
+1987,par,LRreversal,0.64284,1
+1987,par,MRreversal,0.62749,1
+1987,par,Price,0.64339,0
+1987,par,Size,0.65996,0
+1987,priced,AnalystRevision,0.99,1
+1987,priced,BM,0.86649,1
+1987,priced,Beta,0.56435,0
+1987,priced,BidAskSpread,0.64255,0
+1987,priced,DivYieldST,0.88038,1
+1987,priced,EP,0.77211,0
+1987,priced,EarningsSurprise,0.9781,1
+1987,priced,FirmAge,0.41794,0
+1987,priced,LRreversal,0.67192,1
+1987,priced,MRreversal,0.65498,1
+1987,priced,Price,0.66571,0
+1987,priced,Size,0.68753,0
+1987,half,AnalystRevision,0.8871,1
+1987,half,BM,0.6711,1
+1987,half,Beta,0.54168,0
+1987,half,BidAskSpread,0.55415,0
+1987,half,DivYieldST,0.68043,1
+1987,half,EP,0.63287,0
+1987,half,EarningsSurprise,0.80924,1
+1987,half,FirmAge,0.47144,0
+1987,half,LRreversal,0.56981,1
+1987,half,MRreversal,0.56039,1
+1987,half,Price,0.57127,0
+1987,half,Size,0.59684,0
+1987,live only,AnalystRevision,0.93738,1
+1987,live only,BM,0.90972,1
+1987,live only,Beta,0.49406,0
+1987,live only,BidAskSpread,0.56196,0
+1987,live only,DivYieldST,0.89516,1
+1987,live only,EP,0.75538,0
+1987,live only,EarningsSurprise,0.85982,1
+1987,live only,FirmAge,0.20529,0
+1987,live only,LRreversal,0.59512,1
+1987,live only,MRreversal,0.57253,1
+1987,live only,Price,0.59775,0
+1987,live only,Size,0.63066,0
+1987,drift,AnalystRevision,0.9795,1
+1987,drift,BM,0.76532,1
+1987,drift,Beta,0.47663,0
+1987,drift,BidAskSpread,0.51449,0
+1987,drift,DivYieldST,0.82752,1
+1987,drift,EP,0.72882,0
+1987,drift,EarningsSurprise,0.91662,1
+1987,drift,FirmAge,0.36188,0
+1987,drift,LRreversal,0.54668,1
+1987,drift,MRreversal,0.57248,1
+1987,drift,Price,0.53584,0
+1987,drift,Size,0.54933,0
+1987,both,AnalystRevision,0.99,1
+1987,both,BM,0.8425,1
+1987,both,Beta,0.53536,0
+1987,both,BidAskSpread,0.60076,0
+1987,both,DivYieldST,0.87205,1
+1987,both,EP,0.76131,0
+1987,both,EarningsSurprise,0.97012,1
+1987,both,FirmAge,0.40188,0
+1987,both,LRreversal,0.63158,1
+1987,both,MRreversal,0.62988,1
+1987,both,Price,0.62239,0
+1987,both,Size,0.64255,0
+1988,par,AnalystRevision,0.99,1
+1988,par,BM,0.81843,1
+1988,par,Beta,0.5658,1
+1988,par,BidAskSpread,0.60872,0
+1988,par,DivYieldST,0.82383,1
+1988,par,EP,0.72014,1
+1988,par,EarningsSurprise,0.95527,1
+1988,par,FirmAge,0.42323,0
+1988,par,LRreversal,0.64126,1
+1988,par,MRreversal,0.62674,1
+1988,par,Price,0.63334,0
+1988,par,Size,0.66555,0
+1988,priced,AnalystRevision,0.99,1
+1988,priced,BM,0.86461,1
+1988,priced,Beta,0.56644,1
+1988,priced,BidAskSpread,0.6321,0
+1988,priced,DivYieldST,0.87267,1
+1988,priced,EP,0.74844,1
+1988,priced,EarningsSurprise,0.9786,1
+1988,priced,FirmAge,0.39964,0
+1988,priced,LRreversal,0.67163,1
+1988,priced,MRreversal,0.65616,1
+1988,priced,Price,0.65723,0
+1988,priced,Size,0.68625,0
+1988,half,AnalystRevision,0.88437,1
+1988,half,BM,0.67552,1
+1988,half,Beta,0.54737,1
+1988,half,BidAskSpread,0.55236,0
+1988,half,DivYieldST,0.67546,1
+1988,half,EP,0.62905,1
+1988,half,EarningsSurprise,0.81187,1
+1988,half,FirmAge,0.46593,0
+1988,half,LRreversal,0.56954,1
+1988,half,MRreversal,0.55949,1
+1988,half,Price,0.56716,0
+1988,half,Size,0.60071,0
+1988,live only,AnalystRevision,0.99,1
+1988,live only,BM,0.92633,1
+1988,live only,Beta,0.4885,1
+1988,live only,BidAskSpread,0.50654,0
+1988,live only,DivYieldST,0.89479,1
+1988,live only,EP,0.681,1
+1988,live only,EarningsSurprise,0.89845,1
+1988,live only,FirmAge,0.095983,0
+1988,live only,LRreversal,0.68504,1
+1988,live only,MRreversal,0.76942,1
+1988,live only,Price,0.59145,0
+1988,live only,Size,0.55712,0
+1988,drift,AnalystRevision,0.99,1
+1988,drift,BM,0.81843,1
+1988,drift,Beta,0.5658,1
+1988,drift,BidAskSpread,0.60872,0
+1988,drift,DivYieldST,0.82383,1
+1988,drift,EP,0.72014,1
+1988,drift,EarningsSurprise,0.95527,1
+1988,drift,FirmAge,0.42323,0
+1988,drift,LRreversal,0.64126,1
+1988,drift,MRreversal,0.62674,1
+1988,drift,Price,0.63334,0
+1988,drift,Size,0.66555,0
+1988,both,AnalystRevision,0.99,1
+1988,both,BM,0.85648,1
+1988,both,Beta,0.53349,1
+1988,both,BidAskSpread,0.59004,0
+1988,both,DivYieldST,0.86854,1
+1988,both,EP,0.74074,1
+1988,both,EarningsSurprise,0.97782,1
+1988,both,FirmAge,0.38881,0
+1988,both,LRreversal,0.63656,1
+1988,both,MRreversal,0.62721,1
+1988,both,Price,0.61645,0
+1988,both,Size,0.64687,0
+1989,par,AnalystRevision,0.98718,1
+1989,par,BM,0.82452,0
+1989,par,Beta,0.56241,0
+1989,par,BidAskSpread,0.61082,0
+1989,par,DivYieldST,0.82646,1
+1989,par,EP,0.71914,0
+1989,par,EarningsSurprise,0.95422,1
+1989,par,FirmAge,0.42134,1
+1989,par,LRreversal,0.64244,0
+1989,par,Leverage,0.7622,0
+1989,par,MRreversal,0.62833,1
+1989,par,Price,0.63554,0
+1989,par,Size,0.65557,0
+1989,priced,AnalystRevision,0.99,1
+1989,priced,BM,0.84893,0
+1989,priced,Beta,0.56422,0
+1989,priced,BidAskSpread,0.62051,0
+1989,priced,DivYieldST,0.8514,1
+1989,priced,EP,0.73465,0
+1989,priced,EarningsSurprise,0.96747,1
+1989,priced,FirmAge,0.40915,1
+1989,priced,LRreversal,0.65603,0
+1989,priced,Leverage,0.78895,0
+1989,priced,MRreversal,0.64151,1
+1989,priced,Price,0.64553,0
+1989,priced,Size,0.66727,0
+1989,half,AnalystRevision,0.88461,1
+1989,half,BM,0.68053,0
+1989,half,Beta,0.54567,0
+1989,half,BidAskSpread,0.55507,0
+1989,half,DivYieldST,0.6794,1
+1989,half,EP,0.63042,0
+1989,half,EarningsSurprise,0.81612,1
+1989,half,FirmAge,0.46611,1
+1989,half,LRreversal,0.57136,0
+1989,half,Leverage,0.63099,0
+1989,half,MRreversal,0.56345,1
+1989,half,Price,0.5704,0
+1989,half,Size,0.59579,0
+1989,live only,AnalystRevision,0.94495,1
+1989,live only,BM,0.90329,0
+1989,live only,Beta,0.49672,0
+1989,live only,BidAskSpread,0.52142,0
+1989,live only,DivYieldST,0.86533,1
+1989,live only,EP,0.6984,0
+1989,live only,EarningsSurprise,0.88278,1
+1989,live only,FirmAge,0.15612,1
+1989,live only,LRreversal,0.59512,0
+1989,live only,Leverage,0.75691,0
+1989,live only,MRreversal,0.61488,1
+1989,live only,Price,0.57219,0
+1989,live only,Size,0.57782,0
+1989,drift,AnalystRevision,0.97902,1
+1989,drift,BM,0.83446,0
+1989,drift,Beta,0.44429,0
+1989,drift,BidAskSpread,0.47649,0
+1989,drift,DivYieldST,0.84878,1
+1989,drift,EP,0.72468,0
+1989,drift,EarningsSurprise,0.92503,1
+1989,drift,FirmAge,0.27803,1
+1989,drift,LRreversal,0.54154,0
+1989,drift,Leverage,0.77175,0
+1989,drift,MRreversal,0.56089,1
+1989,drift,Price,0.50459,0
+1989,drift,Size,0.5141,0
+1989,both,AnalystRevision,0.98672,1
+1989,both,BM,0.84064,0
+1989,both,Beta,0.47722,0
+1989,both,BidAskSpread,0.5281,0
+1989,both,DivYieldST,0.85684,1
+1989,both,EP,0.74092,0
+1989,both,EarningsSurprise,0.94706,1
+1989,both,FirmAge,0.34829,1
+1989,both,LRreversal,0.5823,0
+1989,both,Leverage,0.78919,0
+1989,both,MRreversal,0.59032,1
+1989,both,Price,0.55246,0
+1989,both,Size,0.56255,0
+1990,par,AnalystRevision,0.99,1
+1990,par,BM,0.81165,0
+1990,par,Beta,0.55971,0
+1990,par,BidAskSpread,0.60765,0
+1990,par,DivYieldST,0.82981,1
+1990,par,EP,0.70875,0
+1990,par,EarningsSurprise,0.95937,1
+1990,par,FirmAge,0.42288,0
+1990,par,LRreversal,0.64049,0
+1990,par,Leverage,0.75161,0
+1990,par,MRreversal,0.62915,0
+1990,par,Price,0.63394,0
+1990,par,Size,0.64709,0
+1990,priced,AnalystRevision,0.99,1
+1990,priced,BM,0.83507,0
+1990,priced,Beta,0.56142,0
+1990,priced,BidAskSpread,0.6168,0
+1990,priced,DivYieldST,0.85442,1
+1990,priced,EP,0.72337,0
+1990,priced,EarningsSurprise,0.9713,1
+1990,priced,FirmAge,0.41127,0
+1990,priced,LRreversal,0.65378,0
+1990,priced,Leverage,0.77697,0
+1990,priced,MRreversal,0.64253,0
+1990,priced,Price,0.64317,0
+1990,priced,Size,0.65774,0
+1990,half,AnalystRevision,0.89816,1
+1990,half,BM,0.67601,0
+1990,half,Beta,0.54576,0
+1990,half,BidAskSpread,0.55372,0
+1990,half,DivYieldST,0.68174,1
+1990,half,EP,0.63005,0
+1990,half,EarningsSurprise,0.82467,1
+1990,half,FirmAge,0.46591,0
+1990,half,LRreversal,0.57167,0
+1990,half,Leverage,0.62881,0
+1990,half,MRreversal,0.56384,0
+1990,half,Price,0.56997,0
+1990,half,Size,0.59395,0
+1990,live only,AnalystRevision,0.97834,1
+1990,live only,BM,0.8691,0
+1990,live only,Beta,0.50088,0
+1990,live only,BidAskSpread,0.49809,0
+1990,live only,DivYieldST,0.86189,1
+1990,live only,EP,0.67812,0
+1990,live only,EarningsSurprise,0.91032,1
+1990,live only,FirmAge,0.19574,0
+1990,live only,LRreversal,0.59052,0
+1990,live only,Leverage,0.72372,0
+1990,live only,MRreversal,0.63404,0
+1990,live only,Price,0.55346,0
+1990,live only,Size,0.55617,0
+1990,drift,AnalystRevision,0.99,1
+1990,drift,BM,0.80007,0
+1990,drift,Beta,0.52435,0
+1990,drift,BidAskSpread,0.56206,0
+1990,drift,DivYieldST,0.82872,1
+1990,drift,EP,0.7006,0
+1990,drift,EarningsSurprise,0.9589,1
+1990,drift,FirmAge,0.41142,0
+1990,drift,LRreversal,0.60138,0
+1990,drift,Leverage,0.73863,0
+1990,drift,MRreversal,0.59862,0
+1990,drift,Price,0.58917,0
+1990,drift,Size,0.60356,0
+1990,both,AnalystRevision,0.99,1
+1990,both,BM,0.83771,0
+1990,both,Beta,0.52028,0
+1990,both,BidAskSpread,0.56734,0
+1990,both,DivYieldST,0.86881,1
+1990,both,EP,0.72047,0
+1990,both,EarningsSurprise,0.97828,1
+1990,both,FirmAge,0.39174,0
+1990,both,LRreversal,0.61543,0
+1990,both,Leverage,0.78052,0
+1990,both,MRreversal,0.61514,0
+1990,both,Price,0.59547,0
+1990,both,Size,0.61215,0
+1991,par,AnalystRevision,0.99,1
+1991,par,BM,0.78044,0
+1991,par,Beta,0.55727,1
+1991,par,BidAskSpread,0.6004,1
+1991,par,DivYieldST,0.8367,1
+1991,par,EP,0.67208,1
+1991,par,EarningsSurprise,0.96679,1
+1991,par,FirmAge,0.41666,1
+1991,par,LRreversal,0.63613,1
+1991,par,Leverage,0.71513,0
+1991,par,MRreversal,0.62746,1
+1991,par,Price,0.6346,1
+1991,par,STreversal,0.96739,1
+1991,par,Size,0.64065,1
+1991,priced,AnalystRevision,0.99,1
+1991,priced,BM,0.76405,0
+1991,priced,Beta,0.53429,1
+1991,priced,BidAskSpread,0.56164,1
+1991,priced,DivYieldST,0.83498,1
+1991,priced,EP,0.66094,1
+1991,priced,EarningsSurprise,0.96716,1
+1991,priced,FirmAge,0.40973,1
+1991,priced,LRreversal,0.60154,1
+1991,priced,Leverage,0.69231,0
+1991,priced,MRreversal,0.60118,1
+1991,priced,Price,0.6046,1
+1991,priced,STreversal,0.96226,1
+1991,priced,Size,0.60681,1
+1991,half,AnalystRevision,0.9241,1
+1991,half,BM,0.66122,0
+1991,half,Beta,0.54255,1
+1991,half,BidAskSpread,0.55368,1
+1991,half,DivYieldST,0.69113,1
+1991,half,EP,0.61164,1
+1991,half,EarningsSurprise,0.84148,1
+1991,half,FirmAge,0.46536,1
+1991,half,LRreversal,0.57472,1
+1991,half,Leverage,0.61817,0
+1991,half,MRreversal,0.56576,1
+1991,half,Price,0.5789,1
+1991,half,STreversal,0.82282,1
+1991,half,Size,0.58876,1
+1991,live only,AnalystRevision,0.98325,1
+1991,live only,BM,0.77899,0
+1991,live only,Beta,0.50556,1
+1991,live only,BidAskSpread,0.44114,1
+1991,live only,DivYieldST,0.85559,1
+1991,live only,EP,0.6154,1
+1991,live only,EarningsSurprise,0.91824,1
+1991,live only,FirmAge,0.16988,1
+1991,live only,LRreversal,0.53353,1
+1991,live only,Leverage,0.56543,0
+1991,live only,MRreversal,0.59744,1
+1991,live only,Price,0.52008,1
+1991,live only,STreversal,0.44572,1
+1991,live only,Size,0.546,1
+1991,drift,AnalystRevision,0.99,1
+1991,drift,BM,0.70622,0
+1991,drift,Beta,0.52789,1
+1991,drift,BidAskSpread,0.53469,1
+1991,drift,DivYieldST,0.8083,1
+1991,drift,EP,0.60532,1
+1991,drift,EarningsSurprise,0.96467,1
+1991,drift,FirmAge,0.41487,1
+1991,drift,LRreversal,0.56362,1
+1991,drift,Leverage,0.63768,0
+1991,drift,MRreversal,0.57352,1
+1991,drift,Price,0.56879,1
+1991,drift,STreversal,0.95198,1
+1991,drift,Size,0.57571,1
+1991,both,AnalystRevision,0.99,1
+1991,both,BM,0.71495,0
+1991,both,Beta,0.51452,1
+1991,both,BidAskSpread,0.51554,1
+1991,both,DivYieldST,0.83167,1
+1991,both,EP,0.60696,1
+1991,both,EarningsSurprise,0.97428,1
+1991,both,FirmAge,0.3972,1
+1991,both,LRreversal,0.55107,1
+1991,both,Leverage,0.63948,0
+1991,both,MRreversal,0.56802,1
+1991,both,Price,0.55694,1
+1991,both,STreversal,0.9662,1
+1991,both,Size,0.56057,1
+1992,par,AgeIPO,0.72434,1
+1992,par,AnalystRevision,0.99,1
+1992,par,BM,0.77025,1
+1992,par,Beta,0.56306,1
+1992,par,BidAskSpread,0.60335,1
+1992,par,DivYieldST,0.83851,1
+1992,par,EP,0.68208,1
+1992,par,EarningsSurprise,0.96656,1
+1992,par,FirmAge,0.42478,1
+1992,par,IndIPO,0.6782,1
+1992,par,LRreversal,0.63829,1
+1992,par,Leverage,0.71213,1
+1992,par,MRreversal,0.62941,1
+1992,par,Price,0.63732,1
+1992,par,STreversal,0.96911,1
+1992,par,Size,0.64298,1
+1992,priced,AgeIPO,0.72434,1
+1992,priced,AnalystRevision,0.99,1
+1992,priced,BM,0.77025,1
+1992,priced,Beta,0.56306,1
+1992,priced,BidAskSpread,0.60335,1
+1992,priced,DivYieldST,0.83851,1
+1992,priced,EP,0.68208,1
+1992,priced,EarningsSurprise,0.96656,1
+1992,priced,FirmAge,0.42478,1
+1992,priced,IndIPO,0.6782,1
+1992,priced,LRreversal,0.63829,1
+1992,priced,Leverage,0.71213,1
+1992,priced,MRreversal,0.62941,1
+1992,priced,Price,0.63732,1
+1992,priced,STreversal,0.96911,1
+1992,priced,Size,0.64298,1
+1992,half,AgeIPO,0.60952,1
+1992,half,AnalystRevision,0.92009,1
+1992,half,BM,0.66386,1
+1992,half,Beta,0.55072,1
+1992,half,BidAskSpread,0.55129,1
+1992,half,DivYieldST,0.69172,1
+1992,half,EP,0.62175,1
+1992,half,EarningsSurprise,0.84121,1
+1992,half,FirmAge,0.46561,1
+1992,half,IndIPO,0.58583,1
+1992,half,LRreversal,0.5713,1
+1992,half,Leverage,0.62623,1
+1992,half,MRreversal,0.56736,1
+1992,half,Price,0.57234,1
+1992,half,STreversal,0.82557,1
+1992,half,Size,0.59134,1
+1992,live only,AgeIPO,0.16976,1
+1992,live only,AnalystRevision,0.99,1
+1992,live only,BM,0.74165,1
+1992,live only,Beta,0.51395,1
+1992,live only,BidAskSpread,0.40245,1
+1992,live only,DivYieldST,0.88379,1
+1992,live only,EP,0.60317,1
+1992,live only,EarningsSurprise,0.93513,1
+1992,live only,FirmAge,0.24687,1
+1992,live only,IndIPO,0.51118,1
+1992,live only,LRreversal,0.54116,1
+1992,live only,Leverage,0.32746,1
+1992,live only,MRreversal,0.5853,1
+1992,live only,Price,0.57069,1
+1992,live only,STreversal,0.87283,1
+1992,live only,Size,0.49478,1
+1992,drift,AgeIPO,0.62092,1
+1992,drift,AnalystRevision,0.98695,1
+1992,drift,BM,0.6989,1
+1992,drift,Beta,0.59068,1
+1992,drift,BidAskSpread,0.60932,1
+1992,drift,DivYieldST,0.79828,1
+1992,drift,EP,0.63324,1
+1992,drift,EarningsSurprise,0.94759,1
+1992,drift,FirmAge,0.46994,1
+1992,drift,IndIPO,0.60847,1
+1992,drift,LRreversal,0.62687,1
+1992,drift,Leverage,0.64421,1
+1992,drift,MRreversal,0.61769,1
+1992,drift,Price,0.64118,1
+1992,drift,STreversal,0.95449,1
+1992,drift,Size,0.63853,1
+1992,both,AgeIPO,0.64226,1
+1992,both,AnalystRevision,0.99,1
+1992,both,BM,0.7121,1
+1992,both,Beta,0.59009,1
+1992,both,BidAskSpread,0.61299,1
+1992,both,DivYieldST,0.81961,1
+1992,both,EP,0.64039,1
+1992,both,EarningsSurprise,0.95929,1
+1992,both,FirmAge,0.46241,1
+1992,both,IndIPO,0.6368,1
+1992,both,LRreversal,0.63339,1
+1992,both,Leverage,0.65659,1
+1992,both,MRreversal,0.62525,1
+1992,both,Price,0.64535,1
+1992,both,STreversal,0.96922,1
+1992,both,Size,0.64326,1
+1993,par,AM,0.72824,1
+1993,par,AgeIPO,0.71648,0
+1993,par,AnalystRevision,0.99,1
+1993,par,BM,0.77471,1
+1993,par,BMdec,0.8135,1
+1993,par,Beta,0.56347,1
+1993,par,BidAskSpread,0.60799,1
+1993,par,BookLeverage,0.55663,0
+1993,par,DivYieldST,0.84225,1
+1993,par,EP,0.68058,0
+1993,par,EarningsSurprise,0.96697,1
+1993,par,FirmAge,0.43131,1
+1993,par,IndIPO,0.65478,1
+1993,par,LRreversal,0.64714,1
+1993,par,Leverage,0.7275,1
+1993,par,MRreversal,0.6361,1
+1993,par,Price,0.64118,1
+1993,par,STreversal,0.9681,1
+1993,par,Size,0.64823,1
+1993,priced,AM,0.72824,1
+1993,priced,AgeIPO,0.71648,0
+1993,priced,AnalystRevision,0.99,1
+1993,priced,BM,0.77471,1
+1993,priced,BMdec,0.8135,1
+1993,priced,Beta,0.56347,1
+1993,priced,BidAskSpread,0.60799,1
+1993,priced,BookLeverage,0.55663,0
+1993,priced,DivYieldST,0.84225,1
+1993,priced,EP,0.68058,0
+1993,priced,EarningsSurprise,0.96697,1
+1993,priced,FirmAge,0.43131,1
+1993,priced,IndIPO,0.65478,1
+1993,priced,LRreversal,0.64714,1
+1993,priced,Leverage,0.7275,1
+1993,priced,MRreversal,0.6361,1
+1993,priced,Price,0.64118,1
+1993,priced,STreversal,0.9681,1
+1993,priced,Size,0.64823,1
+1993,half,AM,0.62411,1
+1993,half,AgeIPO,0.61107,0
+1993,half,AnalystRevision,0.92028,1
+1993,half,BM,0.66128,1
+1993,half,BMdec,0.67489,1
+1993,half,Beta,0.55013,1
+1993,half,BidAskSpread,0.55131,1
+1993,half,BookLeverage,0.52548,0
+1993,half,DivYieldST,0.69514,1
+1993,half,EP,0.6172,0
+1993,half,EarningsSurprise,0.84329,1
+1993,half,FirmAge,0.46655,1
+1993,half,IndIPO,0.57306,1
+1993,half,LRreversal,0.57405,1
+1993,half,Leverage,0.62403,1
+1993,half,MRreversal,0.56862,1
+1993,half,Price,0.57279,1
+1993,half,STreversal,0.82289,1
+1993,half,Size,0.59296,1
+1993,live only,AM,0.71984,1
+1993,live only,AgeIPO,0.4562,0
+1993,live only,AnalystRevision,0.99,1
+1993,live only,BM,0.82488,1
+1993,live only,BMdec,0.80284,1
+1993,live only,Beta,0.51432,1
+1993,live only,BidAskSpread,0.49093,1
+1993,live only,BookLeverage,0.74674,0
+1993,live only,DivYieldST,0.90046,1
+1993,live only,EP,0.62267,0
+1993,live only,EarningsSurprise,0.9278,1
+1993,live only,FirmAge,0.29564,1
+1993,live only,IndIPO,0.53171,1
+1993,live only,LRreversal,0.62656,1
+1993,live only,Leverage,0.63385,1
+1993,live only,MRreversal,0.67264,1
+1993,live only,Price,0.60002,1
+1993,live only,STreversal,0.94531,1
+1993,live only,Size,0.55198,1
+1993,drift,AM,0.79329,1
+1993,drift,AgeIPO,0.69494,0
+1993,drift,AnalystRevision,0.98456,1
+1993,drift,BM,0.82313,1
+1993,drift,BMdec,0.84446,1
+1993,drift,Beta,0.5941,1
+1993,drift,BidAskSpread,0.67943,1
+1993,drift,BookLeverage,0.43778,0
+1993,drift,DivYieldST,0.84905,1
+1993,drift,EP,0.73807,0
+1993,drift,EarningsSurprise,0.9419,1
+1993,drift,FirmAge,0.45061,1
+1993,drift,IndIPO,0.68875,1
+1993,drift,LRreversal,0.71704,1
+1993,drift,Leverage,0.7986,1
+1993,drift,MRreversal,0.69634,1
+1993,drift,Price,0.69544,1
+1993,drift,STreversal,0.96241,1
+1993,drift,Size,0.69676,1
+1993,both,AM,0.79329,1
+1993,both,AgeIPO,0.69494,0
+1993,both,AnalystRevision,0.98456,1
+1993,both,BM,0.82313,1
+1993,both,BMdec,0.84446,1
+1993,both,Beta,0.5941,1
+1993,both,BidAskSpread,0.67943,1
+1993,both,BookLeverage,0.43778,0
+1993,both,DivYieldST,0.84905,1
+1993,both,EP,0.73807,0
+1993,both,EarningsSurprise,0.9419,1
+1993,both,FirmAge,0.45061,1
+1993,both,IndIPO,0.68875,1
+1993,both,LRreversal,0.71704,1
+1993,both,Leverage,0.7986,1
+1993,both,MRreversal,0.69634,1
+1993,both,Price,0.69544,1
+1993,both,STreversal,0.96241,1
+1993,both,Size,0.69676,1
+1994,par,AM,0.77753,1
+1994,par,AgeIPO,0.56698,1
+1994,par,AnalystRevision,0.98279,1
+1994,par,BM,0.81073,1
+1994,par,BMdec,0.83827,1
+1994,par,Beta,0.57895,0
+1994,par,BidAskSpread,0.60286,0
+1994,par,BookLeverage,0.53639,0
+1994,par,DivYieldST,0.83927,1
+1994,par,EP,0.69615,0
+1994,par,EarningsSurprise,0.95436,1
+1994,par,FirmAge,0.42408,0
+1994,par,IndIPO,0.70512,1
+1994,par,LRreversal,0.65041,1
+1994,par,Leverage,0.76351,1
+1994,par,MRreversal,0.63611,1
+1994,par,Mom12m,0.65791,1
+1994,par,Mom6m,0.57898,1
+1994,par,Price,0.63815,0
+1994,par,STreversal,0.96484,1
+1994,par,Size,0.66086,0
+1994,par,Spinoff,0.61413,1
+1994,priced,AM,0.82321,1
+1994,priced,AgeIPO,0.6037,1
+1994,priced,AnalystRevision,0.99,1
+1994,priced,BM,0.84709,1
+1994,priced,BMdec,0.88783,1
+1994,priced,Beta,0.58144,0
+1994,priced,BidAskSpread,0.62246,0
+1994,priced,BookLeverage,0.54432,0
+1994,priced,DivYieldST,0.88228,1
+1994,priced,EP,0.71123,0
+1994,priced,EarningsSurprise,0.97382,1
+1994,priced,FirmAge,0.40833,0
+1994,priced,IndIPO,0.75478,1
+1994,priced,LRreversal,0.68227,1
+1994,priced,Leverage,0.80299,1
+1994,priced,MRreversal,0.66495,1
+1994,priced,Mom12m,0.69353,1
+1994,priced,Mom6m,0.59911,1
+1994,priced,Price,0.66101,0
+1994,priced,STreversal,0.98702,1
+1994,priced,Size,0.68616,0
+1994,priced,Spinoff,0.64133,1
+1994,half,AM,0.64271,1
+1994,half,AgeIPO,0.5363,1
+1994,half,AnalystRevision,0.86216,1
+1994,half,BM,0.67721,1
+1994,half,BMdec,0.67877,1
+1994,half,Beta,0.56029,0
+1994,half,BidAskSpread,0.54772,0
+1994,half,BookLeverage,0.51915,0
+1994,half,DivYieldST,0.69225,1
+1994,half,EP,0.6133,0
+1994,half,EarningsSurprise,0.81939,1
+1994,half,FirmAge,0.4564,0
+1994,half,IndIPO,0.57522,1
+1994,half,LRreversal,0.57447,1
+1994,half,Leverage,0.63318,1
+1994,half,MRreversal,0.56329,1
+1994,half,Mom12m,0.58301,1
+1994,half,Mom6m,0.54066,1
+1994,half,Price,0.57185,0
+1994,half,STreversal,0.81357,1
+1994,half,Size,0.59384,0
+1994,half,Spinoff,0.56111,1
+1994,live only,AM,0.8208,1
+1994,live only,AgeIPO,0.59538,1
+1994,live only,AnalystRevision,0.99,1
+1994,live only,BM,0.84361,1
+1994,live only,BMdec,0.89161,1
+1994,live only,Beta,0.50958,0
+1994,live only,BidAskSpread,0.55299,0
+1994,live only,BookLeverage,0.36259,0
+1994,live only,DivYieldST,0.90048,1
+1994,live only,EP,0.59416,0
+1994,live only,EarningsSurprise,0.92597,1
+1994,live only,FirmAge,0.33744,0
+1994,live only,IndIPO,0.76202,1
+1994,live only,LRreversal,0.6984,1
+1994,live only,Leverage,0.75305,1
+1994,live only,MRreversal,0.70946,1
+1994,live only,Mom12m,0.73863,1
+1994,live only,Mom6m,0.687,1
+1994,live only,Price,0.61571,0
+1994,live only,STreversal,0.95173,1
+1994,live only,Size,0.58036,0
+1994,live only,Spinoff,0.74281,1
+1994,drift,AM,0.81343,1
+1994,drift,AgeIPO,0.68058,1
+1994,drift,AnalystRevision,0.9841,1
+1994,drift,BM,0.84298,1
+1994,drift,BMdec,0.88256,1
+1994,drift,Beta,0.55901,0
+1994,drift,BidAskSpread,0.60954,0
+1994,drift,BookLeverage,0.47004,0
+1994,drift,DivYieldST,0.86164,1
+1994,drift,EP,0.68965,0
+1994,drift,EarningsSurprise,0.93695,1
+1994,drift,FirmAge,0.36768,0
+1994,drift,IndIPO,0.73878,1
+1994,drift,LRreversal,0.69165,1
+1994,drift,Leverage,0.80289,1
+1994,drift,MRreversal,0.68201,1
+1994,drift,Mom12m,0.68161,1
+1994,drift,Mom6m,0.61854,1
+1994,drift,Price,0.64088,0
+1994,drift,STreversal,0.95737,1
+1994,drift,Size,0.66283,0
+1994,drift,Spinoff,0.69001,1
+1994,both,AM,0.82388,1
+1994,both,AgeIPO,0.6774,1
+1994,both,AnalystRevision,0.99,1
+1994,both,BM,0.84207,1
+1994,both,BMdec,0.89597,1
+1994,both,Beta,0.53892,0
+1994,both,BidAskSpread,0.5918,0
+1994,both,BookLeverage,0.51124,0
+1994,both,DivYieldST,0.87768,1
+1994,both,EP,0.69903,0
+1994,both,EarningsSurprise,0.96378,1
+1994,both,FirmAge,0.38443,0
+1994,both,IndIPO,0.76761,1
+1994,both,LRreversal,0.66928,1
+1994,both,Leverage,0.80791,1
+1994,both,MRreversal,0.65989,1
+1994,both,Mom12m,0.71554,1
+1994,both,Mom6m,0.63659,1
+1994,both,Price,0.6241,0
+1994,both,STreversal,0.98075,1
+1994,both,Size,0.64589,0
+1994,both,Spinoff,0.66036,1
+1995,par,AM,0.79178,1
+1995,par,AgeIPO,0.56616,0
+1995,par,AnalystRevision,0.98497,1
+1995,par,BM,0.81662,1
+1995,par,BMdec,0.85321,0
+1995,par,Beta,0.57645,1
+1995,par,BidAskSpread,0.60004,1
+1995,par,BookLeverage,0.52894,0
+1995,par,CF,0.64746,0
+1995,par,DivYieldST,0.84262,1
+1995,par,EP,0.69934,1
+1995,par,EarningsSurprise,0.95306,1
+1995,par,FirmAge,0.421,0
+1995,par,IndIPO,0.71121,1
+1995,par,LRreversal,0.65109,1
+1995,par,Leverage,0.77668,1
+1995,par,MRreversal,0.63486,1
+1995,par,MeanRankRevGrowth,0.75172,0
+1995,par,Mom12m,0.65994,1
+1995,par,Mom6m,0.58254,1
+1995,par,Price,0.6356,1
+1995,par,STreversal,0.96533,1
+1995,par,Size,0.65742,1
+1995,par,Spinoff,0.6151,1
+1995,priced,AM,0.83927,1
+1995,priced,AgeIPO,0.60102,0
+1995,priced,AnalystRevision,0.99,1
+1995,priced,BM,0.8528,1
+1995,priced,BMdec,0.90261,0
+1995,priced,Beta,0.57804,1
+1995,priced,BidAskSpread,0.61898,1
+1995,priced,BookLeverage,0.53387,0
+1995,priced,CF,0.68003,0
+1995,priced,DivYieldST,0.8848,1
+1995,priced,EP,0.71343,1
+1995,priced,EarningsSurprise,0.97205,1
+1995,priced,FirmAge,0.40485,0
+1995,priced,IndIPO,0.76017,1
+1995,priced,LRreversal,0.68277,1
+1995,priced,Leverage,0.81815,1
+1995,priced,MRreversal,0.66257,1
+1995,priced,MeanRankRevGrowth,0.80091,0
+1995,priced,Mom12m,0.69501,1
+1995,priced,Mom6m,0.60355,1
+1995,priced,Price,0.65783,1
+1995,priced,STreversal,0.98699,1
+1995,priced,Size,0.68212,1
+1995,priced,Spinoff,0.64245,1
+1995,half,AM,0.64985,1
+1995,half,AgeIPO,0.53929,0
+1995,half,AnalystRevision,0.8725,1
+1995,half,BM,0.68028,1
+1995,half,BMdec,0.68709,0
+1995,half,Beta,0.56062,1
+1995,half,BidAskSpread,0.5463,1
+1995,half,BookLeverage,0.51761,0
+1995,half,CF,0.56888,0
+1995,half,DivYieldST,0.69563,1
+1995,half,EP,0.6194,1
+1995,half,EarningsSurprise,0.82106,1
+1995,half,FirmAge,0.45423,0
+1995,half,IndIPO,0.57908,1
+1995,half,LRreversal,0.57489,1
+1995,half,Leverage,0.63969,1
+1995,half,MRreversal,0.56378,1
+1995,half,MeanRankRevGrowth,0.62151,0
+1995,half,Mom12m,0.58434,1
+1995,half,Mom6m,0.54166,1
+1995,half,Price,0.57137,1
+1995,half,STreversal,0.8156,1
+1995,half,Size,0.59199,1
+1995,half,Spinoff,0.56236,1
+1995,live only,AM,0.8804,1
+1995,live only,AgeIPO,0.62597,0
+1995,live only,AnalystRevision,0.99,1
+1995,live only,BM,0.84321,1
+1995,live only,BMdec,0.94114,0
+1995,live only,Beta,0.50144,1
+1995,live only,BidAskSpread,0.54511,1
+1995,live only,BookLeverage,0.38892,0
+1995,live only,CF,0.82278,0
+1995,live only,DivYieldST,0.90227,1
+1995,live only,EP,0.58834,1
+1995,live only,EarningsSurprise,0.92384,1
+1995,live only,FirmAge,0.33636,0
+1995,live only,IndIPO,0.7765,1
+1995,live only,LRreversal,0.69444,1
+1995,live only,Leverage,0.81512,1
+1995,live only,MRreversal,0.69109,1
+1995,live only,MeanRankRevGrowth,0.67049,0
+1995,live only,Mom12m,0.7355,1
+1995,live only,Mom6m,0.72195,1
+1995,live only,Price,0.60421,1
+1995,live only,STreversal,0.95454,1
+1995,live only,Size,0.57197,1
+1995,live only,Spinoff,0.73611,1
+1995,drift,AM,0.8459,1
+1995,drift,AgeIPO,0.73106,0
+1995,drift,AnalystRevision,0.9844,1
+1995,drift,BM,0.85312,1
+1995,drift,BMdec,0.90584,0
+1995,drift,Beta,0.51531,1
+1995,drift,BidAskSpread,0.58755,1
+1995,drift,BookLeverage,0.41657,0
+1995,drift,CF,0.6645,0
+1995,drift,DivYieldST,0.87832,1
+1995,drift,EP,0.71113,1
+1995,drift,EarningsSurprise,0.92623,1
+1995,drift,FirmAge,0.3569,0
+1995,drift,IndIPO,0.7761,1
+1995,drift,LRreversal,0.68109,1
+1995,drift,Leverage,0.8391,1
+1995,drift,MRreversal,0.66803,1
+1995,drift,MeanRankRevGrowth,0.76154,0
+1995,drift,Mom12m,0.68971,1
+1995,drift,Mom6m,0.64224,1
+1995,drift,Price,0.61277,1
+1995,drift,STreversal,0.95393,1
+1995,drift,Size,0.63663,1
+1995,drift,Spinoff,0.68459,1
+1995,both,AM,0.86382,1
+1995,both,AgeIPO,0.74041,0
+1995,both,AnalystRevision,0.98925,1
+1995,both,BM,0.85691,1
+1995,both,BMdec,0.92246,0
+1995,both,Beta,0.50732,1
+1995,both,BidAskSpread,0.59173,1
+1995,both,BookLeverage,0.42602,0
+1995,both,CF,0.6777,0
+1995,both,DivYieldST,0.89026,1
+1995,both,EP,0.70142,1
+1995,both,EarningsSurprise,0.93735,1
+1995,both,FirmAge,0.35907,0
+1995,both,IndIPO,0.80345,1
+1995,both,LRreversal,0.69062,1
+1995,both,Leverage,0.85216,1
+1995,both,MRreversal,0.68009,1
+1995,both,MeanRankRevGrowth,0.78414,0
+1995,both,Mom12m,0.70164,1
+1995,both,Mom6m,0.64554,1
+1995,both,Price,0.61122,1
+1995,both,STreversal,0.9737,1
+1995,both,Size,0.63765,1
+1995,both,Spinoff,0.69163,1
+1996,par,AM,0.76684,1
+1996,par,AgeIPO,0.47798,1
+1996,par,AnalystRevision,0.98242,1
+1996,par,BM,0.80104,1
+1996,par,BMdec,0.82365,1
+1996,par,Beta,0.55563,0
+1996,par,BidAskSpread,0.59251,1
+1996,par,BookLeverage,0.51282,0
+1996,par,CF,0.62498,1
+1996,par,DivInit,0.65136,1
+1996,par,DivOmit,0.65348,0
+1996,par,DivYieldST,0.85494,1
+1996,par,EP,0.66908,0
+1996,par,EarningsSurprise,0.95191,1
+1996,par,ExchSwitch,0.60971,0
+1996,par,FirmAge,0.39067,1
+1996,par,IndIPO,0.60393,1
+1996,par,LRreversal,0.66142,1
+1996,par,Leverage,0.75585,1
+1996,par,MRreversal,0.62939,1
+1996,par,MeanRankRevGrowth,0.71087,0
+1996,par,Mom12m,0.6667,1
+1996,par,Mom6m,0.59175,1
+1996,par,Price,0.63439,1
+1996,par,STreversal,0.96236,1
+1996,par,ShareRepurchase,0.47025,1
+1996,par,Size,0.67313,1
+1996,par,Spinoff,0.61031,1
+1996,priced,AM,0.76978,1
+1996,priced,AgeIPO,0.46847,1
+1996,priced,AnalystRevision,0.98884,1
+1996,priced,BM,0.81307,1
+1996,priced,BMdec,0.83002,1
+1996,priced,Beta,0.58285,0
+1996,priced,BidAskSpread,0.61605,1
+1996,priced,BookLeverage,0.51506,0
+1996,priced,CF,0.60428,1
+1996,priced,DivInit,0.66406,1
+1996,priced,DivOmit,0.68716,0
+1996,priced,DivYieldST,0.86371,1
+1996,priced,EP,0.65681,0
+1996,priced,EarningsSurprise,0.9641,1
+1996,priced,ExchSwitch,0.59333,0
+1996,priced,FirmAge,0.40361,1
+1996,priced,IndIPO,0.58967,1
+1996,priced,LRreversal,0.68456,1
+1996,priced,Leverage,0.75901,1
+1996,priced,MRreversal,0.64743,1
+1996,priced,MeanRankRevGrowth,0.72276,0
+1996,priced,Mom12m,0.67828,1
+1996,priced,Mom6m,0.59463,1
+1996,priced,Price,0.65889,1
+1996,priced,STreversal,0.97754,1
+1996,priced,ShareRepurchase,0.43568,1
+1996,priced,Size,0.69635,1
+1996,priced,Spinoff,0.6462,1
+1996,half,AM,0.64786,1
+1996,half,AgeIPO,0.49945,1
+1996,half,AnalystRevision,0.86512,1
+1996,half,BM,0.67996,1
+1996,half,BMdec,0.68197,1
+1996,half,Beta,0.53114,0
+1996,half,BidAskSpread,0.54239,1
+1996,half,BookLeverage,0.5116,0
+1996,half,CF,0.57084,1
+1996,half,DivInit,0.57774,1
+1996,half,DivOmit,0.57647,0
+1996,half,DivYieldST,0.71365,1
+1996,half,EP,0.6148,0
+1996,half,EarningsSurprise,0.82363,1
+1996,half,ExchSwitch,0.55844,0
+1996,half,FirmAge,0.43326,1
+1996,half,IndIPO,0.55094,1
+1996,half,LRreversal,0.57981,1
+1996,half,Leverage,0.64105,1
+1996,half,MRreversal,0.5612,1
+1996,half,MeanRankRevGrowth,0.6109,0
+1996,half,Mom12m,0.58887,1
+1996,half,Mom6m,0.54819,1
+1996,half,Price,0.56875,1
+1996,half,STreversal,0.81153,1
+1996,half,ShareRepurchase,0.49308,1
+1996,half,Size,0.59533,1
+1996,half,Spinoff,0.55456,1
+1996,live only,AM,0.75316,1
+1996,live only,AgeIPO,0.56986,1
+1996,live only,AnalystRevision,0.99,1
+1996,live only,BM,0.81923,1
+1996,live only,BMdec,0.80745,1
+1996,live only,Beta,0.51342,0
+1996,live only,BidAskSpread,0.54661,1
+1996,live only,BookLeverage,0.38134,0
+1996,live only,CF,0.47773,1
+1996,live only,DivInit,0.67996,1
+1996,live only,DivOmit,0.71343,0
+1996,live only,DivYieldST,0.887,1
+1996,live only,EP,0.59174,0
+1996,live only,EarningsSurprise,0.91492,1
+1996,live only,ExchSwitch,0.61882,0
+1996,live only,FirmAge,0.34043,1
+1996,live only,IndIPO,0.72545,1
+1996,live only,LRreversal,0.67193,1
+1996,live only,Leverage,0.72371,1
+1996,live only,MRreversal,0.64636,1
+1996,live only,MeanRankRevGrowth,0.66547,0
+1996,live only,Mom12m,0.77723,1
+1996,live only,Mom6m,0.75117,1
+1996,live only,Price,0.6,1
+1996,live only,STreversal,0.90043,1
+1996,live only,ShareRepurchase,0.52718,1
+1996,live only,Size,0.58995,1
+1996,live only,Spinoff,0.67467,1
+1996,drift,AM,0.77844,1
+1996,drift,AgeIPO,0.63686,1
+1996,drift,AnalystRevision,0.97716,1
+1996,drift,BM,0.81468,1
+1996,drift,BMdec,0.83318,1
+1996,drift,Beta,0.57092,0
+1996,drift,BidAskSpread,0.62155,1
+1996,drift,BookLeverage,0.36672,0
+1996,drift,CF,0.54693,1
+1996,drift,DivInit,0.77599,1
+1996,drift,DivOmit,0.6798,0
+1996,drift,DivYieldST,0.87131,1
+1996,drift,EP,0.65211,0
+1996,drift,EarningsSurprise,0.88028,1
+1996,drift,ExchSwitch,0.63593,0
+1996,drift,FirmAge,0.33313,1
+1996,drift,IndIPO,0.71146,1
+1996,drift,LRreversal,0.71552,1
+1996,drift,Leverage,0.77878,1
+1996,drift,MRreversal,0.69635,1
+1996,drift,MeanRankRevGrowth,0.66456,0
+1996,drift,Mom12m,0.71106,1
+1996,drift,Mom6m,0.68132,1
+1996,drift,Price,0.64362,1
+1996,drift,STreversal,0.9245,1
+1996,drift,ShareRepurchase,0.56147,1
+1996,drift,Size,0.66668,1
+1996,drift,Spinoff,0.69851,1
+1996,both,AM,0.78123,1
+1996,both,AgeIPO,0.58302,1
+1996,both,AnalystRevision,0.98588,1
+1996,both,BM,0.81371,1
+1996,both,BMdec,0.83517,1
+1996,both,Beta,0.5459,0
+1996,both,BidAskSpread,0.62172,1
+1996,both,BookLeverage,0.40585,0
+1996,both,CF,0.56188,1
+1996,both,DivInit,0.73699,1
+1996,both,DivOmit,0.6933,0
+1996,both,DivYieldST,0.87913,1
+1996,both,EP,0.66725,0
+1996,both,EarningsSurprise,0.91738,1
+1996,both,ExchSwitch,0.62473,0
+1996,both,FirmAge,0.36656,1
+1996,both,IndIPO,0.68265,1
+1996,both,LRreversal,0.70329,1
+1996,both,Leverage,0.78434,1
+1996,both,MRreversal,0.68641,1
+1996,both,MeanRankRevGrowth,0.67947,0
+1996,both,Mom12m,0.69183,1
+1996,both,Mom6m,0.64224,1
+1996,both,Price,0.63084,1
+1996,both,STreversal,0.96157,1
+1996,both,ShareRepurchase,0.49398,1
+1996,both,Size,0.6543,1
+1996,both,Spinoff,0.68863,1
+1997,par,AM,0.79602,1
+1997,par,Accruals,0.80902,0
+1997,par,AgeIPO,0.56504,1
+1997,par,AnalystRevision,0.98674,1
+1997,par,AnnouncementReturn,0.99,1
+1997,par,BM,0.8318,1
+1997,par,BMdec,0.8352,1
+1997,par,Beta,0.59318,0
+1997,par,BidAskSpread,0.57246,0
+1997,par,BookLeverage,0.5366,0
+1997,par,CF,0.65836,1
+1997,par,DivInit,0.65104,1
+1997,par,DivOmit,0.67632,0
+1997,par,DivYieldST,0.85205,1
+1997,par,EP,0.69312,1
+1997,par,EarningsSurprise,0.96154,1
+1997,par,ExchSwitch,0.70898,0
+1997,par,FirmAge,0.37837,0
+1997,par,IndIPO,0.76377,1
+1997,par,LRreversal,0.64861,0
+1997,par,Leverage,0.77895,1
+1997,par,MRreversal,0.62501,1
+1997,par,MeanRankRevGrowth,0.75263,1
+1997,par,Mom12m,0.69562,1
+1997,par,Mom6m,0.5993,1
+1997,par,Price,0.59783,0
+1997,par,REV6,0.91776,1
+1997,par,RoE,0.56435,1
+1997,par,SP,0.82761,1
+1997,par,STreversal,0.96199,1
+1997,par,ShareRepurchase,0.44626,1
+1997,par,Size,0.64807,0
+1997,par,Spinoff,0.64619,0
+1997,par,VarCF,0.23123,1
+1997,par,VolMkt,0.55502,1
+1997,par,VolumeTrend,0.67698,1
+1997,par,fgr5yrLag,0.7496,1
+1997,priced,AM,0.83104,1
+1997,priced,Accruals,0.80736,0
+1997,priced,AgeIPO,0.56384,1
+1997,priced,AnalystRevision,0.98497,1
+1997,priced,AnnouncementReturn,0.99,1
+1997,priced,BM,0.85484,1
+1997,priced,BMdec,0.86224,1
+1997,priced,Beta,0.61259,0
+1997,priced,BidAskSpread,0.62583,0
+1997,priced,BookLeverage,0.51413,0
+1997,priced,CF,0.66,1
+1997,priced,DivInit,0.63764,1
+1997,priced,DivOmit,0.6726,0
+1997,priced,DivYieldST,0.86285,1
+1997,priced,EP,0.71663,1
+1997,priced,EarningsSurprise,0.95799,1
+1997,priced,ExchSwitch,0.73179,0
+1997,priced,FirmAge,0.38012,0
+1997,priced,IndIPO,0.78491,1
+1997,priced,LRreversal,0.69708,0
+1997,priced,Leverage,0.81246,1
+1997,priced,MRreversal,0.66708,1
+1997,priced,MeanRankRevGrowth,0.77322,1
+1997,priced,Mom12m,0.64487,1
+1997,priced,Mom6m,0.5489,1
+1997,priced,Price,0.64229,0
+1997,priced,REV6,0.89967,1
+1997,priced,RoE,0.53232,1
+1997,priced,SP,0.85954,1
+1997,priced,STreversal,0.96859,1
+1997,priced,ShareRepurchase,0.42206,1
+1997,priced,Size,0.69251,0
+1997,priced,Spinoff,0.66246,0
+1997,priced,VarCF,0.1944,1
+1997,priced,VolMkt,0.54942,1
+1997,priced,VolumeTrend,0.71778,1
+1997,priced,fgr5yrLag,0.76055,1
+1997,half,AM,0.65356,1
+1997,half,Accruals,0.66728,0
+1997,half,AgeIPO,0.54193,1
+1997,half,AnalystRevision,0.91116,1
+1997,half,AnnouncementReturn,0.88987,1
+1997,half,BM,0.69776,1
+1997,half,BMdec,0.67795,1
+1997,half,Beta,0.55548,0
+1997,half,BidAskSpread,0.52567,0
+1997,half,BookLeverage,0.53026,0
+1997,half,CF,0.58695,1
+1997,half,DivInit,0.57725,1
+1997,half,DivOmit,0.595,0
+1997,half,DivYieldST,0.70405,1
+1997,half,EP,0.61552,1
+1997,half,EarningsSurprise,0.85596,1
+1997,half,ExchSwitch,0.59632,0
+1997,half,FirmAge,0.42514,0
+1997,half,IndIPO,0.63572,1
+1997,half,LRreversal,0.57167,0
+1997,half,Leverage,0.64409,1
+1997,half,MRreversal,0.55379,1
+1997,half,MeanRankRevGrowth,0.63358,1
+1997,half,Mom12m,0.61398,1
+1997,half,Mom6m,0.55808,1
+1997,half,Price,0.53922,0
+1997,half,REV6,0.76322,1
+1997,half,RoE,0.54241,1
+1997,half,SP,0.66645,1
+1997,half,STreversal,0.81055,1
+1997,half,ShareRepurchase,0.47292,1
+1997,half,Size,0.58098,0
+1997,half,Spinoff,0.57842,0
+1997,half,VarCF,0.3719,1
+1997,half,VolMkt,0.51934,1
+1997,half,VolumeTrend,0.58428,1
+1997,half,fgr5yrLag,0.61974,1
+1997,live only,AM,0.81861,1
+1997,live only,Accruals,0.72236,0
+1997,live only,AgeIPO,0.64789,1
+1997,live only,AnalystRevision,0.99,1
+1997,live only,AnnouncementReturn,0.58149,1
+1997,live only,BM,0.82068,1
+1997,live only,BMdec,0.85872,1
+1997,live only,Beta,0.51366,0
+1997,live only,BidAskSpread,0.54671,0
+1997,live only,BookLeverage,0.33715,0
+1997,live only,CF,0.60688,1
+1997,live only,DivInit,0.719,1
+1997,live only,DivOmit,0.68771,0
+1997,live only,DivYieldST,0.88824,1
+1997,live only,EP,0.59973,1
+1997,live only,EarningsSurprise,0.91287,1
+1997,live only,ExchSwitch,0.51605,0
+1997,live only,FirmAge,0.3639,0
+1997,live only,IndIPO,0.75159,1
+1997,live only,LRreversal,0.67093,0
+1997,live only,Leverage,0.78548,1
+1997,live only,MRreversal,0.65011,1
+1997,live only,MeanRankRevGrowth,0.62655,1
+1997,live only,Mom12m,0.73509,1
+1997,live only,Mom6m,0.68908,1
+1997,live only,Price,0.5902,0
+1997,live only,REV6,0.83416,1
+1997,live only,RoE,0.60896,1
+1997,live only,SP,0.74159,1
+1997,live only,STreversal,0.88819,1
+1997,live only,ShareRepurchase,0.59212,1
+1997,live only,Size,0.59621,0
+1997,live only,Spinoff,0.63145,0
+1997,live only,VarCF,0.41974,1
+1997,live only,VolMkt,0.50639,1
+1997,live only,VolumeTrend,0.63856,1
+1997,live only,fgr5yrLag,0.79989,1
+1997,drift,AM,0.80803,1
+1997,drift,Accruals,0.69775,0
+1997,drift,AgeIPO,0.7456,1
+1997,drift,AnalystRevision,0.97717,1
+1997,drift,AnnouncementReturn,0.97196,1
+1997,drift,BM,0.83799,1
+1997,drift,BMdec,0.85349,1
+1997,drift,Beta,0.64149,0
+1997,drift,BidAskSpread,0.58832,0
+1997,drift,BookLeverage,0.37439,0
+1997,drift,CF,0.67421,1
+1997,drift,DivInit,0.71883,1
+1997,drift,DivOmit,0.70953,0
+1997,drift,DivYieldST,0.84262,1
+1997,drift,EP,0.68604,1
+1997,drift,EarningsSurprise,0.89761,1
+1997,drift,ExchSwitch,0.56193,0
+1997,drift,FirmAge,0.39978,0
+1997,drift,IndIPO,0.74517,1
+1997,drift,LRreversal,0.67712,0
+1997,drift,Leverage,0.79962,1
+1997,drift,MRreversal,0.61749,1
+1997,drift,MeanRankRevGrowth,0.67339,1
+1997,drift,Mom12m,0.73287,1
+1997,drift,Mom6m,0.67445,1
+1997,drift,Price,0.61415,0
+1997,drift,REV6,0.92453,1
+1997,drift,RoE,0.58049,1
+1997,drift,SP,0.83471,1
+1997,drift,STreversal,0.90345,1
+1997,drift,ShareRepurchase,0.5523,1
+1997,drift,Size,0.65591,0
+1997,drift,Spinoff,0.71748,0
+1997,drift,VarCF,0.25627,1
+1997,drift,VolMkt,0.4108,1
+1997,drift,VolumeTrend,0.65888,1
+1997,drift,fgr5yrLag,0.71234,1
+1997,both,AM,0.84205,1
+1997,both,Accruals,0.7176,0
+1997,both,AgeIPO,0.72346,1
+1997,both,AnalystRevision,0.97649,1
+1997,both,AnnouncementReturn,0.88965,1
+1997,both,BM,0.81872,1
+1997,both,BMdec,0.86055,1
+1997,both,Beta,0.58068,0
+1997,both,BidAskSpread,0.60468,0
+1997,both,BookLeverage,0.32607,0
+1997,both,CF,0.61889,1
+1997,both,DivInit,0.64549,1
+1997,both,DivOmit,0.63332,0
+1997,both,DivYieldST,0.84469,1
+1997,both,EP,0.61988,1
+1997,both,EarningsSurprise,0.87692,1
+1997,both,ExchSwitch,0.63264,0
+1997,both,FirmAge,0.45438,0
+1997,both,IndIPO,0.7926,1
+1997,both,LRreversal,0.6994,0
+1997,both,Leverage,0.82689,1
+1997,both,MRreversal,0.67083,1
+1997,both,MeanRankRevGrowth,0.59654,1
+1997,both,Mom12m,0.65144,1
+1997,both,Mom6m,0.59115,1
+1997,both,Price,0.59165,0
+1997,both,REV6,0.76795,1
+1997,both,RoE,0.61723,1
+1997,both,SP,0.84976,1
+1997,both,STreversal,0.92983,1
+1997,both,ShareRepurchase,0.49912,1
+1997,both,Size,0.64211,0
+1997,both,Spinoff,0.64103,0
+1997,both,VarCF,0.24232,1
+1997,both,VolMkt,0.47356,1
+1997,both,VolumeTrend,0.70771,1
+1997,both,fgr5yrLag,0.74772,1
+1998,par,AM,0.8044,0
+1998,par,Accruals,0.79938,1
+1998,par,AgeIPO,0.56554,0
+1998,par,AnalystRevision,0.98774,1
+1998,par,AnnouncementReturn,0.99,1
+1998,par,BM,0.8308,0
+1998,par,BMdec,0.83658,0
+1998,par,Beta,0.58848,1
+1998,par,BidAskSpread,0.57062,0
+1998,par,BookLeverage,0.50157,1
+1998,par,CF,0.66227,1
+1998,par,DivInit,0.65845,1
+1998,par,DivOmit,0.67188,1
+1998,par,DivYieldST,0.8559,1
+1998,par,EP,0.69519,0
+1998,par,EarningsSurprise,0.95946,1
+1998,par,ExchSwitch,0.69899,1
+1998,par,FirmAge,0.37628,0
+1998,par,IndIPO,0.74286,0
+1998,par,LRreversal,0.64577,1
+1998,par,Leverage,0.78749,0
+1998,par,MRreversal,0.62771,0
+1998,par,MeanRankRevGrowth,0.75224,0
+1998,par,Mom12m,0.69832,1
+1998,par,Mom6m,0.60273,1
+1998,par,Price,0.59068,0
+1998,par,REV6,0.92173,1
+1998,par,RoE,0.57346,1
+1998,par,SP,0.83116,0
+1998,par,STreversal,0.9612,1
+1998,par,ShareRepurchase,0.44448,1
+1998,par,Size,0.64152,0
+1998,par,Spinoff,0.64407,1
+1998,par,VarCF,0.23789,1
+1998,par,VolMkt,0.56337,0
+1998,par,VolumeTrend,0.68339,1
+1998,par,fgr5yrLag,0.74464,0
+1998,priced,AM,0.83919,0
+1998,priced,Accruals,0.79754,1
+1998,priced,AgeIPO,0.57021,0
+1998,priced,AnalystRevision,0.98633,1
+1998,priced,AnnouncementReturn,0.99,1
+1998,priced,BM,0.8528,0
+1998,priced,BMdec,0.86461,0
+1998,priced,Beta,0.60254,1
+1998,priced,BidAskSpread,0.61676,0
+1998,priced,BookLeverage,0.47337,1
+1998,priced,CF,0.66942,1
+1998,priced,DivInit,0.65284,1
+1998,priced,DivOmit,0.66551,1
+1998,priced,DivYieldST,0.8669,1
+1998,priced,EP,0.71917,0
+1998,priced,EarningsSurprise,0.95554,1
+1998,priced,ExchSwitch,0.71771,1
+1998,priced,FirmAge,0.37661,0
+1998,priced,IndIPO,0.76756,0
+1998,priced,LRreversal,0.6893,1
+1998,priced,Leverage,0.82118,0
+1998,priced,MRreversal,0.66498,0
+1998,priced,MeanRankRevGrowth,0.77093,0
+1998,priced,Mom12m,0.6545,1
+1998,priced,Mom6m,0.5596,1
+1998,priced,Price,0.62844,0
+1998,priced,REV6,0.90721,1
+1998,priced,RoE,0.5492,1
+1998,priced,SP,0.86325,0
+1998,priced,STreversal,0.96682,1
+1998,priced,ShareRepurchase,0.43061,1
+1998,priced,Size,0.68046,0
+1998,priced,Spinoff,0.65886,1
+1998,priced,VarCF,0.20535,1
+1998,priced,VolMkt,0.56332,0
+1998,priced,VolumeTrend,0.72331,1
+1998,priced,fgr5yrLag,0.76094,0
+1998,half,AM,0.65764,0
+1998,half,Accruals,0.66564,1
+1998,half,AgeIPO,0.53823,0
+1998,half,AnalystRevision,0.91654,1
+1998,half,AnnouncementReturn,0.89213,1
+1998,half,BM,0.69784,0
+1998,half,BMdec,0.68018,0
+1998,half,Beta,0.55324,1
+1998,half,BidAskSpread,0.52553,0
+1998,half,BookLeverage,0.51877,1
+1998,half,CF,0.58799,1
+1998,half,DivInit,0.5797,1
+1998,half,DivOmit,0.59323,1
+1998,half,DivYieldST,0.70817,1
+1998,half,EP,0.61757,0
+1998,half,EarningsSurprise,0.85661,1
+1998,half,ExchSwitch,0.59626,1
+1998,half,FirmAge,0.42373,0
+1998,half,IndIPO,0.62379,0
+1998,half,LRreversal,0.5711,1
+1998,half,Leverage,0.64719,0
+1998,half,MRreversal,0.55666,0
+1998,half,MeanRankRevGrowth,0.63549,0
+1998,half,Mom12m,0.61458,1
+1998,half,Mom6m,0.55851,1
+1998,half,Price,0.53667,0
+1998,half,REV6,0.76912,1
+1998,half,RoE,0.54396,1
+1998,half,SP,0.66874,0
+1998,half,STreversal,0.81037,1
+1998,half,ShareRepurchase,0.46898,1
+1998,half,Size,0.57855,0
+1998,half,Spinoff,0.57767,1
+1998,half,VarCF,0.37223,1
+1998,half,VolMkt,0.5226,0
+1998,half,VolumeTrend,0.58773,1
+1998,half,fgr5yrLag,0.61835,0
+1998,live only,AM,0.86919,0
+1998,live only,Accruals,0.60132,1
+1998,live only,AgeIPO,0.71055,0
+1998,live only,AnalystRevision,0.98985,1
+1998,live only,AnnouncementReturn,0.83097,1
+1998,live only,BM,0.8234,0
+1998,live only,BMdec,0.87464,0
+1998,live only,Beta,0.51062,1
+1998,live only,BidAskSpread,0.5238,0
+1998,live only,BookLeverage,0.17844,1
+1998,live only,CF,0.59663,1
+1998,live only,DivInit,0.77076,1
+1998,live only,DivOmit,0.70375,1
+1998,live only,DivYieldST,0.88287,1
+1998,live only,EP,0.62052,0
+1998,live only,EarningsSurprise,0.90183,1
+1998,live only,ExchSwitch,0.44032,1
+1998,live only,FirmAge,0.34986,0
+1998,live only,IndIPO,0.7739,0
+1998,live only,LRreversal,0.65533,1
+1998,live only,Leverage,0.85992,0
+1998,live only,MRreversal,0.62337,0
+1998,live only,MeanRankRevGrowth,0.66471,0
+1998,live only,Mom12m,0.75849,1
+1998,live only,Mom6m,0.70684,1
+1998,live only,Price,0.55571,0
+1998,live only,REV6,0.91022,1
+1998,live only,RoE,0.65283,1
+1998,live only,SP,0.76346,0
+1998,live only,STreversal,0.86145,1
+1998,live only,ShareRepurchase,0.61237,1
+1998,live only,Size,0.59888,0
+1998,live only,Spinoff,0.69871,1
+1998,live only,VarCF,0.45545,1
+1998,live only,VolMkt,0.51305,0
+1998,live only,VolumeTrend,0.6953,1
+1998,live only,fgr5yrLag,0.84452,0
+1998,drift,AM,0.89622,0
+1998,drift,Accruals,0.65283,1
+1998,drift,AgeIPO,0.87362,0
+1998,drift,AnalystRevision,0.96102,1
+1998,drift,AnnouncementReturn,0.96302,1
+1998,drift,BM,0.81934,0
+1998,drift,BMdec,0.89684,0
+1998,drift,Beta,0.46962,1
+1998,drift,BidAskSpread,0.46886,0
+1998,drift,BookLeverage,0.12438,1
+1998,drift,CF,0.77848,1
+1998,drift,DivInit,0.79662,1
+1998,drift,DivOmit,0.58298,1
+1998,drift,DivYieldST,0.87686,1
+1998,drift,EP,0.76865,0
+1998,drift,EarningsSurprise,0.77522,1
+1998,drift,ExchSwitch,0.48721,1
+1998,drift,FirmAge,0.36164,0
+1998,drift,IndIPO,0.84523,0
+1998,drift,LRreversal,0.58709,1
+1998,drift,Leverage,0.90833,0
+1998,drift,MRreversal,0.57323,0
+1998,drift,MeanRankRevGrowth,0.59938,0
+1998,drift,Mom12m,0.75856,1
+1998,drift,Mom6m,0.71659,1
+1998,drift,Price,0.46291,0
+1998,drift,REV6,0.90158,1
+1998,drift,RoE,0.70221,1
+1998,drift,SP,0.87341,0
+1998,drift,STreversal,0.86229,1
+1998,drift,ShareRepurchase,0.72816,1
+1998,drift,Size,0.51272,0
+1998,drift,Spinoff,0.61938,1
+1998,drift,VarCF,0.38991,1
+1998,drift,VolMkt,0.57084,0
+1998,drift,VolumeTrend,0.69005,1
+1998,drift,fgr5yrLag,0.86304,0
+1998,both,AM,0.90167,0
+1998,both,Accruals,0.68241,1
+1998,both,AgeIPO,0.85557,0
+1998,both,AnalystRevision,0.97614,1
+1998,both,AnnouncementReturn,0.96848,1
+1998,both,BM,0.81849,0
+1998,both,BMdec,0.90641,0
+1998,both,Beta,0.49396,1
+1998,both,BidAskSpread,0.504,0
+1998,both,BookLeverage,0.14728,1
+1998,both,CF,0.76004,1
+1998,both,DivInit,0.78065,1
+1998,both,DivOmit,0.61096,1
+1998,both,DivYieldST,0.88039,1
+1998,both,EP,0.73168,0
+1998,both,EarningsSurprise,0.82851,1
+1998,both,ExchSwitch,0.53905,1
+1998,both,FirmAge,0.36281,0
+1998,both,IndIPO,0.85369,0
+1998,both,LRreversal,0.62132,1
+1998,both,Leverage,0.90569,0
+1998,both,MRreversal,0.60337,0
+1998,both,MeanRankRevGrowth,0.63088,0
+1998,both,Mom12m,0.74813,1
+1998,both,Mom6m,0.70105,1
+1998,both,Price,0.48181,0
+1998,both,REV6,0.89734,1
+1998,both,RoE,0.68149,1
+1998,both,SP,0.88702,0
+1998,both,STreversal,0.89284,1
+1998,both,ShareRepurchase,0.69264,1
+1998,both,Size,0.54903,0
+1998,both,Spinoff,0.64442,1
+1998,both,VarCF,0.34026,1
+1998,both,VolMkt,0.54882,0
+1998,both,VolumeTrend,0.71498,1
+1998,both,fgr5yrLag,0.85566,0
+1999,par,AM,0.79065,0
+1999,par,AOP,0.61245,0
+1999,par,Accruals,0.81849,1
+1999,par,AgeIPO,0.53282,0
+1999,par,AnalystRevision,0.98583,1
+1999,par,AnalystValue,0.66083,0
+1999,par,AnnouncementReturn,0.99,1
+1999,par,BM,0.82265,1
+1999,par,BMdec,0.83111,0
+1999,par,Beta,0.57826,1
+1999,par,BidAskSpread,0.58539,1
+1999,par,BookLeverage,0.50459,1
+1999,par,CF,0.65228,0
+1999,par,ChInvIA,0.84367,1
+1999,par,DivInit,0.65889,0
+1999,par,DivOmit,0.6676,1
+1999,par,DivYieldST,0.85516,1
+1999,par,DolVol,0.6816,1
+1999,par,EP,0.67871,1
+1999,par,EarningsSurprise,0.95579,1
+1999,par,ExchSwitch,0.72919,1
+1999,par,FirmAge,0.39331,0
+1999,par,GrSaleToGrInv,0.79761,1
+1999,par,GrSaleToGrOverhead,0.51989,0
+1999,par,IndIPO,0.70427,0
+1999,par,LRreversal,0.65024,1
+1999,par,Leverage,0.77478,0
+1999,par,MRreversal,0.62369,1
+1999,par,MeanRankRevGrowth,0.73938,0
+1999,par,Mom12m,0.68936,1
+1999,par,Mom6m,0.60273,1
+1999,par,OScore,0.66382,0
+1999,par,PredictedFE,0.64614,0
+1999,par,Price,0.59623,1
+1999,par,REV6,0.927,0
+1999,par,RoE,0.55958,0
+1999,par,SP,0.82615,0
+1999,par,STreversal,0.96548,1
+1999,par,ShareRepurchase,0.45328,0
+1999,par,ShareVol,0.69263,1
+1999,par,Size,0.62775,1
+1999,par,Spinoff,0.6341,1
+1999,par,VarCF,0.24419,0
+1999,par,VolMkt,0.5608,0
+1999,par,VolumeTrend,0.68293,1
+1999,par,fgr5yrLag,0.69015,0
+1999,priced,AM,0.87144,0
+1999,priced,AOP,0.68255,0
+1999,priced,Accruals,0.81329,1
+1999,priced,AgeIPO,0.53699,0
+1999,priced,AnalystRevision,0.98213,1
+1999,priced,AnalystValue,0.73214,0
+1999,priced,AnnouncementReturn,0.98926,1
+1999,priced,BM,0.87043,1
+1999,priced,BMdec,0.8959,0
+1999,priced,Beta,0.60926,1
+1999,priced,BidAskSpread,0.6959,1
+1999,priced,BookLeverage,0.43058,1
+1999,priced,CF,0.67306,0
+1999,priced,ChInvIA,0.87355,1
+1999,priced,DivInit,0.65203,0
+1999,priced,DivOmit,0.65743,1
+1999,priced,DivYieldST,0.88515,1
+1999,priced,DolVol,0.80411,1
+1999,priced,EP,0.73847,1
+1999,priced,EarningsSurprise,0.94336,1
+1999,priced,ExchSwitch,0.76725,1
+1999,priced,FirmAge,0.37821,0
+1999,priced,GrSaleToGrInv,0.7791,1
+1999,priced,GrSaleToGrOverhead,0.43904,0
+1999,priced,IndIPO,0.76846,0
+1999,priced,LRreversal,0.75436,1
+1999,priced,Leverage,0.85243,0
+1999,priced,MRreversal,0.72293,1
+1999,priced,MeanRankRevGrowth,0.78201,0
+1999,priced,Mom12m,0.56931,1
+1999,priced,Mom6m,0.48846,1
+1999,priced,OScore,0.6862,0
+1999,priced,PredictedFE,0.68843,0
+1999,priced,Price,0.68562,1
+1999,priced,REV6,0.89068,0
+1999,priced,RoE,0.52556,0
+1999,priced,SP,0.89838,0
+1999,priced,STreversal,0.97672,1
+1999,priced,ShareRepurchase,0.42585,0
+1999,priced,ShareVol,0.75028,1
+1999,priced,Size,0.72747,1
+1999,priced,Spinoff,0.67409,1
+1999,priced,VarCF,0.17814,0
+1999,priced,VolMkt,0.57455,0
+1999,priced,VolumeTrend,0.78278,1
+1999,priced,fgr5yrLag,0.74314,0
+1999,half,AM,0.64462,0
+1999,half,AOP,0.54069,0
+1999,half,Accruals,0.6761,1
+1999,half,AgeIPO,0.52362,0
+1999,half,AnalystRevision,0.91395,1
+1999,half,AnalystValue,0.57253,0
+1999,half,AnnouncementReturn,0.89926,1
+1999,half,BM,0.69,1
+1999,half,BMdec,0.67115,0
+1999,half,Beta,0.54824,1
+1999,half,BidAskSpread,0.53049,1
+1999,half,BookLeverage,0.52351,1
+1999,half,CF,0.58213,0
+1999,half,ChInvIA,0.68416,1
+1999,half,DivInit,0.58063,0
+1999,half,DivOmit,0.58946,1
+1999,half,DivYieldST,0.70553,1
+1999,half,DolVol,0.58267,1
+1999,half,EP,0.60095,1
+1999,half,EarningsSurprise,0.85543,1
+1999,half,ExchSwitch,0.61301,1
+1999,half,FirmAge,0.43881,0
+1999,half,GrSaleToGrInv,0.6628,1
+1999,half,GrSaleToGrOverhead,0.52028,0
+1999,half,IndIPO,0.59541,0
+1999,half,LRreversal,0.56881,1
+1999,half,Leverage,0.63771,0
+1999,half,MRreversal,0.55011,1
+1999,half,MeanRankRevGrowth,0.62553,0
+1999,half,Mom12m,0.61464,1
+1999,half,Mom6m,0.56247,1
+1999,half,OScore,0.58574,0
+1999,half,PredictedFE,0.56305,0
+1999,half,Price,0.52971,1
+1999,half,REV6,0.7724,0
+1999,half,RoE,0.53473,0
+1999,half,SP,0.66346,0
+1999,half,STreversal,0.81806,1
+1999,half,ShareRepurchase,0.46651,0
+1999,half,ShareVol,0.59541,1
+1999,half,Size,0.55895,1
+1999,half,Spinoff,0.5709,1
+1999,half,VarCF,0.37667,0
+1999,half,VolMkt,0.52237,0
+1999,half,VolumeTrend,0.58265,1
+1999,half,fgr5yrLag,0.58612,0
+1999,live only,AM,0.87826,0
+1999,live only,AOP,0.71181,0
+1999,live only,Accruals,0.70825,1
+1999,live only,AgeIPO,0.61429,0
+1999,live only,AnalystRevision,0.99,1
+1999,live only,AnalystValue,0.72186,0
+1999,live only,AnnouncementReturn,0.96503,1
+1999,live only,BM,0.80794,1
+1999,live only,BMdec,0.87545,0
+1999,live only,Beta,0.50174,1
+1999,live only,BidAskSpread,0.56272,1
+1999,live only,BookLeverage,0.21149,1
+1999,live only,CF,0.64619,0
+1999,live only,ChInvIA,0.58836,1
+1999,live only,DivInit,0.72143,0
+1999,live only,DivOmit,0.65561,1
+1999,live only,DivYieldST,0.90021,1
+1999,live only,DolVol,0.71201,1
+1999,live only,EP,0.57826,1
+1999,live only,EarningsSurprise,0.90911,1
+1999,live only,ExchSwitch,0.52051,1
+1999,live only,FirmAge,0.33674,0
+1999,live only,GrSaleToGrInv,0.44322,1
+1999,live only,GrSaleToGrOverhead,0.1429,0
+1999,live only,IndIPO,0.77136,0
+1999,live only,LRreversal,0.69362,1
+1999,live only,Leverage,0.83084,0
+1999,live only,MRreversal,0.67005,1
+1999,live only,MeanRankRevGrowth,0.58462,0
+1999,live only,Mom12m,0.68211,1
+1999,live only,Mom6m,0.6615,1
+1999,live only,OScore,0.71848,0
+1999,live only,PredictedFE,0.82876,0
+1999,live only,Price,0.56584,1
+1999,live only,REV6,0.85132,0
+1999,live only,RoE,0.6275,0
+1999,live only,SP,0.8443,0
+1999,live only,STreversal,0.9585,1
+1999,live only,ShareRepurchase,0.66606,0
+1999,live only,ShareVol,0.72864,1
+1999,live only,Size,0.56908,1
+1999,live only,Spinoff,0.65816,1
+1999,live only,VarCF,0.47316,0
+1999,live only,VolMkt,0.5828,0
+1999,live only,VolumeTrend,0.80981,1
+1999,live only,fgr5yrLag,0.81357,0
+1999,drift,AM,0.63654,0
+1999,drift,AOP,0.59586,0
+1999,drift,Accruals,0.76563,1
+1999,drift,AgeIPO,0.61739,0
+1999,drift,AnalystRevision,0.9705,1
+1999,drift,AnalystValue,0.4866,0
+1999,drift,AnnouncementReturn,0.97008,1
+1999,drift,BM,0.61106,1
+1999,drift,BMdec,0.68732,0
+1999,drift,Beta,0.50124,1
+1999,drift,BidAskSpread,0.39726,1
+1999,drift,BookLeverage,0.3988,1
+1999,drift,CF,0.65957,0
+1999,drift,ChInvIA,0.737,1
+1999,drift,DivInit,0.72594,0
+1999,drift,DivOmit,0.66554,1
+1999,drift,DivYieldST,0.80183,1
+1999,drift,DolVol,0.46368,1
+1999,drift,EP,0.47712,1
+1999,drift,EarningsSurprise,0.83073,1
+1999,drift,ExchSwitch,0.51441,1
+1999,drift,FirmAge,0.31697,0
+1999,drift,GrSaleToGrInv,0.79791,1
+1999,drift,GrSaleToGrOverhead,0.52764,0
+1999,drift,IndIPO,0.63231,0
+1999,drift,LRreversal,0.51365,1
+1999,drift,Leverage,0.6401,0
+1999,drift,MRreversal,0.50831,1
+1999,drift,MeanRankRevGrowth,0.49007,0
+1999,drift,Mom12m,0.80164,1
+1999,drift,Mom6m,0.76092,1
+1999,drift,OScore,0.73879,0
+1999,drift,PredictedFE,0.66878,0
+1999,drift,Price,0.40852,1
+1999,drift,REV6,0.89258,0
+1999,drift,RoE,0.6802,0
+1999,drift,SP,0.6391,0
+1999,drift,STreversal,0.88291,1
+1999,drift,ShareRepurchase,0.61076,0
+1999,drift,ShareVol,0.56433,1
+1999,drift,Size,0.44304,1
+1999,drift,Spinoff,0.62029,1
+1999,drift,VarCF,0.52005,0
+1999,drift,VolMkt,0.49483,0
+1999,drift,VolumeTrend,0.59123,1
+1999,drift,fgr5yrLag,0.65698,0
+1999,both,AM,0.73106,0
+1999,both,AOP,0.67497,0
+1999,both,Accruals,0.7776,1
+1999,both,AgeIPO,0.64884,0
+1999,both,AnalystRevision,0.98144,1
+1999,both,AnalystValue,0.59442,0
+1999,both,AnnouncementReturn,0.98307,1
+1999,both,BM,0.64472,1
+1999,both,BMdec,0.76878,0
+1999,both,Beta,0.49192,1
+1999,both,BidAskSpread,0.43738,1
+1999,both,BookLeverage,0.33819,1
+1999,both,CF,0.68686,0
+1999,both,ChInvIA,0.78846,1
+1999,both,DivInit,0.74464,0
+1999,both,DivOmit,0.65721,1
+1999,both,DivYieldST,0.83405,1
+1999,both,DolVol,0.5589,1
+1999,both,EP,0.48731,1
+1999,both,EarningsSurprise,0.85131,1
+1999,both,ExchSwitch,0.55996,1
+1999,both,FirmAge,0.3185,0
+1999,both,GrSaleToGrInv,0.80365,1
+1999,both,GrSaleToGrOverhead,0.47093,0
+1999,both,IndIPO,0.70525,0
+1999,both,LRreversal,0.5601,1
+1999,both,Leverage,0.72531,0
+1999,both,MRreversal,0.56459,1
+1999,both,MeanRankRevGrowth,0.50374,0
+1999,both,Mom12m,0.76803,1
+1999,both,Mom6m,0.72324,1
+1999,both,OScore,0.80513,0
+1999,both,PredictedFE,0.71548,0
+1999,both,Price,0.41157,1
+1999,both,REV6,0.89657,0
+1999,both,RoE,0.72199,0
+1999,both,SP,0.7554,0
+1999,both,STreversal,0.9311,1
+1999,both,ShareRepurchase,0.61601,0
+1999,both,ShareVol,0.65109,1
+1999,both,Size,0.46659,1
+1999,both,Spinoff,0.64616,1
+1999,both,VarCF,0.47302,0
+1999,both,VolMkt,0.53094,0
+1999,both,VolumeTrend,0.66823,1
+1999,both,fgr5yrLag,0.71325,0
+2000,par,AM,0.74461,1
+2000,par,AOP,0.57457,1
+2000,par,Accruals,0.82137,1
+2000,par,AgeIPO,0.51486,1
+2000,par,AnalystRevision,0.98524,1
+2000,par,AnalystValue,0.63007,1
+2000,par,AnnouncementReturn,0.99,1
+2000,par,BM,0.80395,1
+2000,par,BMdec,0.79472,1
+2000,par,Beta,0.58859,0
+2000,par,BidAskSpread,0.59357,0
+2000,par,BookLeverage,0.55965,0
+2000,par,CF,0.64023,0
+2000,par,ChInvIA,0.84041,1
+2000,par,DebtIssuance,0.86549,1
+2000,par,DivInit,0.65389,1
+2000,par,DivOmit,0.67732,0
+2000,par,DivYieldST,0.86377,1
+2000,par,DolVol,0.67589,1
+2000,par,EP,0.64607,1
+2000,par,EarningsSurprise,0.95396,1
+2000,par,ExchSwitch,0.72401,0
+2000,par,FirmAge,0.38593,0
+2000,par,GrSaleToGrInv,0.80895,1
+2000,par,GrSaleToGrOverhead,0.49671,0
+2000,par,IndIPO,0.66046,1
+2000,par,IndMom,0.65409,1
+2000,par,LRreversal,0.67467,1
+2000,par,Leverage,0.70858,1
+2000,par,MRreversal,0.6344,1
+2000,par,MeanRankRevGrowth,0.73172,0
+2000,par,Mom12m,0.69928,1
+2000,par,Mom6m,0.60882,1
+2000,par,OScore,0.64366,0
+2000,par,PredictedFE,0.56952,1
+2000,par,Price,0.58752,0
+2000,par,REV6,0.91361,1
+2000,par,RoE,0.51405,1
+2000,par,SP,0.77939,1
+2000,par,STreversal,0.96018,0
+2000,par,ShareRepurchase,0.42588,1
+2000,par,ShareVol,0.69717,0
+2000,par,Size,0.641,1
+2000,par,Spinoff,0.63549,0
+2000,par,VarCF,0.24375,1
+2000,par,VolMkt,0.54974,1
+2000,par,VolumeTrend,0.68619,1
+2000,par,fgr5yrLag,0.58899,1
+2000,priced,AM,0.74841,1
+2000,priced,AOP,0.56806,1
+2000,priced,Accruals,0.79021,1
+2000,priced,AgeIPO,0.49805,1
+2000,priced,AnalystRevision,0.97764,1
+2000,priced,AnalystValue,0.62738,1
+2000,priced,AnnouncementReturn,0.98249,1
+2000,priced,BM,0.80722,1
+2000,priced,BMdec,0.79219,1
+2000,priced,Beta,0.6072,0
+2000,priced,BidAskSpread,0.63778,0
+2000,priced,BookLeverage,0.55115,0
+2000,priced,CF,0.62247,0
+2000,priced,ChInvIA,0.83026,1
+2000,priced,DebtIssuance,0.83637,1
+2000,priced,DivInit,0.61708,1
+2000,priced,DivOmit,0.66303,0
+2000,priced,DivYieldST,0.84685,1
+2000,priced,DolVol,0.7099,1
+2000,priced,EP,0.6579,1
+2000,priced,EarningsSurprise,0.93861,1
+2000,priced,ExchSwitch,0.72434,0
+2000,priced,FirmAge,0.39769,0
+2000,priced,GrSaleToGrInv,0.77426,1
+2000,priced,GrSaleToGrOverhead,0.46373,0
+2000,priced,IndIPO,0.65495,1
+2000,priced,IndMom,0.6232,1
+2000,priced,LRreversal,0.70561,1
+2000,priced,Leverage,0.71383,1
+2000,priced,MRreversal,0.66442,1
+2000,priced,MeanRankRevGrowth,0.73199,0
+2000,priced,Mom12m,0.6289,1
+2000,priced,Mom6m,0.54725,1
+2000,priced,OScore,0.61587,0
+2000,priced,PredictedFE,0.55459,1
+2000,priced,Price,0.62436,0
+2000,priced,REV6,0.87135,1
+2000,priced,RoE,0.48164,1
+2000,priced,SP,0.78158,1
+2000,priced,STreversal,0.94975,0
+2000,priced,ShareRepurchase,0.40239,1
+2000,priced,ShareVol,0.69133,0
+2000,priced,Size,0.67521,1
+2000,priced,Spinoff,0.64108,0
+2000,priced,VarCF,0.23122,1
+2000,priced,VolMkt,0.53299,1
+2000,priced,VolumeTrend,0.70064,1
+2000,priced,fgr5yrLag,0.58054,1
+2000,half,AM,0.6345,1
+2000,half,AOP,0.52703,1
+2000,half,Accruals,0.67535,1
+2000,half,AgeIPO,0.5217,1
+2000,half,AnalystRevision,0.91693,1
+2000,half,AnalystValue,0.58065,1
+2000,half,AnnouncementReturn,0.89333,1
+2000,half,BM,0.67918,1
+2000,half,BMdec,0.65581,1
+2000,half,Beta,0.54878,0
+2000,half,BidAskSpread,0.53911,0
+2000,half,BookLeverage,0.53254,0
+2000,half,CF,0.58038,0
+2000,half,ChInvIA,0.68279,1
+2000,half,DebtIssuance,0.70345,1
+2000,half,DivInit,0.58072,1
+2000,half,DivOmit,0.59312,0
+2000,half,DivYieldST,0.72046,1
+2000,half,DolVol,0.58499,1
+2000,half,EP,0.57954,1
+2000,half,EarningsSurprise,0.85333,1
+2000,half,ExchSwitch,0.61053,0
+2000,half,FirmAge,0.43244,0
+2000,half,GrSaleToGrInv,0.66755,1
+2000,half,GrSaleToGrOverhead,0.51238,0
+2000,half,IndIPO,0.57796,1
+2000,half,IndMom,0.57959,1
+2000,half,LRreversal,0.59008,1
+2000,half,Leverage,0.6148,1
+2000,half,MRreversal,0.55963,1
+2000,half,MeanRankRevGrowth,0.63325,0
+2000,half,Mom12m,0.61779,1
+2000,half,Mom6m,0.56435,1
+2000,half,OScore,0.57582,0
+2000,half,PredictedFE,0.53677,1
+2000,half,Price,0.52974,0
+2000,half,REV6,0.76935,1
+2000,half,RoE,0.51406,1
+2000,half,SP,0.6458,1
+2000,half,STreversal,0.80861,0
+2000,half,ShareRepurchase,0.45946,1
+2000,half,ShareVol,0.60057,0
+2000,half,Size,0.57665,1
+2000,half,Spinoff,0.57021,0
+2000,half,VarCF,0.37838,1
+2000,half,VolMkt,0.52026,1
+2000,half,VolumeTrend,0.58908,1
+2000,half,fgr5yrLag,0.55145,1
+2000,live only,AM,0.66478,1
+2000,live only,AOP,0.5469,1
+2000,live only,Accruals,0.82432,1
+2000,live only,AgeIPO,0.41398,1
+2000,live only,AnalystRevision,0.98268,1
+2000,live only,AnalystValue,0.33939,1
+2000,live only,AnnouncementReturn,0.89438,1
+2000,live only,BM,0.78952,1
+2000,live only,BMdec,0.77551,1
+2000,live only,Beta,0.55305,0
+2000,live only,BidAskSpread,0.56428,0
+2000,live only,BookLeverage,0.49449,0
+2000,live only,CF,0.55347,0
+2000,live only,ChInvIA,0.70991,1
+2000,live only,DebtIssuance,0.7132,1
+2000,live only,DivInit,0.65095,1
+2000,live only,DivOmit,0.73265,0
+2000,live only,DivYieldST,0.87955,1
+2000,live only,DolVol,0.59834,1
+2000,live only,EP,0.56799,1
+2000,live only,EarningsSurprise,0.88113,1
+2000,live only,ExchSwitch,0.65383,0
+2000,live only,FirmAge,0.33289,0
+2000,live only,GrSaleToGrInv,0.75774,1
+2000,live only,GrSaleToGrOverhead,0.21098,0
+2000,live only,IndIPO,0.65084,1
+2000,live only,IndMom,0.71449,1
+2000,live only,LRreversal,0.73697,1
+2000,live only,Leverage,0.61717,1
+2000,live only,MRreversal,0.68683,1
+2000,live only,MeanRankRevGrowth,0.60921,0
+2000,live only,Mom12m,0.76193,1
+2000,live only,Mom6m,0.72763,1
+2000,live only,OScore,0.45292,0
+2000,live only,PredictedFE,0.61769,1
+2000,live only,Price,0.56275,0
+2000,live only,REV6,0.77801,1
+2000,live only,RoE,0.34495,1
+2000,live only,SP,0.58663,1
+2000,live only,STreversal,0.84617,0
+2000,live only,ShareRepurchase,0.47239,1
+2000,live only,ShareVol,0.51984,0
+2000,live only,Size,0.61144,1
+2000,live only,Spinoff,0.65552,0
+2000,live only,VarCF,0.39878,1
+2000,live only,VolMkt,0.46671,1
+2000,live only,VolumeTrend,0.73002,1
+2000,live only,fgr5yrLag,0.58956,1
+2000,drift,AM,0.18385,1
+2000,drift,AOP,0.1546,1
+2000,drift,Accruals,0.86687,1
+2000,drift,AgeIPO,0.046712,1
+2000,drift,AnalystRevision,0.95199,1
+2000,drift,AnalystValue,0.080859,1
+2000,drift,AnnouncementReturn,0.94831,1
+2000,drift,BM,0.62005,1
+2000,drift,BMdec,0.32368,1
+2000,drift,Beta,0.84217,0
+2000,drift,BidAskSpread,0.75608,0
+2000,drift,BookLeverage,0.95213,0
+2000,drift,CF,0.25625,0
+2000,drift,ChInvIA,0.85499,1
+2000,drift,DebtIssuance,0.97244,1
+2000,drift,DivInit,0.28922,1
+2000,drift,DivOmit,0.89532,0
+2000,drift,DivYieldST,0.69902,1
+2000,drift,DolVol,0.58614,1
+2000,drift,EP,0.34083,1
+2000,drift,EarningsSurprise,0.82348,1
+2000,drift,ExchSwitch,0.84208,0
+2000,drift,FirmAge,0.49841,0
+2000,drift,GrSaleToGrInv,0.91535,1
+2000,drift,GrSaleToGrOverhead,0.21858,0
+2000,drift,IndIPO,0.20348,1
+2000,drift,IndMom,0.95804,1
+2000,drift,LRreversal,0.85253,1
+2000,drift,Leverage,0.12934,1
+2000,drift,MRreversal,0.83308,1
+2000,drift,MeanRankRevGrowth,0.47447,0
+2000,drift,Mom12m,0.67174,1
+2000,drift,Mom6m,0.58754,1
+2000,drift,OScore,0.27514,0
+2000,drift,PredictedFE,0.12262,1
+2000,drift,Price,0.73635,0
+2000,drift,REV6,0.56316,1
+2000,drift,RoE,0.14909,1
+2000,drift,SP,0.24126,1
+2000,drift,STreversal,0.89845,0
+2000,drift,ShareRepurchase,0.098227,1
+2000,drift,ShareVol,0.58535,0
+2000,drift,Size,0.73956,1
+2000,drift,Spinoff,0.8173,0
+2000,drift,VarCF,0.22567,1
+2000,drift,VolMkt,0.23343,1
+2000,drift,VolumeTrend,0.57986,1
+2000,drift,fgr5yrLag,0.095048,1
+2000,both,AM,0.46533,1
+2000,both,AOP,0.33648,1
+2000,both,Accruals,0.81293,1
+2000,both,AgeIPO,0.16255,1
+2000,both,AnalystRevision,0.93496,1
+2000,both,AnalystValue,0.29048,1
+2000,both,AnnouncementReturn,0.93639,1
+2000,both,BM,0.72204,1
+2000,both,BMdec,0.57345,1
+2000,both,Beta,0.76056,0
+2000,both,BidAskSpread,0.76749,0
+2000,both,BookLeverage,0.82822,0
+2000,both,CF,0.38745,0
+2000,both,ChInvIA,0.879,1
+2000,both,DebtIssuance,0.91864,1
+2000,both,DivInit,0.35312,1
+2000,both,DivOmit,0.80114,0
+2000,both,DivYieldST,0.7425,1
+2000,both,DolVol,0.71931,1
+2000,both,EP,0.52171,1
+2000,both,EarningsSurprise,0.86541,1
+2000,both,ExchSwitch,0.83946,0
+2000,both,FirmAge,0.49204,0
+2000,both,GrSaleToGrInv,0.8293,1
+2000,both,GrSaleToGrOverhead,0.25233,0
+2000,both,IndIPO,0.41871,1
+2000,both,IndMom,0.79504,1
+2000,both,LRreversal,0.81636,1
+2000,both,Leverage,0.39983,1
+2000,both,MRreversal,0.80539,1
+2000,both,MeanRankRevGrowth,0.65914,0
+2000,both,Mom12m,0.46732,1
+2000,both,Mom6m,0.40709,1
+2000,both,OScore,0.36528,0
+2000,both,PredictedFE,0.27214,1
+2000,both,Price,0.74519,0
+2000,both,REV6,0.59843,1
+2000,both,RoE,0.21316,1
+2000,both,SP,0.54639,1
+2000,both,STreversal,0.93052,0
+2000,both,ShareRepurchase,0.17909,1
+2000,both,ShareVol,0.6509,0
+2000,both,Size,0.75446,1
+2000,both,Spinoff,0.76773,0
+2000,both,VarCF,0.17757,1
+2000,both,VolMkt,0.34449,1
+2000,both,VolumeTrend,0.67987,1
+2000,both,fgr5yrLag,0.27223,1
+2001,par,AM,0.72182,1
+2001,par,AOP,0.51664,1
+2001,par,Accruals,0.81582,0
+2001,par,AgeIPO,0.59399,1
+2001,par,AnalystRevision,0.98899,1
+2001,par,AnalystValue,0.57708,1
+2001,par,AnnouncementReturn,0.99,1
+2001,par,BM,0.78041,1
+2001,par,BMdec,0.78182,1
+2001,par,Beta,0.56387,1
+2001,par,BidAskSpread,0.59321,1
+2001,par,BookLeverage,0.51355,1
+2001,par,CF,0.61604,1
+2001,par,ChInvIA,0.82723,1
+2001,par,Coskewness,0.49908,0
+2001,par,DebtIssuance,0.7832,1
+2001,par,DivInit,0.65407,0
+2001,par,DivOmit,0.65302,0
+2001,par,DivYieldST,0.87114,1
+2001,par,DolVol,0.67857,1
+2001,par,EP,0.63942,1
+2001,par,EarningsSurprise,0.95523,0
+2001,par,ExchSwitch,0.68891,1
+2001,par,FirmAge,0.38553,1
+2001,par,GrSaleToGrInv,0.80913,0
+2001,par,GrSaleToGrOverhead,0.5021,0
+2001,par,IndIPO,0.66545,0
+2001,par,IndMom,0.66707,1
+2001,par,LRreversal,0.67737,1
+2001,par,Leverage,0.67847,1
+2001,par,MRreversal,0.65668,1
+2001,par,MeanRankRevGrowth,0.68767,0
+2001,par,Mom12m,0.69534,0
+2001,par,Mom6m,0.61711,0
+2001,par,MomVol,0.68153,0
+2001,par,OScore,0.61269,1
+2001,par,PS,0.60183,1
+2001,par,PredictedFE,0.54688,1
+2001,par,Price,0.57987,1
+2001,par,REV6,0.94307,0
+2001,par,RoE,0.57383,1
+2001,par,SP,0.76551,1
+2001,par,STreversal,0.94857,1
+2001,par,ShareRepurchase,0.49381,1
+2001,par,ShareVol,0.67672,0
+2001,par,Size,0.65448,1
+2001,par,Spinoff,0.61523,0
+2001,par,VarCF,0.3031,0
+2001,par,VolMkt,0.57605,1
+2001,par,VolumeTrend,0.68994,1
+2001,par,fgr5yrLag,0.56298,0
+2001,priced,AM,0.72182,1
+2001,priced,AOP,0.51664,1
+2001,priced,Accruals,0.81582,0
+2001,priced,AgeIPO,0.59399,1
+2001,priced,AnalystRevision,0.98899,1
+2001,priced,AnalystValue,0.57708,1
+2001,priced,AnnouncementReturn,0.99,1
+2001,priced,BM,0.78041,1
+2001,priced,BMdec,0.78182,1
+2001,priced,Beta,0.56387,1
+2001,priced,BidAskSpread,0.59321,1
+2001,priced,BookLeverage,0.51355,1
+2001,priced,CF,0.61604,1
+2001,priced,ChInvIA,0.82723,1
+2001,priced,Coskewness,0.49908,0
+2001,priced,DebtIssuance,0.7832,1
+2001,priced,DivInit,0.65407,0
+2001,priced,DivOmit,0.65302,0
+2001,priced,DivYieldST,0.87114,1
+2001,priced,DolVol,0.67857,1
+2001,priced,EP,0.63942,1
+2001,priced,EarningsSurprise,0.95523,0
+2001,priced,ExchSwitch,0.68891,1
+2001,priced,FirmAge,0.38553,1
+2001,priced,GrSaleToGrInv,0.80913,0
+2001,priced,GrSaleToGrOverhead,0.5021,0
+2001,priced,IndIPO,0.66545,0
+2001,priced,IndMom,0.66707,1
+2001,priced,LRreversal,0.67737,1
+2001,priced,Leverage,0.67847,1
+2001,priced,MRreversal,0.65668,1
+2001,priced,MeanRankRevGrowth,0.68767,0
+2001,priced,Mom12m,0.69534,0
+2001,priced,Mom6m,0.61711,0
+2001,priced,MomVol,0.68153,0
+2001,priced,OScore,0.61269,1
+2001,priced,PS,0.60183,1
+2001,priced,PredictedFE,0.54688,1
+2001,priced,Price,0.57987,1
+2001,priced,REV6,0.94307,0
+2001,priced,RoE,0.57383,1
+2001,priced,SP,0.76551,1
+2001,priced,STreversal,0.94857,1
+2001,priced,ShareRepurchase,0.49381,1
+2001,priced,ShareVol,0.67672,0
+2001,priced,Size,0.65448,1
+2001,priced,Spinoff,0.61523,0
+2001,priced,VarCF,0.3031,0
+2001,priced,VolMkt,0.57605,1
+2001,priced,VolumeTrend,0.68994,1
+2001,priced,fgr5yrLag,0.56298,0
+2001,half,AM,0.62471,1
+2001,half,AOP,0.50351,1
+2001,half,Accruals,0.67529,0
+2001,half,AgeIPO,0.53658,1
+2001,half,AnalystRevision,0.93086,1
+2001,half,AnalystValue,0.55044,1
+2001,half,AnnouncementReturn,0.89109,1
+2001,half,BM,0.66382,1
+2001,half,BMdec,0.65034,1
+2001,half,Beta,0.53448,1
+2001,half,BidAskSpread,0.54513,1
+2001,half,BookLeverage,0.50204,1
+2001,half,CF,0.56826,1
+2001,half,ChInvIA,0.67702,1
+2001,half,Coskewness,0.50046,0
+2001,half,DebtIssuance,0.64834,1
+2001,half,DivInit,0.57987,0
+2001,half,DivOmit,0.58041,0
+2001,half,DivYieldST,0.7301,1
+2001,half,DolVol,0.59181,1
+2001,half,EP,0.5857,1
+2001,half,EarningsSurprise,0.85636,0
+2001,half,ExchSwitch,0.59705,1
+2001,half,FirmAge,0.43317,1
+2001,half,GrSaleToGrInv,0.66824,0
+2001,half,GrSaleToGrOverhead,0.51901,0
+2001,half,IndIPO,0.57166,0
+2001,half,IndMom,0.58186,1
+2001,half,LRreversal,0.59517,1
+2001,half,Leverage,0.60161,1
+2001,half,MRreversal,0.57555,1
+2001,half,MeanRankRevGrowth,0.61558,0
+2001,half,Mom12m,0.61262,0
+2001,half,Mom6m,0.55912,0
+2001,half,MomVol,0.59596,0
+2001,half,OScore,0.5618,1
+2001,half,PS,0.55961,1
+2001,half,PredictedFE,0.53597,1
+2001,half,Price,0.53324,1
+2001,half,REV6,0.80051,0
+2001,half,RoE,0.53925,1
+2001,half,SP,0.6452,1
+2001,half,STreversal,0.79494,1
+2001,half,ShareRepurchase,0.49295,1
+2001,half,ShareVol,0.58994,0
+2001,half,Size,0.58952,1
+2001,half,Spinoff,0.56054,0
+2001,half,VarCF,0.40911,0
+2001,half,VolMkt,0.53483,1
+2001,half,VolumeTrend,0.59183,1
+2001,half,fgr5yrLag,0.54247,0
+2001,live only,AM,0.69336,1
+2001,live only,AOP,0.55138,1
+2001,live only,Accruals,0.76043,0
+2001,live only,AgeIPO,0.59166,1
+2001,live only,AnalystRevision,0.97951,1
+2001,live only,AnalystValue,0.39657,1
+2001,live only,AnnouncementReturn,0.91695,1
+2001,live only,BM,0.79311,1
+2001,live only,BMdec,0.82065,1
+2001,live only,Beta,0.53269,1
+2001,live only,BidAskSpread,0.52314,1
+2001,live only,BookLeverage,0.43271,1
+2001,live only,CF,0.50838,1
+2001,live only,ChInvIA,0.65604,1
+2001,live only,Coskewness,0.52774,0
+2001,live only,DebtIssuance,0.7026,1
+2001,live only,DivInit,0.72364,0
+2001,live only,DivOmit,0.58089,0
+2001,live only,DivYieldST,0.86196,1
+2001,live only,DolVol,0.63324,1
+2001,live only,EP,0.57691,1
+2001,live only,EarningsSurprise,0.88017,0
+2001,live only,ExchSwitch,0.6529,1
+2001,live only,FirmAge,0.3006,1
+2001,live only,GrSaleToGrInv,0.73188,0
+2001,live only,GrSaleToGrOverhead,0.18129,0
+2001,live only,IndIPO,0.74544,0
+2001,live only,IndMom,0.75404,1
+2001,live only,LRreversal,0.72253,1
+2001,live only,Leverage,0.64776,1
+2001,live only,MRreversal,0.71624,1
+2001,live only,MeanRankRevGrowth,0.49545,0
+2001,live only,Mom12m,0.78819,0
+2001,live only,Mom6m,0.76626,0
+2001,live only,MomVol,0.78218,0
+2001,live only,OScore,0.38277,1
+2001,live only,PS,0.48601,1
+2001,live only,PredictedFE,0.61281,1
+2001,live only,Price,0.52265,1
+2001,live only,REV6,0.86202,0
+2001,live only,RoE,0.41425,1
+2001,live only,SP,0.6263,1
+2001,live only,STreversal,0.73426,1
+2001,live only,ShareRepurchase,0.53819,1
+2001,live only,ShareVol,0.53733,0
+2001,live only,Size,0.59466,1
+2001,live only,Spinoff,0.59147,0
+2001,live only,VarCF,0.46701,0
+2001,live only,VolMkt,0.54414,1
+2001,live only,VolumeTrend,0.77339,1
+2001,live only,fgr5yrLag,0.61265,0
+2001,drift,AM,0.66849,1
+2001,drift,AOP,0.59822,1
+2001,drift,Accruals,0.82749,0
+2001,drift,AgeIPO,0.66159,1
+2001,drift,AnalystRevision,0.98112,1
+2001,drift,AnalystValue,0.49563,1
+2001,drift,AnnouncementReturn,0.99,1
+2001,drift,BM,0.7465,1
+2001,drift,BMdec,0.79803,1
+2001,drift,Beta,0.45182,1
+2001,drift,BidAskSpread,0.43014,1
+2001,drift,BookLeverage,0.47078,1
+2001,drift,CF,0.59837,1
+2001,drift,ChInvIA,0.69865,1
+2001,drift,Coskewness,0.35855,0
+2001,drift,DebtIssuance,0.82289,1
+2001,drift,DivInit,0.77313,0
+2001,drift,DivOmit,0.52321,0
+2001,drift,DivYieldST,0.83117,1
+2001,drift,DolVol,0.58585,1
+2001,drift,EP,0.57662,1
+2001,drift,EarningsSurprise,0.89521,0
+2001,drift,ExchSwitch,0.67572,1
+2001,drift,FirmAge,0.27507,1
+2001,drift,GrSaleToGrInv,0.81833,0
+2001,drift,GrSaleToGrOverhead,0.3623,0
+2001,drift,IndIPO,0.75578,0
+2001,drift,IndMom,0.81321,1
+2001,drift,LRreversal,0.65476,1
+2001,drift,Leverage,0.62412,1
+2001,drift,MRreversal,0.6865,1
+2001,drift,MeanRankRevGrowth,0.49769,0
+2001,drift,Mom12m,0.84301,0
+2001,drift,Mom6m,0.84259,0
+2001,drift,MomVol,0.83795,0
+2001,drift,OScore,0.54988,1
+2001,drift,PS,0.61129,1
+2001,drift,PredictedFE,0.63713,1
+2001,drift,Price,0.40776,1
+2001,drift,REV6,0.9207,0
+2001,drift,RoE,0.54768,1
+2001,drift,SP,0.64492,1
+2001,drift,STreversal,0.7027,1
+2001,drift,ShareRepurchase,0.58589,1
+2001,drift,ShareVol,0.64224,0
+2001,drift,Size,0.53023,1
+2001,drift,Spinoff,0.55742,0
+2001,drift,VarCF,0.52861,0
+2001,drift,VolMkt,0.64504,1
+2001,drift,VolumeTrend,0.75015,1
+2001,drift,fgr5yrLag,0.61138,0
+2001,both,AM,0.67529,1
+2001,both,AOP,0.5936,1
+2001,both,Accruals,0.82944,0
+2001,both,AgeIPO,0.66239,1
+2001,both,AnalystRevision,0.98125,1
+2001,both,AnalystValue,0.50567,1
+2001,both,AnnouncementReturn,0.99,1
+2001,both,BM,0.74685,1
+2001,both,BMdec,0.804,1
+2001,both,Beta,0.44761,1
+2001,both,BidAskSpread,0.43837,1
+2001,both,BookLeverage,0.47243,1
+2001,both,CF,0.59961,1
+2001,both,ChInvIA,0.71819,1
+2001,both,Coskewness,0.36318,0
+2001,both,DebtIssuance,0.82278,1
+2001,both,DivInit,0.75772,0
+2001,both,DivOmit,0.53276,0
+2001,both,DivYieldST,0.83784,1
+2001,both,DolVol,0.59967,1
+2001,both,EP,0.5766,1
+2001,both,EarningsSurprise,0.88956,0
+2001,both,ExchSwitch,0.67769,1
+2001,both,FirmAge,0.28732,1
+2001,both,GrSaleToGrInv,0.82401,0
+2001,both,GrSaleToGrOverhead,0.34103,0
+2001,both,IndIPO,0.76575,0
+2001,both,IndMom,0.82319,1
+2001,both,LRreversal,0.66657,1
+2001,both,Leverage,0.62803,1
+2001,both,MRreversal,0.69821,1
+2001,both,MeanRankRevGrowth,0.47844,0
+2001,both,Mom12m,0.83201,0
+2001,both,Mom6m,0.83291,0
+2001,both,MomVol,0.82804,0
+2001,both,OScore,0.55584,1
+2001,both,PS,0.56268,1
+2001,both,PredictedFE,0.62644,1
+2001,both,Price,0.4058,1
+2001,both,REV6,0.9139,0
+2001,both,RoE,0.55442,1
+2001,both,SP,0.65982,1
+2001,both,STreversal,0.7426,1
+2001,both,ShareRepurchase,0.57301,1
+2001,both,ShareVol,0.63451,0
+2001,both,Size,0.52734,1
+2001,both,Spinoff,0.56199,0
+2001,both,VarCF,0.51301,0
+2001,both,VolMkt,0.63817,1
+2001,both,VolumeTrend,0.7653,1
+2001,both,fgr5yrLag,0.60024,0
+2002,par,AM,0.69983,1
+2002,par,AOP,0.54418,1
+2002,par,AbnormalAccruals,0.80272,0
+2002,par,Accruals,0.80669,0
+2002,par,AdExp,0.61673,1
+2002,par,AgeIPO,0.56366,1
+2002,par,AnalystRevision,0.9804,1
+2002,par,AnalystValue,0.49796,1
+2002,par,AnnouncementReturn,0.95475,1
+2002,par,BM,0.76843,1
+2002,par,BMdec,0.7475,1
+2002,par,Beta,0.58006,0
+2002,par,BidAskSpread,0.58859,0
+2002,par,BookLeverage,0.54749,0
+2002,par,CF,0.64471,1
+2002,par,ChInvIA,0.8097,1
+2002,par,ConsRecomm,0.51304,0
+2002,par,Coskewness,0.49644,0
+2002,par,CredRatDG,0.67513,1
+2002,par,DebtIssuance,0.81736,1
+2002,par,DivInit,0.65439,1
+2002,par,DivOmit,0.6416,0
+2002,par,DivYieldST,0.87211,1
+2002,par,DolVol,0.68753,1
+2002,par,DownRecomm,0.77772,1
+2002,par,EP,0.63833,1
+2002,par,EarningsSurprise,0.9453,1
+2002,par,ExchSwitch,0.7083,1
+2002,par,FirmAge,0.39198,0
+2002,par,GrSaleToGrInv,0.79689,1
+2002,par,GrSaleToGrOverhead,0.51857,0
+2002,par,IndIPO,0.49449,1
+2002,par,IndMom,0.66889,1
+2002,par,LRreversal,0.69354,1
+2002,par,Leverage,0.65078,1
+2002,par,MRreversal,0.67353,1
+2002,par,MeanRankRevGrowth,0.67634,1
+2002,par,Mom12m,0.67999,1
+2002,par,Mom6m,0.61636,1
+2002,par,MomVol,0.67607,1
+2002,par,OScore,0.65811,1
+2002,par,PS,0.56329,1
+2002,par,PredictedFE,0.55438,1
+2002,par,Price,0.56328,0
+2002,par,RD,0.77011,0
+2002,par,REV6,0.88549,0
+2002,par,RoE,0.56291,1
+2002,par,SP,0.72892,1
+2002,par,STreversal,0.93529,1
+2002,par,ShareRepurchase,0.4467,1
+2002,par,ShareVol,0.6595,1
+2002,par,ShortInterest,0.81612,1
+2002,par,Size,0.67196,1
+2002,par,Spinoff,0.60575,0
+2002,par,UpRecomm,0.9707,1
+2002,par,VarCF,0.31472,0
+2002,par,VolMkt,0.55163,1
+2002,par,VolSD,0.62774,1
+2002,par,VolumeTrend,0.70082,1
+2002,par,fgr5yrLag,0.48846,1
+2002,par,sfe,0.64924,1
+2002,par,std_turn,0.68939,1
+2002,priced,AM,0.70858,1
+2002,priced,AOP,0.5516,1
+2002,priced,AbnormalAccruals,0.80261,0
+2002,priced,Accruals,0.8047,0
+2002,priced,AdExp,0.62993,1
+2002,priced,AgeIPO,0.5639,1
+2002,priced,AnalystRevision,0.97981,1
+2002,priced,AnalystValue,0.50442,1
+2002,priced,AnnouncementReturn,0.9526,1
+2002,priced,BM,0.77495,1
+2002,priced,BMdec,0.75533,1
+2002,priced,Beta,0.58206,0
+2002,priced,BidAskSpread,0.59858,0
+2002,priced,BookLeverage,0.54391,0
+2002,priced,CF,0.64771,1
+2002,priced,ChInvIA,0.81346,1
+2002,priced,ConsRecomm,0.51062,0
+2002,priced,Coskewness,0.49449,0
+2002,priced,CredRatDG,0.66966,1
+2002,priced,DebtIssuance,0.81587,1
+2002,priced,DivInit,0.65219,1
+2002,priced,DivOmit,0.63897,0
+2002,priced,DivYieldST,0.8754,1
+2002,priced,DolVol,0.70077,1
+2002,priced,DownRecomm,0.77206,1
+2002,priced,EP,0.64591,1
+2002,priced,EarningsSurprise,0.94363,1
+2002,priced,ExchSwitch,0.71238,1
+2002,priced,FirmAge,0.39092,0
+2002,priced,GrSaleToGrInv,0.79375,1
+2002,priced,GrSaleToGrOverhead,0.51154,0
+2002,priced,IndIPO,0.50038,1
+2002,priced,IndMom,0.66174,1
+2002,priced,LRreversal,0.70266,1
+2002,priced,Leverage,0.65845,1
+2002,priced,MRreversal,0.68186,1
+2002,priced,MeanRankRevGrowth,0.68065,1
+2002,priced,Mom12m,0.66711,1
+2002,priced,Mom6m,0.60421,1
+2002,priced,MomVol,0.66464,1
+2002,priced,OScore,0.66168,1
+2002,priced,PS,0.55677,1
+2002,priced,PredictedFE,0.55901,1
+2002,priced,Price,0.57294,0
+2002,priced,RD,0.77024,0
+2002,priced,REV6,0.88089,0
+2002,priced,RoE,0.56215,1
+2002,priced,SP,0.73872,1
+2002,priced,STreversal,0.93751,1
+2002,priced,ShareRepurchase,0.44545,1
+2002,priced,ShareVol,0.66463,1
+2002,priced,ShortInterest,0.82309,1
+2002,priced,Size,0.68118,1
+2002,priced,Spinoff,0.60553,0
+2002,priced,UpRecomm,0.97003,1
+2002,priced,VarCF,0.30767,0
+2002,priced,VolMkt,0.55412,1
+2002,priced,VolSD,0.63304,1
+2002,priced,VolumeTrend,0.71014,1
+2002,priced,fgr5yrLag,0.49286,1
+2002,priced,sfe,0.65337,1
+2002,priced,std_turn,0.68904,1
+2002,half,AM,0.60913,1
+2002,half,AOP,0.51628,1
+2002,half,AbnormalAccruals,0.65739,0
+2002,half,Accruals,0.67232,0
+2002,half,AdExp,0.54769,1
+2002,half,AgeIPO,0.51956,1
+2002,half,AnalystRevision,0.91116,1
+2002,half,AnalystValue,0.50117,1
+2002,half,AnnouncementReturn,0.79691,1
+2002,half,BM,0.65182,1
+2002,half,BMdec,0.63038,1
+2002,half,Beta,0.54822,0
+2002,half,BidAskSpread,0.54068,0
+2002,half,BookLeverage,0.52257,0
+2002,half,CF,0.58426,1
+2002,half,ChInvIA,0.66637,1
+2002,half,ConsRecomm,0.52729,0
+2002,half,Coskewness,0.50084,0
+2002,half,CredRatDG,0.59191,1
+2002,half,DebtIssuance,0.67339,1
+2002,half,DivInit,0.58248,1
+2002,half,DivOmit,0.57785,0
+2002,half,DivYieldST,0.72324,1
+2002,half,DolVol,0.59069,1
+2002,half,DownRecomm,0.67615,1
+2002,half,EP,0.57114,1
+2002,half,EarningsSurprise,0.84927,1
+2002,half,ExchSwitch,0.60371,1
+2002,half,FirmAge,0.43516,0
+2002,half,GrSaleToGrInv,0.66608,1
+2002,half,GrSaleToGrOverhead,0.5251,0
+2002,half,IndIPO,0.48036,1
+2002,half,IndMom,0.58692,1
+2002,half,LRreversal,0.60526,1
+2002,half,Leverage,0.58273,1
+2002,half,MRreversal,0.58723,1
+2002,half,MeanRankRevGrowth,0.61127,1
+2002,half,Mom12m,0.60588,1
+2002,half,Mom6m,0.56324,1
+2002,half,MomVol,0.59986,1
+2002,half,OScore,0.57706,1
+2002,half,PS,0.53634,1
+2002,half,PredictedFE,0.53458,1
+2002,half,Price,0.51841,0
+2002,half,RD,0.63873,0
+2002,half,REV6,0.75065,0
+2002,half,RoE,0.52199,1
+2002,half,SP,0.61914,1
+2002,half,STreversal,0.77245,1
+2002,half,ShareRepurchase,0.46721,1
+2002,half,ShareVol,0.58159,1
+2002,half,ShortInterest,0.66162,1
+2002,half,Size,0.60177,1
+2002,half,Spinoff,0.56002,0
+2002,half,UpRecomm,0.82891,1
+2002,half,VarCF,0.40894,0
+2002,half,VolMkt,0.5166,1
+2002,half,VolSD,0.564,1
+2002,half,VolumeTrend,0.59868,1
+2002,half,fgr5yrLag,0.50505,1
+2002,half,sfe,0.58492,1
+2002,half,std_turn,0.59795,1
+2002,live only,AM,0.69562,1
+2002,live only,AOP,0.51883,1
+2002,live only,AbnormalAccruals,0.72933,0
+2002,live only,Accruals,0.70213,0
+2002,live only,AdExp,0.49968,1
+2002,live only,AgeIPO,0.63903,1
+2002,live only,AnalystRevision,0.98264,1
+2002,live only,AnalystValue,0.62396,1
+2002,live only,AnnouncementReturn,0.95526,1
+2002,live only,BM,0.80404,1
+2002,live only,BMdec,0.75626,1
+2002,live only,Beta,0.52004,0
+2002,live only,BidAskSpread,0.54633,0
+2002,live only,BookLeverage,0.53386,0
+2002,live only,CF,0.51816,1
+2002,live only,ChInvIA,0.72423,1
+2002,live only,ConsRecomm,0.29555,0
+2002,live only,Coskewness,0.3414,0
+2002,live only,CredRatDG,0.35516,1
+2002,live only,DebtIssuance,0.82462,1
+2002,live only,DivInit,0.67577,1
+2002,live only,DivOmit,0.52203,0
+2002,live only,DivYieldST,0.91282,1
+2002,live only,DolVol,0.7129,1
+2002,live only,DownRecomm,0.34933,1
+2002,live only,EP,0.60959,1
+2002,live only,EarningsSurprise,0.86614,1
+2002,live only,ExchSwitch,0.70133,1
+2002,live only,FirmAge,0.3438,0
+2002,live only,GrSaleToGrInv,0.74004,1
+2002,live only,GrSaleToGrOverhead,0.1432,0
+2002,live only,IndIPO,0.71326,1
+2002,live only,IndMom,0.86787,1
+2002,live only,LRreversal,0.75005,1
+2002,live only,Leverage,0.61717,1
+2002,live only,MRreversal,0.72961,1
+2002,live only,MeanRankRevGrowth,0.33449,1
+2002,live only,Mom12m,0.72044,1
+2002,live only,Mom6m,0.70126,1
+2002,live only,MomVol,0.64853,1
+2002,live only,OScore,0.56615,1
+2002,live only,PS,0.55269,1
+2002,live only,PredictedFE,0.5388,1
+2002,live only,Price,0.57012,0
+2002,live only,RD,0.59531,0
+2002,live only,REV6,0.76197,0
+2002,live only,RoE,0.6407,1
+2002,live only,SP,0.64381,1
+2002,live only,STreversal,0.89452,1
+2002,live only,ShareRepurchase,0.54028,1
+2002,live only,ShareVol,0.3893,1
+2002,live only,ShortInterest,0.52834,1
+2002,live only,Size,0.59875,1
+2002,live only,Spinoff,0.53602,0
+2002,live only,UpRecomm,0.35076,1
+2002,live only,VarCF,0.4844,0
+2002,live only,VolMkt,0.56319,1
+2002,live only,VolSD,0.48744,1
+2002,live only,VolumeTrend,0.80281,1
+2002,live only,fgr5yrLag,0.49326,1
+2002,live only,sfe,0.58955,1
+2002,live only,std_turn,0.73865,1
+2002,drift,AM,0.70052,1
+2002,drift,AOP,0.57172,1
+2002,drift,AbnormalAccruals,0.77519,0
+2002,drift,Accruals,0.70931,0
+2002,drift,AdExp,0.64997,1
+2002,drift,AgeIPO,0.50002,1
+2002,drift,AnalystRevision,0.9337,1
+2002,drift,AnalystValue,0.55126,1
+2002,drift,AnnouncementReturn,0.85597,1
+2002,drift,BM,0.79654,1
+2002,drift,BMdec,0.77425,1
+2002,drift,Beta,0.67602,0
+2002,drift,BidAskSpread,0.67194,0
+2002,drift,BookLeverage,0.54133,0
+2002,drift,CF,0.61665,1
+2002,drift,ChInvIA,0.75948,1
+2002,drift,ConsRecomm,0.7118,0
+2002,drift,Coskewness,0.36081,0
+2002,drift,CredRatDG,0.66322,1
+2002,drift,DebtIssuance,0.83282,1
+2002,drift,DivInit,0.60908,1
+2002,drift,DivOmit,0.60079,0
+2002,drift,DivYieldST,0.90294,1
+2002,drift,DolVol,0.69012,1
+2002,drift,DownRecomm,0.91056,1
+2002,drift,EP,0.69168,1
+2002,drift,EarningsSurprise,0.7763,1
+2002,drift,ExchSwitch,0.77094,1
+2002,drift,FirmAge,0.37354,0
+2002,drift,GrSaleToGrInv,0.77042,1
+2002,drift,GrSaleToGrOverhead,0.31037,0
+2002,drift,IndIPO,0.56187,1
+2002,drift,IndMom,0.80414,1
+2002,drift,LRreversal,0.81932,1
+2002,drift,Leverage,0.63966,1
+2002,drift,MRreversal,0.83427,1
+2002,drift,MeanRankRevGrowth,0.52962,1
+2002,drift,Mom12m,0.63712,1
+2002,drift,Mom6m,0.62002,1
+2002,drift,MomVol,0.68324,1
+2002,drift,OScore,0.55685,1
+2002,drift,PS,0.48364,1
+2002,drift,PredictedFE,0.5189,1
+2002,drift,Price,0.63627,0
+2002,drift,RD,0.81459,0
+2002,drift,REV6,0.68493,0
+2002,drift,RoE,0.45219,1
+2002,drift,SP,0.7128,1
+2002,drift,STreversal,0.89343,1
+2002,drift,ShareRepurchase,0.38044,1
+2002,drift,ShareVol,0.62063,1
+2002,drift,ShortInterest,0.80894,1
+2002,drift,Size,0.74944,1
+2002,drift,Spinoff,0.66952,0
+2002,drift,UpRecomm,0.94457,1
+2002,drift,VarCF,0.30647,0
+2002,drift,VolMkt,0.45531,1
+2002,drift,VolSD,0.58753,1
+2002,drift,VolumeTrend,0.76681,1
+2002,drift,fgr5yrLag,0.48023,1
+2002,drift,sfe,0.53093,1
+2002,drift,std_turn,0.63455,1
+2002,both,AM,0.70054,1
+2002,both,AOP,0.58024,1
+2002,both,AbnormalAccruals,0.78723,0
+2002,both,Accruals,0.69783,0
+2002,both,AdExp,0.73091,1
+2002,both,AgeIPO,0.51673,1
+2002,both,AnalystRevision,0.93925,1
+2002,both,AnalystValue,0.57636,1
+2002,both,AnnouncementReturn,0.84475,1
+2002,both,BM,0.79602,1
+2002,both,BMdec,0.7689,1
+2002,both,Beta,0.64457,0
+2002,both,BidAskSpread,0.67059,0
+2002,both,BookLeverage,0.5539,0
+2002,both,CF,0.60753,1
+2002,both,ChInvIA,0.77262,1
+2002,both,ConsRecomm,0.65189,0
+2002,both,Coskewness,0.39565,0
+2002,both,CredRatDG,0.5663,1
+2002,both,DebtIssuance,0.83521,1
+2002,both,DivInit,0.5751,1
+2002,both,DivOmit,0.58769,0
+2002,both,DivYieldST,0.90318,1
+2002,both,DolVol,0.70609,1
+2002,both,DownRecomm,0.82471,1
+2002,both,EP,0.67406,1
+2002,both,EarningsSurprise,0.77746,1
+2002,both,ExchSwitch,0.76435,1
+2002,both,FirmAge,0.40532,0
+2002,both,GrSaleToGrInv,0.73841,1
+2002,both,GrSaleToGrOverhead,0.28372,0
+2002,both,IndIPO,0.57736,1
+2002,both,IndMom,0.7804,1
+2002,both,LRreversal,0.80782,1
+2002,both,Leverage,0.63322,1
+2002,both,MRreversal,0.81831,1
+2002,both,MeanRankRevGrowth,0.49726,1
+2002,both,Mom12m,0.58764,1
+2002,both,Mom6m,0.5651,1
+2002,both,MomVol,0.61505,1
+2002,both,OScore,0.61289,1
+2002,both,PS,0.41957,1
+2002,both,PredictedFE,0.5111,1
+2002,both,Price,0.62327,0
+2002,both,RD,0.81941,0
+2002,both,REV6,0.64247,0
+2002,both,RoE,0.49793,1
+2002,both,SP,0.73102,1
+2002,both,STreversal,0.91609,1
+2002,both,ShareRepurchase,0.37693,1
+2002,both,ShareVol,0.5868,1
+2002,both,ShortInterest,0.81449,1
+2002,both,Size,0.72824,1
+2002,both,Spinoff,0.63186,0
+2002,both,UpRecomm,0.90495,1
+2002,both,VarCF,0.30058,0
+2002,both,VolMkt,0.48168,1
+2002,both,VolSD,0.59941,1
+2002,both,VolumeTrend,0.77552,1
+2002,both,fgr5yrLag,0.46531,1
+2002,both,sfe,0.56254,1
+2002,both,std_turn,0.63428,1
+2003,par,AM,0.68821,1
+2003,par,AOP,0.51001,0
+2003,par,AbnormalAccruals,0.78379,1
+2003,par,Accruals,0.80674,1
+2003,par,AdExp,0.6398,1
+2003,par,AgeIPO,0.60283,0
+2003,par,AnalystRevision,0.98175,0
+2003,par,AnalystValue,0.52871,0
+2003,par,AnnouncementReturn,0.97418,1
+2003,par,BM,0.77421,1
+2003,par,BMdec,0.75618,1
+2003,par,Beta,0.55781,1
+2003,par,BidAskSpread,0.59721,1
+2003,par,BookLeverage,0.5401,1
+2003,par,CF,0.6187,0
+2003,par,ChInv,0.86629,1
+2003,par,ChInvIA,0.8198,1
+2003,par,ConsRecomm,0.64459,1
+2003,par,Coskewness,0.49206,1
+2003,par,CredRatDG,0.69551,1
+2003,par,DebtIssuance,0.84638,1
+2003,par,DelBreadth,0.57833,1
+2003,par,DivInit,0.65805,0
+2003,par,DivOmit,0.63774,1
+2003,par,DivYieldST,0.8756,1
+2003,par,DolVol,0.67972,1
+2003,par,DownRecomm,0.88405,1
+2003,par,EP,0.64143,1
+2003,par,EarningsSurprise,0.94467,1
+2003,par,ExchSwitch,0.71971,1
+2003,par,FirmAge,0.40776,1
+2003,par,ForecastDispersion,0.60512,0
+2003,par,GrSaleToGrInv,0.80205,1
+2003,par,GrSaleToGrOverhead,0.49359,0
+2003,par,Illiquidity,0.63486,1
+2003,par,IndIPO,0.50189,0
+2003,par,IndMom,0.66312,1
+2003,par,LRreversal,0.686,1
+2003,par,Leverage,0.64234,0
+2003,par,MRreversal,0.67048,1
+2003,par,MeanRankRevGrowth,0.66402,1
+2003,par,Mom12m,0.66244,0
+2003,par,Mom6m,0.60301,1
+2003,par,MomVol,0.66528,1
+2003,par,OScore,0.62636,0
+2003,par,PS,0.58048,0
+2003,par,PredictedFE,0.59732,0
+2003,par,Price,0.60041,1
+2003,par,ProbInformedTrading,0.50504,0
+2003,par,RD,0.78223,1
+2003,par,REV6,0.89208,1
+2003,par,RoE,0.56381,0
+2003,par,SP,0.73669,1
+2003,par,STreversal,0.94016,1
+2003,par,ShareRepurchase,0.50423,0
+2003,par,ShareVol,0.6622,0
+2003,par,ShortInterest,0.77177,1
+2003,par,Size,0.65703,1
+2003,par,Spinoff,0.59175,1
+2003,par,UpRecomm,0.94213,1
+2003,par,VarCF,0.28305,0
+2003,par,VolMkt,0.58675,0
+2003,par,VolSD,0.63255,0
+2003,par,VolumeTrend,0.7035,1
+2003,par,fgr5yrLag,0.53943,0
+2003,par,sfe,0.62178,0
+2003,par,std_turn,0.68606,0
+2003,priced,AM,0.7489,1
+2003,priced,AOP,0.55741,0
+2003,priced,AbnormalAccruals,0.78734,1
+2003,priced,Accruals,0.78065,1
+2003,priced,AdExp,0.73079,1
+2003,priced,AgeIPO,0.60796,0
+2003,priced,AnalystRevision,0.97683,0
+2003,priced,AnalystValue,0.57925,0
+2003,priced,AnnouncementReturn,0.96177,1
+2003,priced,BM,0.81223,1
+2003,priced,BMdec,0.80225,1
+2003,priced,Beta,0.57763,1
+2003,priced,BidAskSpread,0.66361,1
+2003,priced,BookLeverage,0.51295,1
+2003,priced,CF,0.63806,0
+2003,priced,ChInv,0.87806,1
+2003,priced,ChInvIA,0.84294,1
+2003,priced,ConsRecomm,0.61785,1
+2003,priced,Coskewness,0.48262,1
+2003,priced,CredRatDG,0.64904,1
+2003,priced,DebtIssuance,0.8333,1
+2003,priced,DelBreadth,0.50488,1
+2003,priced,DivInit,0.64274,0
+2003,priced,DivOmit,0.61384,1
+2003,priced,DivYieldST,0.89717,1
+2003,priced,DolVol,0.76153,1
+2003,priced,DownRecomm,0.85979,1
+2003,priced,EP,0.68979,1
+2003,priced,EarningsSurprise,0.92808,1
+2003,priced,ExchSwitch,0.74003,1
+2003,priced,FirmAge,0.40916,1
+2003,priced,ForecastDispersion,0.58078,0
+2003,priced,GrSaleToGrInv,0.77408,1
+2003,priced,GrSaleToGrOverhead,0.43269,0
+2003,priced,Illiquidity,0.67389,1
+2003,priced,IndIPO,0.5381,0
+2003,priced,IndMom,0.60588,1
+2003,priced,LRreversal,0.74677,1
+2003,priced,Leverage,0.69545,0
+2003,priced,MRreversal,0.72931,1
+2003,priced,MeanRankRevGrowth,0.67086,1
+2003,priced,Mom12m,0.56098,0
+2003,priced,Mom6m,0.50683,1
+2003,priced,MomVol,0.56584,1
+2003,priced,OScore,0.66458,0
+2003,priced,PS,0.54081,0
+2003,priced,PredictedFE,0.61548,0
+2003,priced,Price,0.66342,1
+2003,priced,ProbInformedTrading,0.50889,0
+2003,priced,RD,0.78745,1
+2003,priced,REV6,0.84861,1
+2003,priced,RoE,0.57338,0
+2003,priced,SP,0.80112,1
+2003,priced,STreversal,0.95566,1
+2003,priced,ShareRepurchase,0.4946,0
+2003,priced,ShareVol,0.6844,0
+2003,priced,ShortInterest,0.81128,1
+2003,priced,Size,0.71605,1
+2003,priced,Spinoff,0.58753,1
+2003,priced,UpRecomm,0.93868,1
+2003,priced,VarCF,0.23649,0
+2003,priced,VolMkt,0.59511,0
+2003,priced,VolSD,0.65144,0
+2003,priced,VolumeTrend,0.75845,1
+2003,priced,fgr5yrLag,0.55608,0
+2003,priced,sfe,0.65625,0
+2003,priced,std_turn,0.67344,0
+2003,half,AM,0.59696,1
+2003,half,AOP,0.49948,0
+2003,half,AbnormalAccruals,0.64804,1
+2003,half,Accruals,0.67712,1
+2003,half,AdExp,0.55621,1
+2003,half,AgeIPO,0.5529,0
+2003,half,AnalystRevision,0.9174,0
+2003,half,AnalystValue,0.50849,0
+2003,half,AnnouncementReturn,0.83815,1
+2003,half,BM,0.65556,1
+2003,half,BMdec,0.63259,1
+2003,half,Beta,0.53612,1
+2003,half,BidAskSpread,0.54358,1
+2003,half,BookLeverage,0.5255,1
+2003,half,CF,0.56888,0
+2003,half,ChInv,0.70392,1
+2003,half,ChInvIA,0.66842,1
+2003,half,ConsRecomm,0.56973,1
+2003,half,Coskewness,0.50044,1
+2003,half,CredRatDG,0.60152,1
+2003,half,DebtIssuance,0.68887,1
+2003,half,DelBreadth,0.56036,1
+2003,half,DivInit,0.58516,0
+2003,half,DivOmit,0.57575,1
+2003,half,DivYieldST,0.72444,1
+2003,half,DolVol,0.58302,1
+2003,half,DownRecomm,0.75023,1
+2003,half,EP,0.5733,1
+2003,half,EarningsSurprise,0.84786,1
+2003,half,ExchSwitch,0.61205,1
+2003,half,FirmAge,0.44643,1
+2003,half,ForecastDispersion,0.56661,0
+2003,half,GrSaleToGrInv,0.67096,1
+2003,half,GrSaleToGrOverhead,0.51647,0
+2003,half,Illiquidity,0.5607,1
+2003,half,IndIPO,0.47568,0
+2003,half,IndMom,0.58202,1
+2003,half,LRreversal,0.5932,1
+2003,half,Leverage,0.57135,0
+2003,half,MRreversal,0.58083,1
+2003,half,MeanRankRevGrowth,0.60582,1
+2003,half,Mom12m,0.59657,0
+2003,half,Mom6m,0.55844,1
+2003,half,MomVol,0.592,1
+2003,half,OScore,0.55828,0
+2003,half,PS,0.53698,0
+2003,half,PredictedFE,0.55144,0
+2003,half,Price,0.53959,1
+2003,half,ProbInformedTrading,0.50412,0
+2003,half,RD,0.64639,1
+2003,half,REV6,0.76477,1
+2003,half,RoE,0.52267,0
+2003,half,SP,0.62102,1
+2003,half,STreversal,0.78029,1
+2003,half,ShareRepurchase,0.49433,0
+2003,half,ShareVol,0.58255,0
+2003,half,ShortInterest,0.63067,1
+2003,half,Size,0.58308,1
+2003,half,Spinoff,0.55032,1
+2003,half,UpRecomm,0.79885,1
+2003,half,VarCF,0.39266,0
+2003,half,VolMkt,0.53689,0
+2003,half,VolSD,0.56266,0
+2003,half,VolumeTrend,0.59509,1
+2003,half,fgr5yrLag,0.52099,0
+2003,half,sfe,0.56521,0
+2003,half,std_turn,0.59802,0
+2003,live only,AM,0.77203,1
+2003,live only,AOP,0.48283,0
+2003,live only,AbnormalAccruals,0.72733,1
+2003,live only,Accruals,0.63726,1
+2003,live only,AdExp,0.6965,1
+2003,live only,AgeIPO,0.6649,0
+2003,live only,AnalystRevision,0.98032,0
+2003,live only,AnalystValue,0.75045,0
+2003,live only,AnnouncementReturn,0.94972,1
+2003,live only,BM,0.81555,1
+2003,live only,BMdec,0.79221,1
+2003,live only,Beta,0.49748,1
+2003,live only,BidAskSpread,0.55953,1
+2003,live only,BookLeverage,0.44316,1
+2003,live only,CF,0.5756,0
+2003,live only,ChInv,0.84822,1
+2003,live only,ChInvIA,0.84745,1
+2003,live only,ConsRecomm,0.50568,1
+2003,live only,Coskewness,0.34724,1
+2003,live only,CredRatDG,0.64527,1
+2003,live only,DebtIssuance,0.89504,1
+2003,live only,DelBreadth,0.84481,1
+2003,live only,DivInit,0.68707,0
+2003,live only,DivOmit,0.51267,1
+2003,live only,DivYieldST,0.92416,1
+2003,live only,DolVol,0.68713,1
+2003,live only,DownRecomm,0.59187,1
+2003,live only,EP,0.62252,1
+2003,live only,EarningsSurprise,0.87425,1
+2003,live only,ExchSwitch,0.71955,1
+2003,live only,FirmAge,0.36095,1
+2003,live only,ForecastDispersion,0.74215,0
+2003,live only,GrSaleToGrInv,0.74179,1
+2003,live only,GrSaleToGrOverhead,0.14118,0
+2003,live only,Illiquidity,0.54409,1
+2003,live only,IndIPO,0.71468,0
+2003,live only,IndMom,0.82375,1
+2003,live only,LRreversal,0.7785,1
+2003,live only,Leverage,0.70445,0
+2003,live only,MRreversal,0.76212,1
+2003,live only,MeanRankRevGrowth,0.34166,1
+2003,live only,Mom12m,0.70409,0
+2003,live only,Mom6m,0.65039,1
+2003,live only,MomVol,0.58696,1
+2003,live only,OScore,0.66362,0
+2003,live only,PS,0.7509,0
+2003,live only,PredictedFE,0.60181,0
+2003,live only,Price,0.5642,1
+2003,live only,ProbInformedTrading,0.38852,0
+2003,live only,RD,0.64494,1
+2003,live only,REV6,0.65061,1
+2003,live only,RoE,0.69814,0
+2003,live only,SP,0.76229,1
+2003,live only,STreversal,0.90032,1
+2003,live only,ShareRepurchase,0.59065,0
+2003,live only,ShareVol,0.38923,0
+2003,live only,ShortInterest,0.72164,1
+2003,live only,Size,0.65547,1
+2003,live only,Spinoff,0.50677,1
+2003,live only,UpRecomm,0.66197,1
+2003,live only,VarCF,0.40449,0
+2003,live only,VolMkt,0.65264,0
+2003,live only,VolSD,0.6752,0
+2003,live only,VolumeTrend,0.81846,1
+2003,live only,fgr5yrLag,0.57169,0
+2003,live only,sfe,0.73257,0
+2003,live only,std_turn,0.73481,0
+2003,drift,AM,0.83908,1
+2003,drift,AOP,0.69271,0
+2003,drift,AbnormalAccruals,0.69806,1
+2003,drift,Accruals,0.72479,1
+2003,drift,AdExp,0.73836,1
+2003,drift,AgeIPO,0.73832,0
+2003,drift,AnalystRevision,0.97474,0
+2003,drift,AnalystValue,0.72379,0
+2003,drift,AnnouncementReturn,0.97839,1
+2003,drift,BM,0.84312,1
+2003,drift,BMdec,0.88121,1
+2003,drift,Beta,0.44493,1
+2003,drift,BidAskSpread,0.54612,1
+2003,drift,BookLeverage,0.35517,1
+2003,drift,CF,0.68695,0
+2003,drift,ChInv,0.88364,1
+2003,drift,ChInvIA,0.8511,1
+2003,drift,ConsRecomm,0.6704,1
+2003,drift,Coskewness,0.36342,1
+2003,drift,CredRatDG,0.6867,1
+2003,drift,DebtIssuance,0.82519,1
+2003,drift,DelBreadth,0.70378,1
+2003,drift,DivInit,0.76272,0
+2003,drift,DivOmit,0.5206,1
+2003,drift,DivYieldST,0.91986,1
+2003,drift,DolVol,0.74954,1
+2003,drift,DownRecomm,0.91749,1
+2003,drift,EP,0.73334,1
+2003,drift,EarningsSurprise,0.90031,1
+2003,drift,ExchSwitch,0.74796,1
+2003,drift,FirmAge,0.33035,1
+2003,drift,ForecastDispersion,0.7197,0
+2003,drift,GrSaleToGrInv,0.8128,1
+2003,drift,GrSaleToGrOverhead,0.34728,0
+2003,drift,Illiquidity,0.67946,1
+2003,drift,IndIPO,0.73702,0
+2003,drift,IndMom,0.75141,1
+2003,drift,LRreversal,0.77641,1
+2003,drift,Leverage,0.80795,0
+2003,drift,MRreversal,0.77823,1
+2003,drift,MeanRankRevGrowth,0.62569,1
+2003,drift,Mom12m,0.70534,0
+2003,drift,Mom6m,0.67622,1
+2003,drift,MomVol,0.70381,1
+2003,drift,OScore,0.70744,0
+2003,drift,PS,0.67705,0
+2003,drift,PredictedFE,0.75197,0
+2003,drift,Price,0.5554,1
+2003,drift,ProbInformedTrading,0.70412,0
+2003,drift,RD,0.71896,1
+2003,drift,REV6,0.86084,1
+2003,drift,RoE,0.65783,0
+2003,drift,SP,0.85806,1
+2003,drift,STreversal,0.88669,1
+2003,drift,ShareRepurchase,0.61635,0
+2003,drift,ShareVol,0.72903,0
+2003,drift,ShortInterest,0.86676,1
+2003,drift,Size,0.69976,1
+2003,drift,Spinoff,0.54338,1
+2003,drift,UpRecomm,0.94534,1
+2003,drift,VarCF,0.33727,0
+2003,drift,VolMkt,0.71349,0
+2003,drift,VolSD,0.72275,0
+2003,drift,VolumeTrend,0.84413,1
+2003,drift,fgr5yrLag,0.72024,0
+2003,drift,sfe,0.72089,0
+2003,drift,std_turn,0.77971,0
+2003,both,AM,0.80572,1
+2003,both,AOP,0.65452,0
+2003,both,AbnormalAccruals,0.75437,1
+2003,both,Accruals,0.76095,1
+2003,both,AdExp,0.77485,1
+2003,both,AgeIPO,0.70522,0
+2003,both,AnalystRevision,0.98063,0
+2003,both,AnalystValue,0.68344,0
+2003,both,AnnouncementReturn,0.97924,1
+2003,both,BM,0.81586,1
+2003,both,BMdec,0.85679,1
+2003,both,Beta,0.46553,1
+2003,both,BidAskSpread,0.57089,1
+2003,both,BookLeverage,0.42069,1
+2003,both,CF,0.67795,0
+2003,both,ChInv,0.88993,1
+2003,both,ChInvIA,0.85791,1
+2003,both,ConsRecomm,0.66712,1
+2003,both,Coskewness,0.42315,1
+2003,both,CredRatDG,0.66102,1
+2003,both,DebtIssuance,0.84379,1
+2003,both,DelBreadth,0.58819,1
+2003,both,DivInit,0.72141,0
+2003,both,DivOmit,0.56078,1
+2003,both,DivYieldST,0.91625,1
+2003,both,DolVol,0.75044,1
+2003,both,DownRecomm,0.90079,1
+2003,both,EP,0.69766,1
+2003,both,EarningsSurprise,0.91839,1
+2003,both,ExchSwitch,0.74939,1
+2003,both,FirmAge,0.36874,1
+2003,both,ForecastDispersion,0.66832,0
+2003,both,GrSaleToGrInv,0.80322,1
+2003,both,GrSaleToGrOverhead,0.37566,0
+2003,both,Illiquidity,0.65236,1
+2003,both,IndIPO,0.68371,0
+2003,both,IndMom,0.70542,1
+2003,both,LRreversal,0.74662,1
+2003,both,Leverage,0.76122,0
+2003,both,MRreversal,0.74756,1
+2003,both,MeanRankRevGrowth,0.62299,1
+2003,both,Mom12m,0.66076,0
+2003,both,Mom6m,0.62073,1
+2003,both,MomVol,0.64676,1
+2003,both,OScore,0.7297,0
+2003,both,PS,0.62153,0
+2003,both,PredictedFE,0.70653,0
+2003,both,Price,0.56158,1
+2003,both,ProbInformedTrading,0.63784,0
+2003,both,RD,0.77083,1
+2003,both,REV6,0.86275,1
+2003,both,RoE,0.65957,0
+2003,both,SP,0.84527,1
+2003,both,STreversal,0.93665,1
+2003,both,ShareRepurchase,0.58951,0
+2003,both,ShareVol,0.71027,0
+2003,both,ShortInterest,0.8626,1
+2003,both,Size,0.67768,1
+2003,both,Spinoff,0.54832,1
+2003,both,UpRecomm,0.9533,1
+2003,both,VarCF,0.29612,0
+2003,both,VolMkt,0.68956,0
+2003,both,VolSD,0.70101,0
+2003,both,VolumeTrend,0.8171,1
+2003,both,fgr5yrLag,0.66047,0
+2003,both,sfe,0.71796,0
+2003,both,std_turn,0.75343,0
+2004,par,AM,0.69111,1
+2004,par,AOP,0.48727,1
+2004,par,AbnormalAccruals,0.77683,0
+2004,par,Accruals,0.80735,0
+2004,par,AdExp,0.63577,1
+2004,par,AgeIPO,0.58194,1
+2004,par,AnalystRevision,0.97709,1
+2004,par,AnalystValue,0.51129,1
+2004,par,AnnouncementReturn,0.97329,1
+2004,par,BM,0.77156,1
+2004,par,BMdec,0.76246,1
+2004,par,Beta,0.56695,0
+2004,par,BetaLiquidityPS,0.5704,1
+2004,par,BidAskSpread,0.61036,1
+2004,par,BookLeverage,0.55019,1
+2004,par,CF,0.62172,1
+2004,par,ChInv,0.87211,1
+2004,par,ChInvIA,0.83244,1
+2004,par,ConsRecomm,0.65257,1
+2004,par,Coskewness,0.49619,0
+2004,par,CredRatDG,0.67899,1
+2004,par,DebtIssuance,0.83743,0
+2004,par,DelBreadth,0.56945,1
+2004,par,DivInit,0.64978,1
+2004,par,DivOmit,0.64121,1
+2004,par,DivYieldST,0.87716,1
+2004,par,DolVol,0.68122,1
+2004,par,DownRecomm,0.91124,1
+2004,par,EP,0.64823,1
+2004,par,EarningsSurprise,0.9442,1
+2004,par,ExchSwitch,0.72433,1
+2004,par,ExclExp,0.40288,1
+2004,par,FirmAge,0.41035,1
+2004,par,ForecastDispersion,0.57836,1
+2004,par,Governance,0.33914,0
+2004,par,GrLTNOA,0.64155,0
+2004,par,GrSaleToGrInv,0.8063,0
+2004,par,GrSaleToGrOverhead,0.49625,1
+2004,par,IdioVolAHT,0.54952,0
+2004,par,Illiquidity,0.63115,1
+2004,par,IndIPO,0.48166,1
+2004,par,IndMom,0.67489,1
+2004,par,LRreversal,0.70002,0
+2004,par,Leverage,0.6417,1
+2004,par,MRreversal,0.68158,0
+2004,par,MeanRankRevGrowth,0.67116,1
+2004,par,Mom12m,0.65295,0
+2004,par,Mom6m,0.60816,1
+2004,par,MomVol,0.66565,0
+2004,par,OScore,0.6344,1
+2004,par,OrderBacklog,0.66006,0
+2004,par,PS,0.56152,0
+2004,par,PredictedFE,0.58836,1
+2004,par,Price,0.61272,1
+2004,par,ProbInformedTrading,0.55805,1
+2004,par,RD,0.78948,0
+2004,par,REV6,0.90312,1
+2004,par,RoE,0.55987,1
+2004,par,SP,0.7427,1
+2004,par,STreversal,0.93779,1
+2004,par,ShareRepurchase,0.50787,1
+2004,par,ShareVol,0.65638,0
+2004,par,ShortInterest,0.78607,1
+2004,par,Size,0.67395,1
+2004,par,Spinoff,0.59278,1
+2004,par,UpRecomm,0.93425,1
+2004,par,VarCF,0.27901,0
+2004,par,VolMkt,0.58488,1
+2004,par,VolSD,0.62919,0
+2004,par,VolumeTrend,0.71141,1
+2004,par,fgr5yrLag,0.53256,1
+2004,par,sfe,0.61219,1
+2004,par,std_turn,0.67387,0
+2004,priced,AM,0.78791,1
+2004,priced,AOP,0.55749,1
+2004,priced,AbnormalAccruals,0.82196,0
+2004,priced,Accruals,0.7619,0
+2004,priced,AdExp,0.81266,1
+2004,priced,AgeIPO,0.60588,1
+2004,priced,AnalystRevision,0.96892,1
+2004,priced,AnalystValue,0.60423,1
+2004,priced,AnnouncementReturn,0.97024,1
+2004,priced,BM,0.83577,1
+2004,priced,BMdec,0.83478,1
+2004,priced,Beta,0.59559,0
+2004,priced,BetaLiquidityPS,0.67361,1
+2004,priced,BidAskSpread,0.69794,1
+2004,priced,BookLeverage,0.52032,1
+2004,priced,CF,0.61453,1
+2004,priced,ChInv,0.90467,1
+2004,priced,ChInvIA,0.89935,1
+2004,priced,ConsRecomm,0.59764,1
+2004,priced,Coskewness,0.51434,0
+2004,priced,CredRatDG,0.56523,1
+2004,priced,DebtIssuance,0.8454,0
+2004,priced,DelBreadth,0.43377,1
+2004,priced,DivInit,0.6256,1
+2004,priced,DivOmit,0.59408,1
+2004,priced,DivYieldST,0.91605,1
+2004,priced,DolVol,0.78029,1
+2004,priced,DownRecomm,0.87574,1
+2004,priced,EP,0.71899,1
+2004,priced,EarningsSurprise,0.9108,1
+2004,priced,ExchSwitch,0.76842,1
+2004,priced,ExclExp,0.37249,1
+2004,priced,FirmAge,0.45141,1
+2004,priced,ForecastDispersion,0.51677,1
+2004,priced,Governance,0.26899,0
+2004,priced,GrLTNOA,0.60188,0
+2004,priced,GrSaleToGrInv,0.78444,0
+2004,priced,GrSaleToGrOverhead,0.34873,1
+2004,priced,IdioVolAHT,0.56029,0
+2004,priced,Illiquidity,0.62344,1
+2004,priced,IndIPO,0.55155,1
+2004,priced,IndMom,0.64374,1
+2004,priced,LRreversal,0.79949,0
+2004,priced,Leverage,0.72135,1
+2004,priced,MRreversal,0.77589,0
+2004,priced,MeanRankRevGrowth,0.59883,1
+2004,priced,Mom12m,0.50789,0
+2004,priced,Mom6m,0.47338,1
+2004,priced,MomVol,0.50239,0
+2004,priced,OScore,0.71994,1
+2004,priced,OrderBacklog,0.79572,0
+2004,priced,PS,0.4929,0
+2004,priced,PredictedFE,0.58839,1
+2004,priced,Price,0.69715,1
+2004,priced,ProbInformedTrading,0.50816,1
+2004,priced,RD,0.85277,0
+2004,priced,REV6,0.81816,1
+2004,priced,RoE,0.61328,1
+2004,priced,SP,0.85199,1
+2004,priced,STreversal,0.96645,1
+2004,priced,ShareRepurchase,0.49156,1
+2004,priced,ShareVol,0.62807,0
+2004,priced,ShortInterest,0.83759,1
+2004,priced,Size,0.7342,1
+2004,priced,Spinoff,0.54304,1
+2004,priced,UpRecomm,0.93823,1
+2004,priced,VarCF,0.18861,0
+2004,priced,VolMkt,0.60193,1
+2004,priced,VolSD,0.61755,0
+2004,priced,VolumeTrend,0.80142,1
+2004,priced,fgr5yrLag,0.52623,1
+2004,priced,sfe,0.657,1
+2004,priced,std_turn,0.63524,0
+2004,half,AM,0.59703,1
+2004,half,AOP,0.4861,1
+2004,half,AbnormalAccruals,0.64714,0
+2004,half,Accruals,0.6792,0
+2004,half,AdExp,0.54811,1
+2004,half,AgeIPO,0.54013,1
+2004,half,AnalystRevision,0.90931,1
+2004,half,AnalystValue,0.49965,1
+2004,half,AnnouncementReturn,0.83564,1
+2004,half,BM,0.6448,1
+2004,half,BMdec,0.6323,1
+2004,half,Beta,0.53779,0
+2004,half,BetaLiquidityPS,0.52923,1
+2004,half,BidAskSpread,0.54751,1
+2004,half,BookLeverage,0.52782,1
+2004,half,CF,0.57417,1
+2004,half,ChInv,0.70664,1
+2004,half,ChInvIA,0.67214,1
+2004,half,ConsRecomm,0.56698,1
+2004,half,Coskewness,0.50102,0
+2004,half,CredRatDG,0.59809,1
+2004,half,DebtIssuance,0.68399,0
+2004,half,DelBreadth,0.56398,1
+2004,half,DivInit,0.5821,1
+2004,half,DivOmit,0.57638,1
+2004,half,DivYieldST,0.72696,1
+2004,half,DolVol,0.58066,1
+2004,half,DownRecomm,0.76999,1
+2004,half,EP,0.56988,1
+2004,half,EarningsSurprise,0.85014,1
+2004,half,ExchSwitch,0.61145,1
+2004,half,ExclExp,0.4488,1
+2004,half,FirmAge,0.44392,1
+2004,half,ForecastDispersion,0.55749,1
+2004,half,Governance,0.41605,0
+2004,half,GrLTNOA,0.57067,0
+2004,half,GrSaleToGrInv,0.67385,0
+2004,half,GrSaleToGrOverhead,0.51771,1
+2004,half,IdioVolAHT,0.52524,0
+2004,half,Illiquidity,0.55717,1
+2004,half,IndIPO,0.46591,1
+2004,half,IndMom,0.58806,1
+2004,half,LRreversal,0.59931,0
+2004,half,Leverage,0.57083,1
+2004,half,MRreversal,0.58671,0
+2004,half,MeanRankRevGrowth,0.60904,1
+2004,half,Mom12m,0.59473,0
+2004,half,Mom6m,0.5633,1
+2004,half,MomVol,0.59456,0
+2004,half,OScore,0.56139,1
+2004,half,OrderBacklog,0.56647,0
+2004,half,PS,0.53107,0
+2004,half,PredictedFE,0.54896,1
+2004,half,Price,0.5446,1
+2004,half,ProbInformedTrading,0.53996,1
+2004,half,RD,0.64674,0
+2004,half,REV6,0.77436,1
+2004,half,RoE,0.52153,1
+2004,half,SP,0.62151,1
+2004,half,STreversal,0.77844,1
+2004,half,ShareRepurchase,0.49629,1
+2004,half,ShareVol,0.57996,0
+2004,half,ShortInterest,0.63545,1
+2004,half,Size,0.59245,1
+2004,half,Spinoff,0.55271,1
+2004,half,UpRecomm,0.78633,1
+2004,half,VarCF,0.39573,0
+2004,half,VolMkt,0.53689,1
+2004,half,VolSD,0.56158,0
+2004,half,VolumeTrend,0.59739,1
+2004,half,fgr5yrLag,0.51735,1
+2004,half,sfe,0.5597,1
+2004,half,std_turn,0.59438,0
+2004,live only,AM,0.77088,1
+2004,live only,AOP,0.51391,1
+2004,live only,AbnormalAccruals,0.72129,0
+2004,live only,Accruals,0.65337,0
+2004,live only,AdExp,0.78448,1
+2004,live only,AgeIPO,0.60607,1
+2004,live only,AnalystRevision,0.97451,1
+2004,live only,AnalystValue,0.7067,1
+2004,live only,AnnouncementReturn,0.97948,1
+2004,live only,BM,0.83099,1
+2004,live only,BMdec,0.82446,1
+2004,live only,Beta,0.53103,0
+2004,live only,BetaLiquidityPS,0.71467,1
+2004,live only,BidAskSpread,0.59462,1
+2004,live only,BookLeverage,0.51117,1
+2004,live only,CF,0.49761,1
+2004,live only,ChInv,0.88812,1
+2004,live only,ChInvIA,0.93745,1
+2004,live only,ConsRecomm,0.60302,1
+2004,live only,Coskewness,0.43633,0
+2004,live only,CredRatDG,0.55827,1
+2004,live only,DebtIssuance,0.87944,0
+2004,live only,DelBreadth,0.7763,1
+2004,live only,DivInit,0.68177,1
+2004,live only,DivOmit,0.55396,1
+2004,live only,DivYieldST,0.92234,1
+2004,live only,DolVol,0.69102,1
+2004,live only,DownRecomm,0.72346,1
+2004,live only,EP,0.64514,1
+2004,live only,EarningsSurprise,0.879,1
+2004,live only,ExchSwitch,0.76461,1
+2004,live only,ExclExp,0.27669,1
+2004,live only,FirmAge,0.38651,1
+2004,live only,ForecastDispersion,0.66724,1
+2004,live only,Governance,0.27762,0
+2004,live only,GrLTNOA,0.52353,0
+2004,live only,GrSaleToGrInv,0.82351,0
+2004,live only,GrSaleToGrOverhead,0.18352,1
+2004,live only,IdioVolAHT,0.5807,0
+2004,live only,Illiquidity,0.51382,1
+2004,live only,IndIPO,0.67855,1
+2004,live only,IndMom,0.86729,1
+2004,live only,LRreversal,0.81114,0
+2004,live only,Leverage,0.67305,1
+2004,live only,MRreversal,0.77269,0
+2004,live only,MeanRankRevGrowth,0.37125,1
+2004,live only,Mom12m,0.64355,0
+2004,live only,Mom6m,0.67025,1
+2004,live only,MomVol,0.54266,0
+2004,live only,OScore,0.67285,1
+2004,live only,OrderBacklog,0.93502,0
+2004,live only,PS,0.68566,0
+2004,live only,PredictedFE,0.62324,1
+2004,live only,Price,0.60814,1
+2004,live only,ProbInformedTrading,0.3329,1
+2004,live only,RD,0.80328,0
+2004,live only,REV6,0.74267,1
+2004,live only,RoE,0.70066,1
+2004,live only,SP,0.80796,1
+2004,live only,STreversal,0.892,1
+2004,live only,ShareRepurchase,0.56623,1
+2004,live only,ShareVol,0.4216,0
+2004,live only,ShortInterest,0.80255,1
+2004,live only,Size,0.65383,1
+2004,live only,Spinoff,0.4814,1
+2004,live only,UpRecomm,0.80551,1
+2004,live only,VarCF,0.30156,0
+2004,live only,VolMkt,0.67293,1
+2004,live only,VolSD,0.62272,0
+2004,live only,VolumeTrend,0.84749,1
+2004,live only,fgr5yrLag,0.55725,1
+2004,live only,sfe,0.70293,1
+2004,live only,std_turn,0.61998,0
+2004,drift,AM,0.73395,1
+2004,drift,AOP,0.48051,1
+2004,drift,AbnormalAccruals,0.84051,0
+2004,drift,Accruals,0.77368,0
+2004,drift,AdExp,0.74568,1
+2004,drift,AgeIPO,0.48635,1
+2004,drift,AnalystRevision,0.95068,1
+2004,drift,AnalystValue,0.50478,1
+2004,drift,AnnouncementReturn,0.96522,1
+2004,drift,BM,0.87162,1
+2004,drift,BMdec,0.81808,1
+2004,drift,Beta,0.69017,0
+2004,drift,BetaLiquidityPS,0.66398,1
+2004,drift,BidAskSpread,0.76394,1
+2004,drift,BookLeverage,0.59325,1
+2004,drift,CF,0.51508,1
+2004,drift,ChInv,0.93526,1
+2004,drift,ChInvIA,0.91611,1
+2004,drift,ConsRecomm,0.73897,1
+2004,drift,Coskewness,0.40814,0
+2004,drift,CredRatDG,0.69354,1
+2004,drift,DebtIssuance,0.89313,0
+2004,drift,DelBreadth,0.6753,1
+2004,drift,DivInit,0.5813,1
+2004,drift,DivOmit,0.63368,1
+2004,drift,DivYieldST,0.90371,1
+2004,drift,DolVol,0.79862,1
+2004,drift,DownRecomm,0.94373,1
+2004,drift,EP,0.71919,1
+2004,drift,EarningsSurprise,0.89278,1
+2004,drift,ExchSwitch,0.82367,1
+2004,drift,ExclExp,0.39548,1
+2004,drift,FirmAge,0.44196,1
+2004,drift,ForecastDispersion,0.43526,1
+2004,drift,Governance,0.4391,0
+2004,drift,GrLTNOA,0.68703,0
+2004,drift,GrSaleToGrInv,0.82875,0
+2004,drift,GrSaleToGrOverhead,0.26546,1
+2004,drift,IdioVolAHT,0.41634,0
+2004,drift,Illiquidity,0.73407,1
+2004,drift,IndIPO,0.51868,1
+2004,drift,IndMom,0.78321,1
+2004,drift,LRreversal,0.88555,0
+2004,drift,Leverage,0.66201,1
+2004,drift,MRreversal,0.87204,0
+2004,drift,MeanRankRevGrowth,0.64949,1
+2004,drift,Mom12m,0.57669,0
+2004,drift,Mom6m,0.55664,1
+2004,drift,MomVol,0.63472,0
+2004,drift,OScore,0.53109,1
+2004,drift,OrderBacklog,0.7621,0
+2004,drift,PS,0.48717,0
+2004,drift,PredictedFE,0.51858,1
+2004,drift,Price,0.75224,1
+2004,drift,ProbInformedTrading,0.65032,1
+2004,drift,RD,0.89352,0
+2004,drift,REV6,0.78051,1
+2004,drift,RoE,0.42679,1
+2004,drift,SP,0.79962,1
+2004,drift,STreversal,0.9214,1
+2004,drift,ShareRepurchase,0.36553,1
+2004,drift,ShareVol,0.65146,0
+2004,drift,ShortInterest,0.85733,1
+2004,drift,Size,0.82779,1
+2004,drift,Spinoff,0.65716,1
+2004,drift,UpRecomm,0.93166,1
+2004,drift,VarCF,0.15139,0
+2004,drift,VolMkt,0.52139,1
+2004,drift,VolSD,0.63564,0
+2004,drift,VolumeTrend,0.8364,1
+2004,drift,fgr5yrLag,0.47031,1
+2004,drift,sfe,0.47272,1
+2004,drift,std_turn,0.61811,0
+2004,both,AM,0.74419,1
+2004,both,AOP,0.49095,1
+2004,both,AbnormalAccruals,0.86385,0
+2004,both,Accruals,0.75306,0
+2004,both,AdExp,0.8488,1
+2004,both,AgeIPO,0.50596,1
+2004,both,AnalystRevision,0.95798,1
+2004,both,AnalystValue,0.55707,1
+2004,both,AnnouncementReturn,0.97945,1
+2004,both,BM,0.86122,1
+2004,both,BMdec,0.82797,1
+2004,both,Beta,0.66948,0
+2004,both,BetaLiquidityPS,0.72336,1
+2004,both,BidAskSpread,0.76427,1
+2004,both,BookLeverage,0.60339,1
+2004,both,CF,0.48667,1
+2004,both,ChInv,0.94212,1
+2004,both,ChInvIA,0.94598,1
+2004,both,ConsRecomm,0.72596,1
+2004,both,Coskewness,0.4393,0
+2004,both,CredRatDG,0.62776,1
+2004,both,DebtIssuance,0.9039,0
+2004,both,DelBreadth,0.52947,1
+2004,both,DivInit,0.56083,1
+2004,both,DivOmit,0.6271,1
+2004,both,DivYieldST,0.90835,1
+2004,both,DolVol,0.81582,1
+2004,both,DownRecomm,0.92787,1
+2004,both,EP,0.69735,1
+2004,both,EarningsSurprise,0.88278,1
+2004,both,ExchSwitch,0.82196,1
+2004,both,ExclExp,0.39,1
+2004,both,FirmAge,0.49456,1
+2004,both,ForecastDispersion,0.39859,1
+2004,both,Governance,0.33107,0
+2004,both,GrLTNOA,0.61216,0
+2004,both,GrSaleToGrInv,0.82444,0
+2004,both,GrSaleToGrOverhead,0.22282,1
+2004,both,IdioVolAHT,0.4504,0
+2004,both,Illiquidity,0.67354,1
+2004,both,IndIPO,0.55041,1
+2004,both,IndMom,0.78534,1
+2004,both,LRreversal,0.88229,0
+2004,both,Leverage,0.65933,1
+2004,both,MRreversal,0.8658,0
+2004,both,MeanRankRevGrowth,0.56858,1
+2004,both,Mom12m,0.51837,0
+2004,both,Mom6m,0.50899,1
+2004,both,MomVol,0.53681,0
+2004,both,OScore,0.62638,1
+2004,both,OrderBacklog,0.84415,0
+2004,both,PS,0.47063,0
+2004,both,PredictedFE,0.5003,1
+2004,both,Price,0.73679,1
+2004,both,ProbInformedTrading,0.59615,1
+2004,both,RD,0.9292,0
+2004,both,REV6,0.7632,1
+2004,both,RoE,0.52627,1
+2004,both,SP,0.83956,1
+2004,both,STreversal,0.95296,1
+2004,both,ShareRepurchase,0.38871,1
+2004,both,ShareVol,0.59579,0
+2004,both,ShortInterest,0.88365,1
+2004,both,Size,0.79591,1
+2004,both,Spinoff,0.61084,1
+2004,both,UpRecomm,0.94793,1
+2004,both,VarCF,0.12413,0
+2004,both,VolMkt,0.54627,1
+2004,both,VolSD,0.61514,0
+2004,both,VolumeTrend,0.85605,1
+2004,both,fgr5yrLag,0.44587,1
+2004,both,sfe,0.51142,1
+2004,both,std_turn,0.596,0
+2005,par,AM,0.68604,1
+2005,par,AOP,0.4705,1
+2005,par,AbnormalAccruals,0.75374,0
+2005,par,Accruals,0.80989,1
+2005,par,AccrualsBM,0.77592,1
+2005,par,AdExp,0.61767,1
+2005,par,AgeIPO,0.58386,1
+2005,par,AnalystRevision,0.97317,1
+2005,par,AnalystValue,0.50698,1
+2005,par,AnnouncementReturn,0.96848,1
+2005,par,BM,0.75902,1
+2005,par,BMdec,0.75702,1
+2005,par,Beta,0.5655,0
+2005,par,BetaLiquidityPS,0.56821,1
+2005,par,BidAskSpread,0.62062,0
+2005,par,BookLeverage,0.54323,0
+2005,par,CF,0.63724,1
+2005,par,ChForecastAccrual,0.7207,1
+2005,par,ChInv,0.86265,0
+2005,par,ChInvIA,0.81984,1
+2005,par,ChangeInRecommendation,0.97228,1
+2005,par,ConsRecomm,0.61728,1
+2005,par,Coskewness,0.49608,1
+2005,par,CredRatDG,0.67588,1
+2005,par,DebtIssuance,0.80528,0
+2005,par,DelBreadth,0.53567,1
+2005,par,DivInit,0.64908,1
+2005,par,DivYieldST,0.88269,1
+2005,par,DolVol,0.68624,0
+2005,par,DownRecomm,0.92477,1
+2005,par,EP,0.6399,0
+2005,par,EarningsSurprise,0.94219,1
+2005,par,EquityDuration,0.63079,1
+2005,par,ExchSwitch,0.70587,1
+2005,par,ExclExp,0.40167,1
+2005,par,FirmAge,0.4195,1
+2005,par,ForecastDispersion,0.56857,1
+2005,par,Governance,0.29506,0
+2005,par,GrLTNOA,0.62434,1
+2005,par,GrSaleToGrInv,0.79933,0
+2005,par,GrSaleToGrOverhead,0.51192,1
+2005,par,High52,0.53322,1
+2005,par,IdioVolAHT,0.54795,1
+2005,par,Illiquidity,0.62985,0
+2005,par,IndIPO,0.45715,1
+2005,par,IndMom,0.67444,1
+2005,par,Investment,0.58588,0
+2005,par,LRreversal,0.7155,0
+2005,par,Leverage,0.63802,1
+2005,par,MRreversal,0.68659,0
+2005,par,MeanRankRevGrowth,0.66187,0
+2005,par,Mom12m,0.65184,1
+2005,par,Mom6m,0.60942,1
+2005,par,MomVol,0.66348,1
+2005,par,NOA,0.83884,0
+2005,par,OScore,0.63767,1
+2005,par,OrderBacklog,0.63872,0
+2005,par,PS,0.54645,1
+2005,par,PredictedFE,0.59377,1
+2005,par,Price,0.6264,0
+2005,par,ProbInformedTrading,0.63294,1
+2005,par,RD,0.77029,0
+2005,par,REV6,0.89437,1
+2005,par,RoE,0.55285,1
+2005,par,SP,0.73515,1
+2005,par,STreversal,0.93491,0
+2005,par,ShareRepurchase,0.52082,1
+2005,par,ShareVol,0.64397,1
+2005,par,ShortInterest,0.75281,1
+2005,par,Size,0.68248,0
+2005,par,Spinoff,0.58228,1
+2005,par,SurpriseRD,0.59015,0
+2005,par,Tax,0.7301,1
+2005,par,UpRecomm,0.94998,1
+2005,par,VarCF,0.29765,1
+2005,par,VolMkt,0.58935,1
+2005,par,VolSD,0.6341,0
+2005,par,VolumeTrend,0.71514,1
+2005,par,cfp,0.47096,1
+2005,par,dNoa,0.84885,0
+2005,par,fgr5yrLag,0.53498,0
+2005,par,sfe,0.62923,1
+2005,par,std_turn,0.66518,1
+2005,priced,AM,0.68604,1
+2005,priced,AOP,0.4705,1
+2005,priced,AbnormalAccruals,0.75374,0
+2005,priced,Accruals,0.80989,1
+2005,priced,AccrualsBM,0.77592,1
+2005,priced,AdExp,0.61767,1
+2005,priced,AgeIPO,0.58386,1
+2005,priced,AnalystRevision,0.97317,1
+2005,priced,AnalystValue,0.50698,1
+2005,priced,AnnouncementReturn,0.96848,1
+2005,priced,BM,0.75902,1
+2005,priced,BMdec,0.75702,1
+2005,priced,Beta,0.5655,0
+2005,priced,BetaLiquidityPS,0.56821,1
+2005,priced,BidAskSpread,0.62062,0
+2005,priced,BookLeverage,0.54323,0
+2005,priced,CF,0.63724,1
+2005,priced,ChForecastAccrual,0.7207,1
+2005,priced,ChInv,0.86265,0
+2005,priced,ChInvIA,0.81984,1
+2005,priced,ChangeInRecommendation,0.97228,1
+2005,priced,ConsRecomm,0.61728,1
+2005,priced,Coskewness,0.49608,1
+2005,priced,CredRatDG,0.67588,1
+2005,priced,DebtIssuance,0.80528,0
+2005,priced,DelBreadth,0.53567,1
+2005,priced,DivInit,0.64908,1
+2005,priced,DivYieldST,0.88269,1
+2005,priced,DolVol,0.68624,0
+2005,priced,DownRecomm,0.92477,1
+2005,priced,EP,0.6399,0
+2005,priced,EarningsSurprise,0.94219,1
+2005,priced,EquityDuration,0.63079,1
+2005,priced,ExchSwitch,0.70587,1
+2005,priced,ExclExp,0.40167,1
+2005,priced,FirmAge,0.4195,1
+2005,priced,ForecastDispersion,0.56857,1
+2005,priced,Governance,0.29506,0
+2005,priced,GrLTNOA,0.62434,1
+2005,priced,GrSaleToGrInv,0.79933,0
+2005,priced,GrSaleToGrOverhead,0.51192,1
+2005,priced,High52,0.53322,1
+2005,priced,IdioVolAHT,0.54795,1
+2005,priced,Illiquidity,0.62985,0
+2005,priced,IndIPO,0.45715,1
+2005,priced,IndMom,0.67444,1
+2005,priced,Investment,0.58588,0
+2005,priced,LRreversal,0.7155,0
+2005,priced,Leverage,0.63802,1
+2005,priced,MRreversal,0.68659,0
+2005,priced,MeanRankRevGrowth,0.66187,0
+2005,priced,Mom12m,0.65184,1
+2005,priced,Mom6m,0.60942,1
+2005,priced,MomVol,0.66348,1
+2005,priced,NOA,0.83884,0
+2005,priced,OScore,0.63767,1
+2005,priced,OrderBacklog,0.63872,0
+2005,priced,PS,0.54645,1
+2005,priced,PredictedFE,0.59377,1
+2005,priced,Price,0.6264,0
+2005,priced,ProbInformedTrading,0.63294,1
+2005,priced,RD,0.77029,0
+2005,priced,REV6,0.89437,1
+2005,priced,RoE,0.55285,1
+2005,priced,SP,0.73515,1
+2005,priced,STreversal,0.93491,0
+2005,priced,ShareRepurchase,0.52082,1
+2005,priced,ShareVol,0.64397,1
+2005,priced,ShortInterest,0.75281,1
+2005,priced,Size,0.68248,0
+2005,priced,Spinoff,0.58228,1
+2005,priced,SurpriseRD,0.59015,0
+2005,priced,Tax,0.7301,1
+2005,priced,UpRecomm,0.94998,1
+2005,priced,VarCF,0.29765,1
+2005,priced,VolMkt,0.58935,1
+2005,priced,VolSD,0.6341,0
+2005,priced,VolumeTrend,0.71514,1
+2005,priced,cfp,0.47096,1
+2005,priced,dNoa,0.84885,0
+2005,priced,fgr5yrLag,0.53498,0
+2005,priced,sfe,0.62923,1
+2005,priced,std_turn,0.66518,1
+2005,half,AM,0.59988,1
+2005,half,AOP,0.48242,1
+2005,half,AbnormalAccruals,0.63859,0
+2005,half,Accruals,0.68707,1
+2005,half,AccrualsBM,0.63338,1
+2005,half,AdExp,0.54417,1
+2005,half,AgeIPO,0.53708,1
+2005,half,AnalystRevision,0.90331,1
+2005,half,AnalystValue,0.49657,1
+2005,half,AnnouncementReturn,0.82975,1
+2005,half,BM,0.63908,1
+2005,half,BMdec,0.63448,1
+2005,half,Beta,0.5397,0
+2005,half,BetaLiquidityPS,0.52839,1
+2005,half,BidAskSpread,0.5552,0
+2005,half,BookLeverage,0.52362,0
+2005,half,CF,0.57821,1
+2005,half,ChForecastAccrual,0.62657,1
+2005,half,ChInv,0.70523,0
+2005,half,ChInvIA,0.66711,1
+2005,half,ChangeInRecommendation,0.84197,1
+2005,half,ConsRecomm,0.54723,1
+2005,half,Coskewness,0.50019,1
+2005,half,CredRatDG,0.59485,1
+2005,half,DebtIssuance,0.66846,0
+2005,half,DelBreadth,0.55159,1
+2005,half,DivInit,0.58314,1
+2005,half,DivYieldST,0.73664,1
+2005,half,DolVol,0.58678,0
+2005,half,DownRecomm,0.79091,1
+2005,half,EP,0.57132,0
+2005,half,EarningsSurprise,0.84964,1
+2005,half,EquityDuration,0.56074,1
+2005,half,ExchSwitch,0.60787,1
+2005,half,ExclExp,0.44935,1
+2005,half,FirmAge,0.44443,1
+2005,half,ForecastDispersion,0.55701,1
+2005,half,Governance,0.39584,0
+2005,half,GrLTNOA,0.56716,1
+2005,half,GrSaleToGrInv,0.67137,0
+2005,half,GrSaleToGrOverhead,0.52101,1
+2005,half,High52,0.52202,1
+2005,half,IdioVolAHT,0.52579,1
+2005,half,Illiquidity,0.55967,0
+2005,half,IndIPO,0.45813,1
+2005,half,IndMom,0.58673,1
+2005,half,Investment,0.54088,0
+2005,half,LRreversal,0.61298,0
+2005,half,Leverage,0.57232,1
+2005,half,MRreversal,0.59406,0
+2005,half,MeanRankRevGrowth,0.60787,0
+2005,half,Mom12m,0.59323,1
+2005,half,Mom6m,0.56237,1
+2005,half,MomVol,0.59177,1
+2005,half,NOA,0.68673,0
+2005,half,OScore,0.56326,1
+2005,half,OrderBacklog,0.56185,0
+2005,half,PS,0.52634,1
+2005,half,PredictedFE,0.55437,1
+2005,half,Price,0.55752,0
+2005,half,ProbInformedTrading,0.56568,1
+2005,half,RD,0.63846,0
+2005,half,REV6,0.77097,1
+2005,half,RoE,0.51535,1
+2005,half,SP,0.62061,1
+2005,half,STreversal,0.7767,0
+2005,half,ShareRepurchase,0.50301,1
+2005,half,ShareVol,0.57792,1
+2005,half,ShortInterest,0.61747,1
+2005,half,Size,0.60102,0
+2005,half,Spinoff,0.54833,1
+2005,half,SurpriseRD,0.54534,0
+2005,half,Tax,0.61938,1
+2005,half,UpRecomm,0.82246,1
+2005,half,VarCF,0.40009,1
+2005,half,VolMkt,0.53914,1
+2005,half,VolSD,0.56659,0
+2005,half,VolumeTrend,0.6026,1
+2005,half,cfp,0.48728,1
+2005,half,dNoa,0.69651,0
+2005,half,fgr5yrLag,0.51969,0
+2005,half,sfe,0.56722,1
+2005,half,std_turn,0.59205,1
+2005,live only,AM,0.76163,1
+2005,live only,AOP,0.50443,1
+2005,live only,AbnormalAccruals,0.61532,0
+2005,live only,Accruals,0.62189,1
+2005,live only,AccrualsBM,0.6954,1
+2005,live only,AdExp,0.77503,1
+2005,live only,AgeIPO,0.5995,1
+2005,live only,AnalystRevision,0.96977,1
+2005,live only,AnalystValue,0.7057,1
+2005,live only,AnnouncementReturn,0.97256,1
+2005,live only,BM,0.83978,1
+2005,live only,BMdec,0.82164,1
+2005,live only,Beta,0.52403,0
+2005,live only,BetaLiquidityPS,0.65562,1
+2005,live only,BidAskSpread,0.59967,0
+2005,live only,BookLeverage,0.53096,0
+2005,live only,CF,0.55414,1
+2005,live only,ChForecastAccrual,0.47998,1
+2005,live only,ChInv,0.87513,0
+2005,live only,ChInvIA,0.93664,1
+2005,live only,ChangeInRecommendation,0.8369,1
+2005,live only,ConsRecomm,0.58847,1
+2005,live only,Coskewness,0.44116,1
+2005,live only,CredRatDG,0.52795,1
+2005,live only,DebtIssuance,0.77849,0
+2005,live only,DelBreadth,0.75077,1
+2005,live only,DivInit,0.65701,1
+2005,live only,DivYieldST,0.91969,1
+2005,live only,DolVol,0.72555,0
+2005,live only,DownRecomm,0.76598,1
+2005,live only,EP,0.64656,0
+2005,live only,EarningsSurprise,0.86946,1
+2005,live only,EquityDuration,0.56679,1
+2005,live only,ExchSwitch,0.78739,1
+2005,live only,ExclExp,0.42799,1
+2005,live only,FirmAge,0.41601,1
+2005,live only,ForecastDispersion,0.61789,1
+2005,live only,Governance,0.2736,0
+2005,live only,GrLTNOA,0.48382,1
+2005,live only,GrSaleToGrInv,0.76577,0
+2005,live only,GrSaleToGrOverhead,0.20567,1
+2005,live only,High52,0.60261,1
+2005,live only,IdioVolAHT,0.55289,1
+2005,live only,Illiquidity,0.56053,0
+2005,live only,IndIPO,0.65899,1
+2005,live only,IndMom,0.8321,1
+2005,live only,Investment,0.46241,0
+2005,live only,LRreversal,0.78935,0
+2005,live only,Leverage,0.66974,1
+2005,live only,MRreversal,0.76802,0
+2005,live only,MeanRankRevGrowth,0.39235,0
+2005,live only,Mom12m,0.60822,1
+2005,live only,Mom6m,0.65657,1
+2005,live only,MomVol,0.50142,1
+2005,live only,NOA,0.85653,0
+2005,live only,OScore,0.69809,1
+2005,live only,OrderBacklog,0.71817,0
+2005,live only,PS,0.56968,1
+2005,live only,PredictedFE,0.60218,1
+2005,live only,Price,0.61358,0
+2005,live only,ProbInformedTrading,0.44742,1
+2005,live only,RD,0.75855,0
+2005,live only,REV6,0.72734,1
+2005,live only,RoE,0.69446,1
+2005,live only,SP,0.8202,1
+2005,live only,STreversal,0.89566,0
+2005,live only,ShareRepurchase,0.57067,1
+2005,live only,ShareVol,0.40588,1
+2005,live only,ShortInterest,0.83208,1
+2005,live only,Size,0.67168,0
+2005,live only,Spinoff,0.47981,1
+2005,live only,SurpriseRD,0.51759,0
+2005,live only,Tax,0.85108,1
+2005,live only,UpRecomm,0.82645,1
+2005,live only,VarCF,0.28633,1
+2005,live only,VolMkt,0.63947,1
+2005,live only,VolSD,0.5909,0
+2005,live only,VolumeTrend,0.85024,1
+2005,live only,cfp,0.37912,1
+2005,live only,dNoa,0.79725,0
+2005,live only,fgr5yrLag,0.53704,0
+2005,live only,sfe,0.74869,1
+2005,live only,std_turn,0.54818,1
+2005,drift,AM,0.75313,1
+2005,drift,AOP,0.54965,1
+2005,drift,AbnormalAccruals,0.60577,0
+2005,drift,Accruals,0.57266,1
+2005,drift,AccrualsBM,0.80474,1
+2005,drift,AdExp,0.72287,1
+2005,drift,AgeIPO,0.59283,1
+2005,drift,AnalystRevision,0.87691,1
+2005,drift,AnalystValue,0.64835,1
+2005,drift,AnnouncementReturn,0.89497,1
+2005,drift,BM,0.80771,1
+2005,drift,BMdec,0.79163,1
+2005,drift,Beta,0.56474,0
+2005,drift,BetaLiquidityPS,0.66633,1
+2005,drift,BidAskSpread,0.65607,0
+2005,drift,BookLeverage,0.45667,0
+2005,drift,CF,0.63758,1
+2005,drift,ChForecastAccrual,0.56973,1
+2005,drift,ChInv,0.79092,0
+2005,drift,ChInvIA,0.85988,1
+2005,drift,ChangeInRecommendation,0.91081,1
+2005,drift,ConsRecomm,0.54944,1
+2005,drift,Coskewness,0.48394,1
+2005,drift,CredRatDG,0.61858,1
+2005,drift,DebtIssuance,0.67627,0
+2005,drift,DelBreadth,0.4889,1
+2005,drift,DivInit,0.63347,1
+2005,drift,DivYieldST,0.88111,1
+2005,drift,DolVol,0.75583,0
+2005,drift,DownRecomm,0.84415,1
+2005,drift,EP,0.72692,0
+2005,drift,EarningsSurprise,0.76077,1
+2005,drift,EquityDuration,0.65561,1
+2005,drift,ExchSwitch,0.69046,1
+2005,drift,ExclExp,0.47677,1
+2005,drift,FirmAge,0.51433,1
+2005,drift,ForecastDispersion,0.52996,1
+2005,drift,Governance,0.26669,0
+2005,drift,GrLTNOA,0.48136,1
+2005,drift,GrSaleToGrInv,0.65436,0
+2005,drift,GrSaleToGrOverhead,0.33613,1
+2005,drift,High52,0.43998,1
+2005,drift,IdioVolAHT,0.52533,1
+2005,drift,Illiquidity,0.68616,0
+2005,drift,IndIPO,0.53635,1
+2005,drift,IndMom,0.65664,1
+2005,drift,Investment,0.52009,0
+2005,drift,LRreversal,0.75103,0
+2005,drift,Leverage,0.71647,1
+2005,drift,MRreversal,0.7292,0
+2005,drift,MeanRankRevGrowth,0.55601,0
+2005,drift,Mom12m,0.50541,1
+2005,drift,Mom6m,0.49298,1
+2005,drift,MomVol,0.51576,1
+2005,drift,NOA,0.75847,0
+2005,drift,OScore,0.67783,1
+2005,drift,OrderBacklog,0.58737,0
+2005,drift,PS,0.48581,1
+2005,drift,PredictedFE,0.60887,1
+2005,drift,Price,0.67516,0
+2005,drift,ProbInformedTrading,0.63747,1
+2005,drift,RD,0.71404,0
+2005,drift,REV6,0.70365,1
+2005,drift,RoE,0.61185,1
+2005,drift,SP,0.82656,1
+2005,drift,STreversal,0.89665,0
+2005,drift,ShareRepurchase,0.49484,1
+2005,drift,ShareVol,0.54762,1
+2005,drift,ShortInterest,0.79003,1
+2005,drift,Size,0.72906,0
+2005,drift,Spinoff,0.51731,1
+2005,drift,SurpriseRD,0.54831,0
+2005,drift,Tax,0.75298,1
+2005,drift,UpRecomm,0.85835,1
+2005,drift,VarCF,0.2555,1
+2005,drift,VolMkt,0.57,1
+2005,drift,VolSD,0.6082,0
+2005,drift,VolumeTrend,0.78695,1
+2005,drift,cfp,0.42837,1
+2005,drift,dNoa,0.77351,0
+2005,drift,fgr5yrLag,0.55921,0
+2005,drift,sfe,0.62941,1
+2005,drift,std_turn,0.5454,1
+2005,both,AM,0.77579,1
+2005,both,AOP,0.51816,1
+2005,both,AbnormalAccruals,0.71662,0
+2005,both,Accruals,0.60714,1
+2005,both,AccrualsBM,0.85491,1
+2005,both,AdExp,0.79175,1
+2005,both,AgeIPO,0.55773,1
+2005,both,AnalystRevision,0.90561,1
+2005,both,AnalystValue,0.65533,1
+2005,both,AnnouncementReturn,0.93169,1
+2005,both,BM,0.86013,1
+2005,both,BMdec,0.82564,1
+2005,both,Beta,0.62485,0
+2005,both,BetaLiquidityPS,0.71358,1
+2005,both,BidAskSpread,0.72581,0
+2005,both,BookLeverage,0.51728,0
+2005,both,CF,0.58553,1
+2005,both,ChForecastAccrual,0.53609,1
+2005,both,ChInv,0.87044,0
+2005,both,ChInvIA,0.91963,1
+2005,both,ChangeInRecommendation,0.94129,1
+2005,both,ConsRecomm,0.58742,1
+2005,both,Coskewness,0.45972,1
+2005,both,CredRatDG,0.62179,1
+2005,both,DebtIssuance,0.7858,0
+2005,both,DelBreadth,0.554,1
+2005,both,DivInit,0.61198,1
+2005,both,DivYieldST,0.91171,1
+2005,both,DolVol,0.80301,0
+2005,both,DownRecomm,0.87691,1
+2005,both,EP,0.7218,0
+2005,both,EarningsSurprise,0.76338,1
+2005,both,EquityDuration,0.66317,1
+2005,both,ExchSwitch,0.75796,1
+2005,both,ExclExp,0.45158,1
+2005,both,FirmAge,0.52711,1
+2005,both,ForecastDispersion,0.49346,1
+2005,both,Governance,0.25419,0
+2005,both,GrLTNOA,0.47456,1
+2005,both,GrSaleToGrInv,0.73267,0
+2005,both,GrSaleToGrOverhead,0.24886,1
+2005,both,High52,0.40459,1
+2005,both,IdioVolAHT,0.48805,1
+2005,both,Illiquidity,0.69211,0
+2005,both,IndIPO,0.56348,1
+2005,both,IndMom,0.74638,1
+2005,both,Investment,0.55175,0
+2005,both,LRreversal,0.85248,0
+2005,both,Leverage,0.7122,1
+2005,both,MRreversal,0.8288,0
+2005,both,MeanRankRevGrowth,0.51172,0
+2005,both,Mom12m,0.50425,1
+2005,both,Mom6m,0.50893,1
+2005,both,MomVol,0.49704,1
+2005,both,NOA,0.8558,0
+2005,both,OScore,0.68321,1
+2005,both,OrderBacklog,0.70988,0
+2005,both,PS,0.46564,1
+2005,both,PredictedFE,0.57061,1
+2005,both,Price,0.72791,0
+2005,both,ProbInformedTrading,0.62824,1
+2005,both,RD,0.83737,0
+2005,both,REV6,0.69889,1
+2005,both,RoE,0.60253,1
+2005,both,SP,0.86015,1
+2005,both,STreversal,0.92554,0
+2005,both,ShareRepurchase,0.43529,1
+2005,both,ShareVol,0.50376,1
+2005,both,ShortInterest,0.84163,1
+2005,both,Size,0.7838,0
+2005,both,Spinoff,0.53025,1
+2005,both,SurpriseRD,0.6378,0
+2005,both,Tax,0.83712,1
+2005,both,UpRecomm,0.89928,1
+2005,both,VarCF,0.18587,1
+2005,both,VolMkt,0.57169,1
+2005,both,VolSD,0.62565,0
+2005,both,VolumeTrend,0.8539,1
+2005,both,cfp,0.33232,1
+2005,both,dNoa,0.86729,0
+2005,both,fgr5yrLag,0.50792,0
+2005,both,sfe,0.62189,1
+2005,both,std_turn,0.57183,1

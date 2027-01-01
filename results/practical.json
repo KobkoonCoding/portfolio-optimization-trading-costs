@@ -1,0 +1,203 @@
+{
+ "equal": {
+  "net_sharpe": 0.36570916471385123,
+  "short_per_unit_net_return": 34.66179498063335,
+  "fee_that_kills_it_percent_a_year": 2.885020814873355,
+  "turnover_of_capital_a_year": 7.787959376473393,
+  "net_return_percent_a_year_per_dollar_short": 2.885020814873355,
+  "sharpe_with_fee_1_percent": 0.23905994203036013,
+  "sharpe_with_fee_3_percent": -0.014595167513774234,
+  "largest_groups": {
+   "other": 0.10777228800272771,
+   "external financing": 0.07977420772113987,
+   "earnings forecast": 0.07051579311905452,
+   "valuation": 0.06823657301333777,
+   "investment alt": 0.06741181477926952,
+   "investment": 0.056192485527857425
+  },
+  "largest_predictors": {
+   "UpRecomm": 0.016877374399186802,
+   "DownRecomm": 0.015152227741839178,
+   "DelLTI": 0.013238194235672452,
+   "DelFINL": 0.013118259166490407,
+   "ChForecastAccrual": 0.012957221270647532,
+   "ChangeInRecommendation": 0.012564733384411487,
+   "DelNetFin": 0.012499481225802075,
+   "GrSaleToGrInv": 0.011902861824748038
+  }
+ },
+ "KNS": {
+  "net_sharpe": 0.09825317456333776,
+  "short_per_unit_net_return": 206.71550593889305,
+  "fee_that_kills_it_percent_a_year": 0.4837566468262951,
+  "turnover_of_capital_a_year": 13.779076433105255,
+  "net_return_percent_a_year_per_dollar_short": 0.4837566468262951,
+  "sharpe_with_fee_1_percent": -0.1048153102121338,
+  "sharpe_with_fee_3_percent": -0.5104256869484576,
+  "largest_groups": {
+   "earnings forecast": 0.14621993953996235,
+   "other": 0.09385501612186167,
+   "external financing": 0.058386436761170335,
+   "payout indicator": 0.05529830378308365,
+   "investment alt": 0.05085961164411007,
+   "valuation": 0.049208897400337355
+  },
+  "largest_predictors": {
+   "UpRecomm": 0.047198075211243536,
+   "AnnouncementReturn": 0.04227570130101061,
+   "DivSeason": 0.04065191183599209,
+   "ChangeInRecommendation": 0.038304571120868665,
+   "DownRecomm": 0.03728955363001197,
+   "AnalystRevision": 0.02791352156634206,
+   "SmileSlope": 0.023806380340932957,
+   "ChForecastAccrual": 0.019764785148599823
+  }
+ },
+ "par": {
+  "net_sharpe": 0.26959620544387153,
+  "short_per_unit_net_return": 94.68834386906795,
+  "fee_that_kills_it_percent_a_year": 1.0560961984748285,
+  "turnover_of_capital_a_year": 12.973756776341599,
+  "net_return_percent_a_year_per_dollar_short": 1.0560961984748285,
+  "sharpe_with_fee_1_percent": 0.014318785081851025,
+  "sharpe_with_fee_3_percent": -0.49607647130119703,
+  "largest_groups": {
+   "other": 0.12017607823330022,
+   "earnings forecast": 0.1005205069181795,
+   "valuation": 0.05726056594065183,
+   "earnings event": 0.04992356890580582,
+   "payout indicator": 0.04886031401953856,
+   "investment alt": 0.04133662480990214
+  },
+  "largest_predictors": {
+   "AnnouncementReturn": 0.049459819293698984,
+   "DivSeason": 0.0380320114095905,
+   "DownRecomm": 0.03589184453794404,
+   "AnalystRevision": 0.024596666243141958,
+   "DivYieldST": 0.02437783223538067,
+   "ChangeInRecommendation": 0.022754703527082552,
+   "ChInvIA": 0.020310509886716958,
+   "EarningsStreak": 0.020167833313374742
+  }
+ },
+ "priced": {
+  "net_sharpe": 0.18724462207542997,
+  "short_per_unit_net_return": 132.07293016192443,
+  "fee_that_kills_it_percent_a_year": 0.7571574271684417,
+  "turnover_of_capital_a_year": 12.953339821077966,
+  "net_return_percent_a_year_per_dollar_short": 0.7571574271684417,
+  "sharpe_with_fee_1_percent": -0.06004065922133109,
+  "sharpe_with_fee_3_percent": -0.5542239315188106,
+  "largest_groups": {
+   "other": 0.11584636650814994,
+   "earnings forecast": 0.10798703931302325,
+   "valuation": 0.06132200668152593,
+   "earnings event": 0.05206868933358706,
+   "payout indicator": 0.04833462211816968,
+   "earnings growth": 0.04135072032545108
+  },
+  "largest_predictors": {
+   "AnnouncementReturn": 0.05160384211815072,
+   "DownRecomm": 0.035936990994518456,
+   "DivSeason": 0.035134050768384065,
+   "AnalystRevision": 0.028468460811593717,
+   "DivYieldST": 0.024909845685455585,
+   "ChInvIA": 0.021713766441081257,
+   "ChangeInRecommendation": 0.021545632678588438,
+   "UpRecomm": 0.020734914470238196
+  }
+ },
+ "KNS, cost-aware": {
+  "net_sharpe": 0.6139609740658752,
+  "short_per_unit_net_return": 28.149446354930383,
+  "fee_that_kills_it_percent_a_year": 3.5524677373445033,
+  "turnover_of_capital_a_year": 8.95896786902162,
+  "net_return_percent_a_year_per_dollar_short": 3.5524677373445033,
+  "sharpe_with_fee_1_percent": 0.4412294119356017,
+  "sharpe_with_fee_3_percent": 0.09553166703345349,
+  "largest_groups": {
+   "earnings forecast": 0.09210153828449417,
+   "other": 0.08751838600703427,
+   "external financing": 0.07567110017275797,
+   "investment alt": 0.06224459764618572,
+   "valuation": 0.05420935907164471,
+   "earnings growth": 0.04692801248131398
+  },
+  "largest_predictors": {
+   "AnnouncementReturn": 0.04191996372017639,
+   "ChForecastAccrual": 0.0253216780352661,
+   "DelFINL": 0.024952701688280694,
+   "AnalystRevision": 0.02380670458661768,
+   "SmileSlope": 0.021764352643140996,
+   "EarningsStreak": 0.020701466156185226,
+   "AbnormalAccruals": 0.02001610318826036,
+   "ChInvIA": 0.01865941930026904
+  }
+ },
+ "par, cost-aware": {
+  "net_sharpe": 0.8296491449353732,
+  "short_per_unit_net_return": 25.684494543995353,
+  "fee_that_kills_it_percent_a_year": 3.8933995694837806,
+  "turnover_of_capital_a_year": 7.966665125678107,
+  "net_return_percent_a_year_per_dollar_short": 3.8933995694837806,
+  "sharpe_with_fee_1_percent": 0.6165057416304128,
+  "sharpe_with_fee_3_percent": 0.1903205615137417,
+  "largest_groups": {
+   "other": 0.1068490486186422,
+   "external financing": 0.06507246232368918,
+   "investment alt": 0.06203918575832425,
+   "valuation": 0.05599987862272498,
+   "accruals": 0.05232079377465502,
+   "earnings forecast": 0.05154039973201899
+  },
+  "largest_predictors": {
+   "AnnouncementReturn": 0.035013274789427805,
+   "ChInvIA": 0.024140767570534002,
+   "EarningsStreak": 0.0240214333479907,
+   "DelFINL": 0.02254274578650199,
+   "AbnormalAccruals": 0.021771513597440735,
+   "Tax": 0.01836529090197449,
+   "EarningsConsistency": 0.01556989910527221,
+   "SmileSlope": 0.015424907085017097
+  }
+ },
+ "priced, cost-aware": {
+  "net_sharpe": 0.786111994040659,
+  "short_per_unit_net_return": 26.428676803638083,
+  "fee_that_kills_it_percent_a_year": 3.7837686972748608,
+  "turnover_of_capital_a_year": 7.492230835702192,
+  "net_return_percent_a_year_per_dollar_short": 3.7837686972748608,
+  "sharpe_with_fee_1_percent": 0.5783212930728803,
+  "sharpe_with_fee_3_percent": 0.16279702070220917,
+  "largest_groups": {
+   "other": 0.10229657409594009,
+   "external financing": 0.06733946796360747,
+   "investment alt": 0.06323228508829414,
+   "valuation": 0.061788288773288964,
+   "earnings forecast": 0.05267978185822078,
+   "accruals": 0.05223278905575643
+  },
+  "largest_predictors": {
+   "AnnouncementReturn": 0.03460508089958405,
+   "ChInvIA": 0.02613760504924629,
+   "AbnormalAccruals": 0.02113263241209009,
+   "EarningsStreak": 0.02085280985312383,
+   "DelFINL": 0.02085122047538485,
+   "Tax": 0.018903564133231902,
+   "ChForecastAccrual": 0.016543401327747502,
+   "Accruals": 0.015498665737490518
+  }
+ },
+ "believes what it pays": {
+  "middle": {
+   "KNS, cost-aware": 0.5339552330244242,
+   "par, cost-aware": 0.7078450414693751,
+   "priced, cost-aware": 0.6719791843566546
+  },
+  "raw": {
+   "KNS, cost-aware": 0.28331382828965906,
+   "par, cost-aware": 0.39642128360692896,
+   "priced, cost-aware": 0.34033704213788596
+  }
+ }
+}

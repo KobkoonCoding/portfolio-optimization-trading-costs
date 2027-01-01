@@ -1,0 +1,34 @@
+/* The dark card: one sheet 1200 wide. Blue and orange are explained in dark.py. Yellow, 13.5 : 1 on this ground, is kept
+   for the name of the field and the line above the numbers. */
+@font-face{font-family:BC;font-weight:700;src:url("fonts/BarlowCondensed-Bold.ttf")}
+@font-face{font-family:BC;font-weight:600;src:url("fonts/BarlowCondensed-SemiBold.ttf")}
+@font-face{font-family:OS;font-weight:500;src:url("fonts/OpenSans-Medium.ttf")}
+@font-face{font-family:OS;font-weight:700;src:url("fonts/OpenSans-Bold.ttf")}
+:root{--ground:#0B0C0E;--panel:#171A20;--ink:#F4F6F8;--name:#FFD23F;--ours:#5AA7FF;--wrong:#FF7A45}
+*{box-sizing:border-box;margin:0}
+body{width:1200px;background:var(--ground);color:var(--ink);font:500 38px/1.32 OS;padding:44px 56px 36px}
+.top{display:flex;align-items:baseline;gap:26px;white-space:nowrap}
+.top b{font:700 76px/1 BC}
+.top span{font:600 42px/1 BC;letter-spacing:.07em;text-transform:uppercase}
+h1{font:700 178px/.93 BC;color:var(--name);text-transform:uppercase;margin-top:10px;white-space:nowrap}
+.sub{font:700 76px/1.02 BC;text-align:right;margin-top:6px;white-space:nowrap}
+.lead{margin-top:16px;text-wrap:pretty}
+math{font-family:"Cambria Math","STIX Two Math",math;white-space:nowrap}
+p math{font-size:44px}
+.pictures{margin-top:16px;display:grid;grid-auto-flow:column;grid-auto-columns:1fr;gap:20px;text-align:center}
+.pictures img{width:100%;display:block;margin-bottom:6px}
+.pictures b{display:block;line-height:1.2}
+.pictures .n{font:700 92px/1 BC;display:block}
+.eqbox{margin-top:26px;background:var(--panel);padding:20px 30px 22px;border-left:10px solid var(--ours)}
+.eqbox h2{font:700 50px/1 BC;letter-spacing:.01em;margin-bottom:12px}
+.eqbox p{text-wrap:pretty}
+.eq{display:flex;align-items:flex-end;gap:20px;margin-bottom:10px}
+.eq math{font-size:62px}
+.eq>span{font-size:60px;align-self:flex-start}
+.term>span{display:block;border-top:5px solid currentColor;margin-top:6px;padding-top:4px;white-space:nowrap}
+.ours{color:var(--ours)}.wrong{color:var(--wrong)}
+.numbers{display:grid;grid-template-columns:1fr 1fr 1fr;gap:34px;margin-top:28px;border-top:6px solid var(--name);padding-top:20px;line-height:1.22}
+.numbers>div{text-wrap:balance}
+.numbers .n{font:700 138px/.95 BC;display:block;white-space:nowrap}
+pre{font:38px/1.3 Consolas,monospace;margin-top:26px;background:var(--panel);padding:20px 30px;white-space:pre}
+footer{margin-top:22px;display:flex;justify-content:space-between;white-space:nowrap}
